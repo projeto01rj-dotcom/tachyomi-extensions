@@ -1,0 +1,33 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-11-28T19:01:45Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "8dd57823-d541-4976-b4b0-5654fd7f01f6",
+      "title": "The Monster of 1st Grade, Class A",
+      "url": "https://mangadex.org/title/8dd57823-d541-4976-b4b0-5654fd7f01f6"
+    },
+    {
+      "source": "mangadex",
+      "key": "98017a70-5580-40fb-9d69-69e377325484",
+      "title": "I Picked Up This World's Strategy Guide",
+      "url": "https://mangadex.org/title/98017a70-5580-40fb-9d69-69e377325484"
+    },
+    {
+      "source": "mangadex",
+      "key": "a670fa43-0472-4736-af30-785d8c08fb1c",
+      "title": "The Strange Life of Subaru",
+      "url": "https://mangadex.org/title/a670fa43-0472-4736-af30-785d8c08fb1c"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "74112e07-9efd-4d57-8f2b-3d4ed5abcd5a",
+      "title": "What a Wonderful World!",
+      "url": "https://mangadex.org/title/74112e07-9efd-4d57-8f2b-3d4ed5abcd5a",
+      "removed_at": "2026-11-28T19:01:45Z"
+    }
+  ]
+}

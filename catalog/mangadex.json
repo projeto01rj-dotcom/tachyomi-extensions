@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-11-28T11:11:30Z",
+  "updated_at": "2026-11-28T19:01:45Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15486,9 +15486,10 @@
       "title": "What a Wonderful World!",
       "url": "https://mangadex.org/title/74112e07-9efd-4d57-8f2b-3d4ed5abcd5a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-16T08:48:27Z",
-      "removed_at": null
+      "removed_at": "2026-11-28T19:01:45Z",
+      "removed_by_source": true
     },
     "d8817a99-a04a-4393-a50b-895184368128": {
       "title": "All My Summons Have SSS-Rank Talents",
@@ -16272,6 +16273,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-11-28T11:11:30Z",
+      "removed_at": null
+    },
+    "8dd57823-d541-4976-b4b0-5654fd7f01f6": {
+      "title": "The Monster of 1st Grade, Class A",
+      "url": "https://mangadex.org/title/8dd57823-d541-4976-b4b0-5654fd7f01f6",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-11-28T19:01:45Z",
+      "removed_at": null
+    },
+    "98017a70-5580-40fb-9d69-69e377325484": {
+      "title": "I Picked Up This World's Strategy Guide",
+      "url": "https://mangadex.org/title/98017a70-5580-40fb-9d69-69e377325484",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-11-28T19:01:45Z",
+      "removed_at": null
+    },
+    "a670fa43-0472-4736-af30-785d8c08fb1c": {
+      "title": "The Strange Life of Subaru",
+      "url": "https://mangadex.org/title/a670fa43-0472-4736-af30-785d8c08fb1c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-11-28T19:01:45Z",
       "removed_at": null
     }
   }
