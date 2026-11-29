@@ -1,0 +1,21 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-11-29T00:44:34Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "320da354-11f7-4cff-8aeb-191b39f0bf88",
+      "title": "Do You Know This Girl?",
+      "url": "https://mangadex.org/title/320da354-11f7-4cff-8aeb-191b39f0bf88"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "bdbe3d25-6597-449b-b497-c2722305521e",
+      "title": "Betiger",
+      "url": "https://mangadex.org/title/bdbe3d25-6597-449b-b497-c2722305521e",
+      "removed_at": "2026-11-29T00:44:34Z"
+    }
+  ]
+}

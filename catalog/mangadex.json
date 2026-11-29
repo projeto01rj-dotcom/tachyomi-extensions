@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-11-28T19:01:45Z",
+  "updated_at": "2026-11-29T00:44:34Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15974,9 +15974,10 @@
       "title": "Betiger",
       "url": "https://mangadex.org/title/bdbe3d25-6597-449b-b497-c2722305521e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-22T23:42:48Z",
-      "removed_at": null
+      "removed_at": "2026-11-29T00:44:34Z",
+      "removed_by_source": true
     },
     "fd917921-5e97-479f-b22c-5d7f00e1c830": {
       "title": "JoJo's Bizarre Adventure, Part 5: Golden Wind - Digital Colored Comics",
@@ -16297,6 +16298,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-11-28T19:01:45Z",
+      "removed_at": null
+    },
+    "320da354-11f7-4cff-8aeb-191b39f0bf88": {
+      "title": "Do You Know This Girl?",
+      "url": "https://mangadex.org/title/320da354-11f7-4cff-8aeb-191b39f0bf88",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-11-29T00:44:34Z",
       "removed_at": null
     }
   }
