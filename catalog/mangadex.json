@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-11-29T00:44:34Z",
+  "updated_at": "2026-11-29T08:10:30Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16306,6 +16306,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-11-29T00:44:34Z",
+      "removed_at": null
+    },
+    "f01fbdb9-9ca1-458c-a3b6-bb75e11ee0ec": {
+      "title": "Manga Lover",
+      "url": "https://mangadex.org/title/f01fbdb9-9ca1-458c-a3b6-bb75e11ee0ec",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-11-29T08:10:30Z",
       "removed_at": null
     }
   }
