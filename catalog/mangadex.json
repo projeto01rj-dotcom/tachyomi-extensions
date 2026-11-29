@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-11-29T17:02:55Z",
+  "updated_at": "2026-11-29T23:14:55Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15991,17 +15991,19 @@
       "title": "Hebizuka-san Wants to Eat Her Senpai",
       "url": "https://mangadex.org/title/a3d8d4b6-5365-4994-b0b2-e76ffaded8cf",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-24T02:41:53Z",
-      "removed_at": null
+      "removed_at": "2026-11-29T23:14:55Z",
+      "removed_by_source": true
     },
     "ace1b3c4-41a7-44d2-a9ad-ae798932479e": {
       "title": "After Beating a Noob in an FPS, He Wanted to Fight Me in Real Life LOL",
       "url": "https://mangadex.org/title/ace1b3c4-41a7-44d2-a9ad-ae798932479e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-24T02:41:53Z",
-      "removed_at": null
+      "removed_at": "2026-11-29T23:14:55Z",
+      "removed_by_source": true
     },
     "01e360bc-22da-4e86-bbb7-3ae1091a223b": {
       "title": "Albus Changes the World",

@@ -1,0 +1,21 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-11-29T23:14:55Z",
+  "added": [],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "a3d8d4b6-5365-4994-b0b2-e76ffaded8cf",
+      "title": "Hebizuka-san Wants to Eat Her Senpai",
+      "url": "https://mangadex.org/title/a3d8d4b6-5365-4994-b0b2-e76ffaded8cf",
+      "removed_at": "2026-11-29T23:14:55Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "ace1b3c4-41a7-44d2-a9ad-ae798932479e",
+      "title": "After Beating a Noob in an FPS, He Wanted to Fight Me in Real Life LOL",
+      "url": "https://mangadex.org/title/ace1b3c4-41a7-44d2-a9ad-ae798932479e",
+      "removed_at": "2026-11-29T23:14:55Z"
+    }
+  ]
+}
