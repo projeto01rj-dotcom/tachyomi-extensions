@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-11-30T04:22:53Z",
+  "updated_at": "2026-11-30T15:55:08Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -3295,9 +3295,10 @@
       "title": "The Helpful Fox Senko-san",
       "url": "https://mangadex.org/title/c26269c7-0f5d-4966-8cd5-b79acb86fb7a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-09-18T11:47:59Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T15:55:08Z",
+      "removed_by_source": true
     },
     "c37d93a8-9c50-49b3-bd71-143937f4288e": {
       "title": "Gantz: E",
@@ -15355,9 +15356,10 @@
       "title": "That Gatekeeper, Because He is the Strongest: The Exiled Warrior with 9999 Defense Power, Unmatched as the Gatekeeper of the Royal Capital",
       "url": "https://mangadex.org/title/87a756b4-e4a9-4d38-81a1-d14c8fc90baf",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-14T23:12:34Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T15:55:08Z",
+      "removed_by_source": true
     },
     "26e40241-4a4e-4d12-a04d-cb3f7f707100": {
       "title": "Otherside Picnic",
@@ -15868,9 +15870,10 @@
       "title": "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!",
       "url": "https://mangadex.org/title/f81026af-1b41-465c-932b-291ce4760c00",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-20T21:53:42Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T15:55:08Z",
+      "removed_by_source": true
     },
     "fe840e8f-1267-4611-869b-9ab290dc205b": {
       "title": "The Legendary Weapon Became My Bride When I Overwhelmed the Production Job",
@@ -16018,9 +16021,10 @@
       "title": "Dantoudai ni Kieta Densetsu no Akujo, Nidome no Jinsei de wa Gariben Jimi Megane ni Natte Heion wo Nozomu",
       "url": "https://mangadex.org/title/185b9534-dc03-4eff-b40b-66346541d005",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-24T13:07:36Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T15:55:08Z",
+      "removed_by_source": true
     },
     "aa961395-f49b-4dc5-819d-b231ef75dbfb": {
       "title": "My Dead Boyfriend Came Back as a High School Girl",
@@ -16043,9 +16047,10 @@
       "title": "The Way It Was Before",
       "url": "https://mangadex.org/title/48242f87-31ea-424e-aed2-83a164f37182",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-24T23:09:48Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T15:55:08Z",
+      "removed_by_source": true
     },
     "7e87b285-b6e3-4882-9c9e-22b4e8737a91": {
       "title": "Shin Megami Tensei: Devil Summoner: Raidou Kuzunoha vs The Lone Marebito",

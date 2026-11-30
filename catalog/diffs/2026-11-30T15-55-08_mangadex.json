@@ -1,0 +1,42 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-11-30T15:55:08Z",
+  "added": [],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "c26269c7-0f5d-4966-8cd5-b79acb86fb7a",
+      "title": "The Helpful Fox Senko-san",
+      "url": "https://mangadex.org/title/c26269c7-0f5d-4966-8cd5-b79acb86fb7a",
+      "removed_at": "2026-11-30T15:55:08Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "87a756b4-e4a9-4d38-81a1-d14c8fc90baf",
+      "title": "That Gatekeeper, Because He is the Strongest: The Exiled Warrior with 9999 Defense Power, Unmatched as the Gatekeeper of the Royal Capital",
+      "url": "https://mangadex.org/title/87a756b4-e4a9-4d38-81a1-d14c8fc90baf",
+      "removed_at": "2026-11-30T15:55:08Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f81026af-1b41-465c-932b-291ce4760c00",
+      "title": "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!",
+      "url": "https://mangadex.org/title/f81026af-1b41-465c-932b-291ce4760c00",
+      "removed_at": "2026-11-30T15:55:08Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "185b9534-dc03-4eff-b40b-66346541d005",
+      "title": "Dantoudai ni Kieta Densetsu no Akujo, Nidome no Jinsei de wa Gariben Jimi Megane ni Natte Heion wo Nozomu",
+      "url": "https://mangadex.org/title/185b9534-dc03-4eff-b40b-66346541d005",
+      "removed_at": "2026-11-30T15:55:08Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "48242f87-31ea-424e-aed2-83a164f37182",
+      "title": "The Way It Was Before",
+      "url": "https://mangadex.org/title/48242f87-31ea-424e-aed2-83a164f37182",
+      "removed_at": "2026-11-30T15:55:08Z"
+    }
+  ]
+}
