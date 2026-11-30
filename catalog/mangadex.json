@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-11-29T23:14:55Z",
+  "updated_at": "2026-11-30T04:22:53Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16009,9 +16009,10 @@
       "title": "Albus Changes the World",
       "url": "https://mangadex.org/title/01e360bc-22da-4e86-bbb7-3ae1091a223b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-24T13:07:36Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T04:22:53Z",
+      "removed_by_source": true
     },
     "185b9534-dc03-4eff-b40b-66346541d005": {
       "title": "Dantoudai ni Kieta Densetsu no Akujo, Nidome no Jinsei de wa Gariben Jimi Megane ni Natte Heion wo Nozomu",
@@ -16025,9 +16026,10 @@
       "title": "My Dead Boyfriend Came Back as a High School Girl",
       "url": "https://mangadex.org/title/aa961395-f49b-4dc5-819d-b231ef75dbfb",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-24T13:07:36Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T04:22:53Z",
+      "removed_by_source": true
     },
     "23f2ab6b-0832-456b-9d87-35868ce34fc8": {
       "title": "My Clueless First Friend",
@@ -16049,9 +16051,10 @@
       "title": "Shin Megami Tensei: Devil Summoner: Raidou Kuzunoha vs The Lone Marebito",
       "url": "https://mangadex.org/title/7e87b285-b6e3-4882-9c9e-22b4e8737a91",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-24T23:09:48Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T04:22:53Z",
+      "removed_by_source": true
     },
     "6fcfaa0e-6023-403e-97f9-5301dd3c258c": {
       "title": "Hellsing",
@@ -16121,9 +16124,10 @@
       "title": "A Huge Gal and a Tiny Gal Are Hanging Out at My New Place After My Heartbreak",
       "url": "https://mangadex.org/title/c65876d5-be87-435b-bbd8-0a5168d71824",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-26T09:03:20Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T04:22:53Z",
+      "removed_by_source": true
     },
     "3fc50a58-ad0a-4b41-b0b8-f9ac973632bb": {
       "title": "The Banished Lifestyle Mage Who Aims to Be the Strongest Support ~Damage Dealer? No, I'm the Support!~",
@@ -16201,9 +16205,10 @@
       "title": "Goodbye Dragon Life, Hello Human Life",
       "url": "https://mangadex.org/title/34bb9d07-d5ee-40e5-9524-550230685ace",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T20:07:05Z",
-      "removed_at": null
+      "removed_at": "2026-11-30T04:22:53Z",
+      "removed_by_source": true
     },
     "613fe46d-a195-4c9a-9418-760558fe65e2": {
       "title": "Time Healer Ceres",

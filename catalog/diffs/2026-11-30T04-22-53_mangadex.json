@@ -1,0 +1,42 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-11-30T04:22:53Z",
+  "added": [],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "01e360bc-22da-4e86-bbb7-3ae1091a223b",
+      "title": "Albus Changes the World",
+      "url": "https://mangadex.org/title/01e360bc-22da-4e86-bbb7-3ae1091a223b",
+      "removed_at": "2026-11-30T04:22:53Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "aa961395-f49b-4dc5-819d-b231ef75dbfb",
+      "title": "My Dead Boyfriend Came Back as a High School Girl",
+      "url": "https://mangadex.org/title/aa961395-f49b-4dc5-819d-b231ef75dbfb",
+      "removed_at": "2026-11-30T04:22:53Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "7e87b285-b6e3-4882-9c9e-22b4e8737a91",
+      "title": "Shin Megami Tensei: Devil Summoner: Raidou Kuzunoha vs The Lone Marebito",
+      "url": "https://mangadex.org/title/7e87b285-b6e3-4882-9c9e-22b4e8737a91",
+      "removed_at": "2026-11-30T04:22:53Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "c65876d5-be87-435b-bbd8-0a5168d71824",
+      "title": "A Huge Gal and a Tiny Gal Are Hanging Out at My New Place After My Heartbreak",
+      "url": "https://mangadex.org/title/c65876d5-be87-435b-bbd8-0a5168d71824",
+      "removed_at": "2026-11-30T04:22:53Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "34bb9d07-d5ee-40e5-9524-550230685ace",
+      "title": "Goodbye Dragon Life, Hello Human Life",
+      "url": "https://mangadex.org/title/34bb9d07-d5ee-40e5-9524-550230685ace",
+      "removed_at": "2026-11-30T04:22:53Z"
+    }
+  ]
+}
