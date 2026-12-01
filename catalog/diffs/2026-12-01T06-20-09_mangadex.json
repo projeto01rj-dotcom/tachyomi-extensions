@@ -1,0 +1,60 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-01T06:20:09Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "8e015b2f-a690-479f-bcfc-37100a13bbc1",
+      "title": "I'm curious about the girl who's always hanging out next to the popular girl.",
+      "url": "https://mangadex.org/title/8e015b2f-a690-479f-bcfc-37100a13bbc1"
+    },
+    {
+      "source": "mangadex",
+      "key": "b49b87d2-c1f7-47dd-a79a-df11cbf1b0e8",
+      "title": "Cookie Run: Science Basics",
+      "url": "https://mangadex.org/title/b49b87d2-c1f7-47dd-a79a-df11cbf1b0e8"
+    },
+    {
+      "source": "mangadex",
+      "key": "d1c0d3f9-f359-467c-8474-0b2ea8e06f3d",
+      "title": "Bocchi-sensei! Teach me MangaDex! [OBSOLETE]",
+      "url": "https://mangadex.org/title/d1c0d3f9-f359-467c-8474-0b2ea8e06f3d"
+    },
+    {
+      "source": "mangadex",
+      "key": "e23c3c00-67bc-4a41-8345-d3c290f0c113",
+      "title": "My Contract Husband Resembles the Male Protagonist",
+      "url": "https://mangadex.org/title/e23c3c00-67bc-4a41-8345-d3c290f0c113"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "6fcfaa0e-6023-403e-97f9-5301dd3c258c",
+      "title": "Hellsing",
+      "url": "https://mangadex.org/title/6fcfaa0e-6023-403e-97f9-5301dd3c258c",
+      "removed_at": "2026-12-01T06:20:09Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "d5cdc845-fd5d-4497-a993-131d65e00e97",
+      "title": "Flirting with the Villain's Dad",
+      "url": "https://mangadex.org/title/d5cdc845-fd5d-4497-a993-131d65e00e97",
+      "removed_at": "2026-12-01T06:20:09Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f0a87b7f-6ee1-4502-b3fd-18650e455737",
+      "title": "Funouhan",
+      "url": "https://mangadex.org/title/f0a87b7f-6ee1-4502-b3fd-18650e455737",
+      "removed_at": "2026-12-01T06:20:09Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "c52b2ce3-7f95-469c-96b0-479524fb7a1a",
+      "title": "Jujutsu Kaisen",
+      "url": "https://mangadex.org/title/c52b2ce3-7f95-469c-96b0-479524fb7a1a",
+      "removed_at": "2026-12-01T06:20:09Z"
+    }
+  ]
+}
