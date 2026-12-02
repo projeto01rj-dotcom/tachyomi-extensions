@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-01T06:20:09Z",
+  "updated_at": "2026-12-02T03:15:43Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15853,9 +15853,10 @@
       "title": "Jyanome-san Wants to Smile!",
       "url": "https://mangadex.org/title/a4a44881-8ae3-460c-be02-9d51201d7605",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-20T21:53:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-02T03:15:43Z",
+      "removed_by_source": true
     },
     "f677ba49-3348-4922-a772-f402a8aa0fb7": {
       "title": "Girls' Frontline",
@@ -16092,9 +16093,10 @@
       "title": "Cultivator Against Hero Society",
       "url": "https://mangadex.org/title/37e782df-93ec-4ab3-bc3a-2e067c06b7bb",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-25T16:32:22Z",
-      "removed_at": null
+      "removed_at": "2026-12-02T03:15:43Z",
+      "removed_by_source": true
     },
     "7fe4b18c-7092-487a-b7bd-0a0089ce65d1": {
       "title": "I Suggested to a Classmate Just Before Jumping off That We Should \"Do XXX\".",
@@ -16117,17 +16119,19 @@
       "title": "From the Strongest Dark Knight ♂, Changed Job into Combat Maid ♀",
       "url": "https://mangadex.org/title/4933c657-3abc-4ffa-9496-189d5b388de1",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-26T09:03:20Z",
-      "removed_at": null
+      "removed_at": "2026-12-02T03:15:43Z",
+      "removed_by_source": true
     },
     "8325137c-32bf-464c-b716-b4c9b17c0002": {
       "title": "Natsume Arata's Marriage",
       "url": "https://mangadex.org/title/8325137c-32bf-464c-b716-b4c9b17c0002",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-26T09:03:20Z",
-      "removed_at": null
+      "removed_at": "2026-12-02T03:15:43Z",
+      "removed_by_source": true
     },
     "c65876d5-be87-435b-bbd8-0a5168d71824": {
       "title": "A Huge Gal and a Tiny Gal Are Hanging Out at My New Place After My Heartbreak",
@@ -16150,17 +16154,19 @@
       "title": "Soara and the House of Monsters",
       "url": "https://mangadex.org/title/9f2571b9-f1ba-42fd-82d2-6d371e79ae62",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-26T19:11:20Z",
-      "removed_at": null
+      "removed_at": "2026-12-02T03:15:43Z",
+      "removed_by_source": true
     },
     "233f8e31-ef4f-48d8-8fa5-7338ea96ae86": {
       "title": "A-DO",
       "url": "https://mangadex.org/title/233f8e31-ef4f-48d8-8fa5-7338ea96ae86",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T02:19:33Z",
-      "removed_at": null
+      "removed_at": "2026-12-02T03:15:43Z",
+      "removed_by_source": true
     },
     "57dbd8a6-86c3-40af-bb28-9bfb931e7d0a": {
       "title": "Different World Adventures of a Lone Japan Ground Self Defense Force Ensign",
@@ -16174,9 +16180,10 @@
       "title": "Hakanage-san Wants to Be Carnivorous",
       "url": "https://mangadex.org/title/f3f97b34-4726-468d-ad75-d4de1ea60358",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T02:19:33Z",
-      "removed_at": null
+      "removed_at": "2026-12-02T03:15:43Z",
+      "removed_by_source": true
     },
     "1429f443-4995-4acc-9597-96a167c27a22": {
       "title": "Too Many Heroes for the Demon Lord",
@@ -16328,9 +16335,10 @@
       "title": "Manga Lover",
       "url": "https://mangadex.org/title/f01fbdb9-9ca1-458c-a3b6-bb75e11ee0ec",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-29T08:10:30Z",
-      "removed_at": null
+      "removed_at": "2026-12-02T03:15:43Z",
+      "removed_by_source": true
     },
     "430cb896-ceb2-4f55-9935-f61ce673ef7a": {
       "title": "My Daughter Is a Dragon!",
@@ -16410,6 +16418,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-01T06:20:09Z",
+      "removed_at": null
+    },
+    "5c21aab3-dba7-46fd-be36-6c860a22d950": {
+      "title": "Wild West Murim",
+      "url": "https://mangadex.org/title/5c21aab3-dba7-46fd-be36-6c860a22d950",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-02T03:15:43Z",
+      "removed_at": null
+    },
+    "9e76dadd-e0c6-452a-9f7d-b9f2ae85bc35": {
+      "title": "The Hitman Stans",
+      "url": "https://mangadex.org/title/9e76dadd-e0c6-452a-9f7d-b9f2ae85bc35",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-02T03:15:43Z",
+      "removed_at": null
+    },
+    "abc9b5c1-7ac4-4b1b-ab30-578e28d3f1a3": {
+      "title": "Kuni ni Sute Rareta Rakuin Yuusha, Youjo ni Hirowarete Shiawasena Slow Life wo Hajimeru",
+      "url": "https://mangadex.org/title/abc9b5c1-7ac4-4b1b-ab30-578e28d3f1a3",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-02T03:15:43Z",
+      "removed_at": null
+    },
+    "e93849b2-939f-40f3-91b4-79b96133052e": {
+      "title": "I Bought a Medusa Slave",
+      "url": "https://mangadex.org/title/e93849b2-939f-40f3-91b4-79b96133052e",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-02T03:15:43Z",
       "removed_at": null
     }
   }

@@ -1,0 +1,88 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-02T03:15:43Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "5c21aab3-dba7-46fd-be36-6c860a22d950",
+      "title": "Wild West Murim",
+      "url": "https://mangadex.org/title/5c21aab3-dba7-46fd-be36-6c860a22d950"
+    },
+    {
+      "source": "mangadex",
+      "key": "9e76dadd-e0c6-452a-9f7d-b9f2ae85bc35",
+      "title": "The Hitman Stans",
+      "url": "https://mangadex.org/title/9e76dadd-e0c6-452a-9f7d-b9f2ae85bc35"
+    },
+    {
+      "source": "mangadex",
+      "key": "abc9b5c1-7ac4-4b1b-ab30-578e28d3f1a3",
+      "title": "Kuni ni Sute Rareta Rakuin Yuusha, Youjo ni Hirowarete Shiawasena Slow Life wo Hajimeru",
+      "url": "https://mangadex.org/title/abc9b5c1-7ac4-4b1b-ab30-578e28d3f1a3"
+    },
+    {
+      "source": "mangadex",
+      "key": "e93849b2-939f-40f3-91b4-79b96133052e",
+      "title": "I Bought a Medusa Slave",
+      "url": "https://mangadex.org/title/e93849b2-939f-40f3-91b4-79b96133052e"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "a4a44881-8ae3-460c-be02-9d51201d7605",
+      "title": "Jyanome-san Wants to Smile!",
+      "url": "https://mangadex.org/title/a4a44881-8ae3-460c-be02-9d51201d7605",
+      "removed_at": "2026-12-02T03:15:43Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "37e782df-93ec-4ab3-bc3a-2e067c06b7bb",
+      "title": "Cultivator Against Hero Society",
+      "url": "https://mangadex.org/title/37e782df-93ec-4ab3-bc3a-2e067c06b7bb",
+      "removed_at": "2026-12-02T03:15:43Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "4933c657-3abc-4ffa-9496-189d5b388de1",
+      "title": "From the Strongest Dark Knight ♂, Changed Job into Combat Maid ♀",
+      "url": "https://mangadex.org/title/4933c657-3abc-4ffa-9496-189d5b388de1",
+      "removed_at": "2026-12-02T03:15:43Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "8325137c-32bf-464c-b716-b4c9b17c0002",
+      "title": "Natsume Arata's Marriage",
+      "url": "https://mangadex.org/title/8325137c-32bf-464c-b716-b4c9b17c0002",
+      "removed_at": "2026-12-02T03:15:43Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "9f2571b9-f1ba-42fd-82d2-6d371e79ae62",
+      "title": "Soara and the House of Monsters",
+      "url": "https://mangadex.org/title/9f2571b9-f1ba-42fd-82d2-6d371e79ae62",
+      "removed_at": "2026-12-02T03:15:43Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "233f8e31-ef4f-48d8-8fa5-7338ea96ae86",
+      "title": "A-DO",
+      "url": "https://mangadex.org/title/233f8e31-ef4f-48d8-8fa5-7338ea96ae86",
+      "removed_at": "2026-12-02T03:15:43Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f3f97b34-4726-468d-ad75-d4de1ea60358",
+      "title": "Hakanage-san Wants to Be Carnivorous",
+      "url": "https://mangadex.org/title/f3f97b34-4726-468d-ad75-d4de1ea60358",
+      "removed_at": "2026-12-02T03:15:43Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f01fbdb9-9ca1-458c-a3b6-bb75e11ee0ec",
+      "title": "Manga Lover",
+      "url": "https://mangadex.org/title/f01fbdb9-9ca1-458c-a3b6-bb75e11ee0ec",
+      "removed_at": "2026-12-02T03:15:43Z"
+    }
+  ]
+}
