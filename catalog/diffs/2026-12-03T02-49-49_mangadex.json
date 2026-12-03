@@ -1,0 +1,80 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-03T02:49:49Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "4ee5e960-6329-4e1d-b038-93e8e0d53589",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/4ee5e960-6329-4e1d-b038-93e8e0d53589"
+    },
+    {
+      "source": "mangadex",
+      "key": "5a7a5fa6-731e-41dd-8ec3-41dcdfd13776",
+      "title": "An Angel's Love at First Sight",
+      "url": "https://mangadex.org/title/5a7a5fa6-731e-41dd-8ec3-41dcdfd13776"
+    },
+    {
+      "source": "mangadex",
+      "key": "5e9a2a3e-f992-4af4-a887-cd130460c9e5",
+      "title": "Baki's Way: \"Nomi no Sukune\" Arc",
+      "url": "https://mangadex.org/title/5e9a2a3e-f992-4af4-a887-cd130460c9e5"
+    },
+    {
+      "source": "mangadex",
+      "key": "a2ec1288-3532-4b42-af96-9fb8195b835c",
+      "title": "Shinu Hodo Sukitte Ittajan.",
+      "url": "https://mangadex.org/title/a2ec1288-3532-4b42-af96-9fb8195b835c"
+    },
+    {
+      "source": "mangadex",
+      "key": "e563a8e9-a730-4216-ba42-734aee59b3f3",
+      "title": "The Meals Of A Single Woman (26) At Her Limit",
+      "url": "https://mangadex.org/title/e563a8e9-a730-4216-ba42-734aee59b3f3"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "23f2ab6b-0832-456b-9d87-35868ce34fc8",
+      "title": "My Clueless First Friend",
+      "url": "https://mangadex.org/title/23f2ab6b-0832-456b-9d87-35868ce34fc8",
+      "removed_at": "2026-12-03T02:49:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "57dbd8a6-86c3-40af-bb28-9bfb931e7d0a",
+      "title": "Different World Adventures of a Lone Japan Ground Self Defense Force Ensign",
+      "url": "https://mangadex.org/title/57dbd8a6-86c3-40af-bb28-9bfb931e7d0a",
+      "removed_at": "2026-12-03T02:49:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "1429f443-4995-4acc-9597-96a167c27a22",
+      "title": "Too Many Heroes for the Demon Lord",
+      "url": "https://mangadex.org/title/1429f443-4995-4acc-9597-96a167c27a22",
+      "removed_at": "2026-12-03T02:49:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "2549f1a4-6b07-4eae-9f76-50fd1bd605d8",
+      "title": "Saykondoin: Especial de natal",
+      "url": "https://mangadex.org/title/2549f1a4-6b07-4eae-9f76-50fd1bd605d8",
+      "removed_at": "2026-12-03T02:49:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "4859863a-4986-4d05-838b-870fe24098fa",
+      "title": "I'm curious about Kurumi-san!",
+      "url": "https://mangadex.org/title/4859863a-4986-4d05-838b-870fe24098fa",
+      "removed_at": "2026-12-03T02:49:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "ff8fd46c-92db-439f-9d6f-bd62c9fa080d",
+      "title": "Closed Fourth Floor",
+      "url": "https://mangadex.org/title/ff8fd46c-92db-439f-9d6f-bd62c9fa080d",
+      "removed_at": "2026-12-03T02:49:49Z"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-02T03:15:43Z",
+  "updated_at": "2026-12-03T02:49:49Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16040,9 +16040,10 @@
       "title": "My Clueless First Friend",
       "url": "https://mangadex.org/title/23f2ab6b-0832-456b-9d87-35868ce34fc8",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-24T23:09:48Z",
-      "removed_at": null
+      "removed_at": "2026-12-03T02:49:49Z",
+      "removed_by_source": true
     },
     "48242f87-31ea-424e-aed2-83a164f37182": {
       "title": "The Way It Was Before",
@@ -16172,9 +16173,10 @@
       "title": "Different World Adventures of a Lone Japan Ground Self Defense Force Ensign",
       "url": "https://mangadex.org/title/57dbd8a6-86c3-40af-bb28-9bfb931e7d0a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T02:19:33Z",
-      "removed_at": null
+      "removed_at": "2026-12-03T02:49:49Z",
+      "removed_by_source": true
     },
     "f3f97b34-4726-468d-ad75-d4de1ea60358": {
       "title": "Hakanage-san Wants to Be Carnivorous",
@@ -16189,33 +16191,37 @@
       "title": "Too Many Heroes for the Demon Lord",
       "url": "https://mangadex.org/title/1429f443-4995-4acc-9597-96a167c27a22",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T11:06:10Z",
-      "removed_at": null
+      "removed_at": "2026-12-03T02:49:49Z",
+      "removed_by_source": true
     },
     "2549f1a4-6b07-4eae-9f76-50fd1bd605d8": {
       "title": "Saykondoin: Especial de natal",
       "url": "https://mangadex.org/title/2549f1a4-6b07-4eae-9f76-50fd1bd605d8",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T11:06:10Z",
-      "removed_at": null
+      "removed_at": "2026-12-03T02:49:49Z",
+      "removed_by_source": true
     },
     "4859863a-4986-4d05-838b-870fe24098fa": {
       "title": "I'm curious about Kurumi-san!",
       "url": "https://mangadex.org/title/4859863a-4986-4d05-838b-870fe24098fa",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T11:06:10Z",
-      "removed_at": null
+      "removed_at": "2026-12-03T02:49:49Z",
+      "removed_by_source": true
     },
     "ff8fd46c-92db-439f-9d6f-bd62c9fa080d": {
       "title": "Closed Fourth Floor",
       "url": "https://mangadex.org/title/ff8fd46c-92db-439f-9d6f-bd62c9fa080d",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T11:06:10Z",
-      "removed_at": null
+      "removed_at": "2026-12-03T02:49:49Z",
+      "removed_by_source": true
     },
     "34bb9d07-d5ee-40e5-9524-550230685ace": {
       "title": "Goodbye Dragon Life, Hello Human Life",
@@ -16450,6 +16456,46 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-02T03:15:43Z",
+      "removed_at": null
+    },
+    "4ee5e960-6329-4e1d-b038-93e8e0d53589": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/4ee5e960-6329-4e1d-b038-93e8e0d53589",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-03T02:49:49Z",
+      "removed_at": null
+    },
+    "5a7a5fa6-731e-41dd-8ec3-41dcdfd13776": {
+      "title": "An Angel's Love at First Sight",
+      "url": "https://mangadex.org/title/5a7a5fa6-731e-41dd-8ec3-41dcdfd13776",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-03T02:49:49Z",
+      "removed_at": null
+    },
+    "5e9a2a3e-f992-4af4-a887-cd130460c9e5": {
+      "title": "Baki's Way: \"Nomi no Sukune\" Arc",
+      "url": "https://mangadex.org/title/5e9a2a3e-f992-4af4-a887-cd130460c9e5",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-03T02:49:49Z",
+      "removed_at": null
+    },
+    "a2ec1288-3532-4b42-af96-9fb8195b835c": {
+      "title": "Shinu Hodo Sukitte Ittajan.",
+      "url": "https://mangadex.org/title/a2ec1288-3532-4b42-af96-9fb8195b835c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-03T02:49:49Z",
+      "removed_at": null
+    },
+    "e563a8e9-a730-4216-ba42-734aee59b3f3": {
+      "title": "The Meals Of A Single Woman (26) At Her Limit",
+      "url": "https://mangadex.org/title/e563a8e9-a730-4216-ba42-734aee59b3f3",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-03T02:49:49Z",
       "removed_at": null
     }
   }
