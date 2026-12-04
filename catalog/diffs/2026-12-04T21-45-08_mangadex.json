@@ -1,0 +1,33 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-04T21:45:08Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "32252a48-b20a-4a1d-b1b0-b46679bbae47",
+      "title": "Shimotsuki-san Likes the Mob: This Shy Girl is Only Sweet Towards Me",
+      "url": "https://mangadex.org/title/32252a48-b20a-4a1d-b1b0-b46679bbae47"
+    },
+    {
+      "source": "mangadex",
+      "key": "3e8cf40f-ba17-480a-b60b-a675db032ee2",
+      "title": "I Have a Crush at Work",
+      "url": "https://mangadex.org/title/3e8cf40f-ba17-480a-b60b-a675db032ee2"
+    },
+    {
+      "source": "mangadex",
+      "key": "56f7e1ce-2e3f-434d-ae61-f969549d922e",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/56f7e1ce-2e3f-434d-ae61-f969549d922e"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "320da354-11f7-4cff-8aeb-191b39f0bf88",
+      "title": "Do You Know This Girl?",
+      "url": "https://mangadex.org/title/320da354-11f7-4cff-8aeb-191b39f0bf88",
+      "removed_at": "2026-12-04T21:45:08Z"
+    }
+  ]
+}

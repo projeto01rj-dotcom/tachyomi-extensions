@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-04T13:50:42Z",
+  "updated_at": "2026-12-04T21:45:08Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16343,9 +16343,10 @@
       "title": "Do You Know This Girl?",
       "url": "https://mangadex.org/title/320da354-11f7-4cff-8aeb-191b39f0bf88",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-29T00:44:34Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T21:45:08Z",
+      "removed_by_source": true
     },
     "f01fbdb9-9ca1-458c-a3b6-bb75e11ee0ec": {
       "title": "Manga Lover",
@@ -16610,6 +16611,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-04T13:50:42Z",
+      "removed_at": null
+    },
+    "32252a48-b20a-4a1d-b1b0-b46679bbae47": {
+      "title": "Shimotsuki-san Likes the Mob: This Shy Girl is Only Sweet Towards Me",
+      "url": "https://mangadex.org/title/32252a48-b20a-4a1d-b1b0-b46679bbae47",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T21:45:08Z",
+      "removed_at": null
+    },
+    "3e8cf40f-ba17-480a-b60b-a675db032ee2": {
+      "title": "I Have a Crush at Work",
+      "url": "https://mangadex.org/title/3e8cf40f-ba17-480a-b60b-a675db032ee2",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T21:45:08Z",
+      "removed_at": null
+    },
+    "56f7e1ce-2e3f-434d-ae61-f969549d922e": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/56f7e1ce-2e3f-434d-ae61-f969549d922e",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T21:45:08Z",
       "removed_at": null
     }
   }
