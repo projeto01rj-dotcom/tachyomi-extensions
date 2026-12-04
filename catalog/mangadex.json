@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-03T02:49:49Z",
+  "updated_at": "2026-12-04T03:45:36Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -14656,9 +14656,10 @@
       "title": "The Mob Soldier Who Became the Strongest with His Game Knowledge Wants to Hide His True Strength",
       "url": "https://mangadex.org/title/0689698a-463e-46a2-a2fc-59b7bc5276d2",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-08T01:38:53Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T03:45:36Z",
+      "removed_by_source": true
     },
     "1d26ac86-5cac-4f83-a524-518002267d38": {
       "title": "Sem título",
@@ -16103,9 +16104,10 @@
       "title": "I Suggested to a Classmate Just Before Jumping off That We Should \"Do XXX\".",
       "url": "https://mangadex.org/title/7fe4b18c-7092-487a-b7bd-0a0089ce65d1",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-25T16:32:22Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T03:45:36Z",
+      "removed_by_source": true
     },
     "c52b2ce3-7f95-469c-96b0-479524fb7a1a": {
       "title": "Jujutsu Kaisen",
@@ -16236,9 +16238,10 @@
       "title": "Time Healer Ceres",
       "url": "https://mangadex.org/title/613fe46d-a195-4c9a-9418-760558fe65e2",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T20:07:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T03:45:36Z",
+      "removed_by_source": true
     },
     "a611ee7c-0705-4160-949b-ceda61649aab": {
       "title": "Shed That Skin, Ryugasaki-san!",
@@ -16269,9 +16272,10 @@
       "title": "Babel 2",
       "url": "https://mangadex.org/title/afc0d4fe-13a4-4afd-9a72-b490d2855287",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T02:51:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T03:45:36Z",
+      "removed_by_source": true
     },
     "2e6e3afc-5811-47c3-99f8-27cd3b26c301": {
       "title": "Sem título",
@@ -16285,25 +16289,28 @@
       "title": "Asteroid in Love",
       "url": "https://mangadex.org/title/484ce390-f74b-46d1-9840-3b285d2b372e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T11:11:30Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T03:45:36Z",
+      "removed_by_source": true
     },
     "abc2f9a6-b78a-4041-9fbc-7f2218bc734d": {
       "title": "Fujiko's Bizarre Worldly Wisdom -Whitesnake's Miscalculation-",
       "url": "https://mangadex.org/title/abc2f9a6-b78a-4041-9fbc-7f2218bc734d",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T11:11:30Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T03:45:36Z",
+      "removed_by_source": true
     },
     "d5227574-ed83-47fe-89c1-43444c2f6e75": {
       "title": "Due to Their Appreciation and Expectations, I can't Exploit My Slaves",
       "url": "https://mangadex.org/title/d5227574-ed83-47fe-89c1-43444c2f6e75",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T11:11:30Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T03:45:36Z",
+      "removed_by_source": true
     },
     "8dd57823-d541-4976-b4b0-5654fd7f01f6": {
       "title": "The Monster of 1st Grade, Class A",
@@ -16325,9 +16332,10 @@
       "title": "The Strange Life of Subaru",
       "url": "https://mangadex.org/title/a670fa43-0472-4736-af30-785d8c08fb1c",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T19:01:45Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T03:45:36Z",
+      "removed_by_source": true
     },
     "320da354-11f7-4cff-8aeb-191b39f0bf88": {
       "title": "Do You Know This Girl?",
@@ -16496,6 +16504,78 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-03T02:49:49Z",
+      "removed_at": null
+    },
+    "14b81959-13ed-46eb-a277-da66f672acb5": {
+      "title": "The World After the Fall",
+      "url": "https://mangadex.org/title/14b81959-13ed-46eb-a277-da66f672acb5",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "35b4d551-82d2-40c0-b070-62879f5f16f1": {
+      "title": "Rokudenashi Majutsu Koushi to Akashic Records",
+      "url": "https://mangadex.org/title/35b4d551-82d2-40c0-b070-62879f5f16f1",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "393f6175-a690-4d32-93de-f04eaf851db9": {
+      "title": "I am Sera",
+      "url": "https://mangadex.org/title/393f6175-a690-4d32-93de-f04eaf851db9",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "84ec6569-a03a-4a40-b82f-d3732c363fe1": {
+      "title": "Kono Subarashii Sekai ni Shukufuku wo! - A Day of KazuMegu (Doujinshi)",
+      "url": "https://mangadex.org/title/84ec6569-a03a-4a40-b82f-d3732c363fe1",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "951034a6-f967-49d0-bbbe-72e2344214f0": {
+      "title": "Ryu's Road",
+      "url": "https://mangadex.org/title/951034a6-f967-49d0-bbbe-72e2344214f0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "b513ebdf-7c18-49d1-b537-bec9a3b7498a": {
+      "title": "JoJo's Bizarre Adventure - 'Till we Eternally Rest (Doujinshi)",
+      "url": "https://mangadex.org/title/b513ebdf-7c18-49d1-b537-bec9a3b7498a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "b5cac06d-27f1-48ba-8627-df834b15622a": {
+      "title": "Fresh Pretty Cure!",
+      "url": "https://mangadex.org/title/b5cac06d-27f1-48ba-8627-df834b15622a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "ba132c0d-68fa-4a1b-8db4-ff00caeceb55": {
+      "title": "Aroma-chan wa Konya mo Hazukashii",
+      "url": "https://mangadex.org/title/ba132c0d-68fa-4a1b-8db4-ff00caeceb55",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "fffb0c48-5c49-4240-99b5-cee0345f2192": {
+      "title": "Poppin' Poppin' Penalty",
+      "url": "https://mangadex.org/title/fffb0c48-5c49-4240-99b5-cee0345f2192",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T03:45:36Z",
       "removed_at": null
     }
   }
