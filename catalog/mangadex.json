@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-04T03:45:36Z",
+  "updated_at": "2026-12-04T13:50:42Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16316,17 +16316,19 @@
       "title": "The Monster of 1st Grade, Class A",
       "url": "https://mangadex.org/title/8dd57823-d541-4976-b4b0-5654fd7f01f6",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T19:01:45Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T13:50:42Z",
+      "removed_by_source": true
     },
     "98017a70-5580-40fb-9d69-69e377325484": {
       "title": "I Picked Up This World's Strategy Guide",
       "url": "https://mangadex.org/title/98017a70-5580-40fb-9d69-69e377325484",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T19:01:45Z",
-      "removed_at": null
+      "removed_at": "2026-12-04T13:50:42Z",
+      "removed_by_source": true
     },
     "a670fa43-0472-4736-af30-785d8c08fb1c": {
       "title": "The Strange Life of Subaru",
@@ -16576,6 +16578,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-04T03:45:36Z",
+      "removed_at": null
+    },
+    "0295d266-4870-4ea3-814b-35f9afc7a9fd": {
+      "title": "The Friend's Sister",
+      "url": "https://mangadex.org/title/0295d266-4870-4ea3-814b-35f9afc7a9fd",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T13:50:42Z",
+      "removed_at": null
+    },
+    "238d617c-46d0-4358-b5e3-0eee7adde221": {
+      "title": "On Your Hands and Knees, Begging Your Femboy Friend to Crossdress",
+      "url": "https://mangadex.org/title/238d617c-46d0-4358-b5e3-0eee7adde221",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T13:50:42Z",
+      "removed_at": null
+    },
+    "29f07a76-e8e0-4fea-83b2-68eba5d11aab": {
+      "title": "An Older Brother Who Wants to Be a Girl and a Younger Sister Who Wants to Be a Boy",
+      "url": "https://mangadex.org/title/29f07a76-e8e0-4fea-83b2-68eba5d11aab",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T13:50:42Z",
+      "removed_at": null
+    },
+    "bda01ee3-4126-4beb-bba2-23ca1ffefc22": {
+      "title": "It Shouldn’t Have Turned Out like This, Thought the Femboy",
+      "url": "https://mangadex.org/title/bda01ee3-4126-4beb-bba2-23ca1ffefc22",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-04T13:50:42Z",
       "removed_at": null
     }
   }
