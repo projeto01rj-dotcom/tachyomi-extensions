@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-05T12:21:37Z",
+  "updated_at": "2026-12-05T20:45:28Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16281,9 +16281,10 @@
       "title": "Sem título",
       "url": "https://mangadex.org/title/2e6e3afc-5811-47c3-99f8-27cd3b26c301",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T11:11:30Z",
-      "removed_at": null
+      "removed_at": "2026-12-05T20:45:28Z",
+      "removed_by_source": true
     },
     "484ce390-f74b-46d1-9840-3b285d2b372e": {
       "title": "Asteroid in Love",
@@ -16388,9 +16389,10 @@
       "title": "The Loser Takes It All",
       "url": "https://mangadex.org/title/806f2774-d31c-4850-a1ec-656be7579e40",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-29T17:02:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-05T20:45:28Z",
+      "removed_by_source": true
     },
     "837e01d6-f59b-4c2a-b9f7-68469215d0c6": {
       "title": "Handyman Saitou in Another World",
@@ -16672,6 +16674,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-05T12:21:37Z",
+      "removed_at": null
+    },
+    "41bfb7ca-3256-4af0-b6b2-1017d714d1ed": {
+      "title": "Summer Trend",
+      "url": "https://mangadex.org/title/41bfb7ca-3256-4af0-b6b2-1017d714d1ed",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-05T20:45:28Z",
+      "removed_at": null
+    },
+    "553547c0-d37e-44df-a176-5a2315b8a258": {
+      "title": "Gabai",
+      "url": "https://mangadex.org/title/553547c0-d37e-44df-a176-5a2315b8a258",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-05T20:45:28Z",
+      "removed_at": null
+    },
+    "77fd8118-61b0-4b1f-95a6-2b839d754f81": {
+      "title": "Reincarnated as a Sword",
+      "url": "https://mangadex.org/title/77fd8118-61b0-4b1f-95a6-2b839d754f81",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-05T20:45:28Z",
       "removed_at": null
     }
   }

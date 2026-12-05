@@ -1,0 +1,40 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-05T20:45:28Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "41bfb7ca-3256-4af0-b6b2-1017d714d1ed",
+      "title": "Summer Trend",
+      "url": "https://mangadex.org/title/41bfb7ca-3256-4af0-b6b2-1017d714d1ed"
+    },
+    {
+      "source": "mangadex",
+      "key": "553547c0-d37e-44df-a176-5a2315b8a258",
+      "title": "Gabai",
+      "url": "https://mangadex.org/title/553547c0-d37e-44df-a176-5a2315b8a258"
+    },
+    {
+      "source": "mangadex",
+      "key": "77fd8118-61b0-4b1f-95a6-2b839d754f81",
+      "title": "Reincarnated as a Sword",
+      "url": "https://mangadex.org/title/77fd8118-61b0-4b1f-95a6-2b839d754f81"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "2e6e3afc-5811-47c3-99f8-27cd3b26c301",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/2e6e3afc-5811-47c3-99f8-27cd3b26c301",
+      "removed_at": "2026-12-05T20:45:28Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "806f2774-d31c-4850-a1ec-656be7579e40",
+      "title": "The Loser Takes It All",
+      "url": "https://mangadex.org/title/806f2774-d31c-4850-a1ec-656be7579e40",
+      "removed_at": "2026-12-05T20:45:28Z"
+    }
+  ]
+}
