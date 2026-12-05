@@ -1,0 +1,40 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-05T03:14:37Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "03c58f34-412f-4459-a76e-db0093b4a422",
+      "title": "That One Classmate Makes Me Question My Own Masculinity",
+      "url": "https://mangadex.org/title/03c58f34-412f-4459-a76e-db0093b4a422"
+    },
+    {
+      "source": "mangadex",
+      "key": "1ae3ffbc-4754-4fb9-93e0-ac0ca8000ce6",
+      "title": "Getting into Ecchi Rom-com Situations",
+      "url": "https://mangadex.org/title/1ae3ffbc-4754-4fb9-93e0-ac0ca8000ce6"
+    },
+    {
+      "source": "mangadex",
+      "key": "f2fa3a41-c11a-4b2d-899a-94f545fa8e46",
+      "title": "Gemini wa Otoshigoro",
+      "url": "https://mangadex.org/title/f2fa3a41-c11a-4b2d-899a-94f545fa8e46"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "5e8b3e5a-9e19-47e7-8921-0bfe5fdc7f46",
+      "title": "Sentenced to Be a Hero: The Prison Records of Penal Hero Unit 9004",
+      "url": "https://mangadex.org/title/5e8b3e5a-9e19-47e7-8921-0bfe5fdc7f46",
+      "removed_at": "2026-12-05T03:14:37Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "932158c8-1f78-4f8d-be23-b205c479fe80",
+      "title": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+      "url": "https://mangadex.org/title/932158c8-1f78-4f8d-be23-b205c479fe80",
+      "removed_at": "2026-12-05T03:14:37Z"
+    }
+  ]
+}
