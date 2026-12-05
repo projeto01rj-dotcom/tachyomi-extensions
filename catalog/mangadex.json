@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-05T03:14:37Z",
+  "updated_at": "2026-12-05T12:21:37Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16361,9 +16361,10 @@
       "title": "My Daughter Is a Dragon!",
       "url": "https://mangadex.org/title/430cb896-ceb2-4f55-9935-f61ce673ef7a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-29T17:02:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-05T12:21:37Z",
+      "removed_by_source": true
     },
     "5e8b3e5a-9e19-47e7-8921-0bfe5fdc7f46": {
       "title": "Sentenced to Be a Hero: The Prison Records of Penal Hero Unit 9004",
@@ -16378,9 +16379,10 @@
       "title": "Studio Cabana",
       "url": "https://mangadex.org/title/75732fed-087c-4fa0-bae8-7eec7286ba08",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-29T17:02:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-05T12:21:37Z",
+      "removed_by_source": true
     },
     "806f2774-d31c-4850-a1ec-656be7579e40": {
       "title": "The Loser Takes It All",
@@ -16394,9 +16396,10 @@
       "title": "Handyman Saitou in Another World",
       "url": "https://mangadex.org/title/837e01d6-f59b-4c2a-b9f7-68469215d0c6",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-29T17:02:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-05T12:21:37Z",
+      "removed_by_source": true
     },
     "932158c8-1f78-4f8d-be23-b205c479fe80": {
       "title": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
@@ -16661,6 +16664,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-05T03:14:37Z",
+      "removed_at": null
+    },
+    "df9be021-ff37-419e-ba6e-dda3e28eb763": {
+      "title": "Stop at This Sound!",
+      "url": "https://mangadex.org/title/df9be021-ff37-419e-ba6e-dda3e28eb763",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-05T12:21:37Z",
       "removed_at": null
     }
   }

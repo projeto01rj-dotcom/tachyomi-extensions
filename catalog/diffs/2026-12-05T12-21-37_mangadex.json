@@ -1,0 +1,35 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-05T12:21:37Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "df9be021-ff37-419e-ba6e-dda3e28eb763",
+      "title": "Stop at This Sound!",
+      "url": "https://mangadex.org/title/df9be021-ff37-419e-ba6e-dda3e28eb763"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "430cb896-ceb2-4f55-9935-f61ce673ef7a",
+      "title": "My Daughter Is a Dragon!",
+      "url": "https://mangadex.org/title/430cb896-ceb2-4f55-9935-f61ce673ef7a",
+      "removed_at": "2026-12-05T12:21:37Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "75732fed-087c-4fa0-bae8-7eec7286ba08",
+      "title": "Studio Cabana",
+      "url": "https://mangadex.org/title/75732fed-087c-4fa0-bae8-7eec7286ba08",
+      "removed_at": "2026-12-05T12:21:37Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "837e01d6-f59b-4c2a-b9f7-68469215d0c6",
+      "title": "Handyman Saitou in Another World",
+      "url": "https://mangadex.org/title/837e01d6-f59b-4c2a-b9f7-68469215d0c6",
+      "removed_at": "2026-12-05T12:21:37Z"
+    }
+  ]
+}
