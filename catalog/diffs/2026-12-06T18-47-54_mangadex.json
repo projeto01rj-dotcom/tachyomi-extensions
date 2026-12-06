@@ -1,0 +1,40 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-06T18:47:54Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "7c418a1c-9241-451e-995a-31f673b4340a",
+      "title": "Sleepy Princess in the Demon Castle",
+      "url": "https://mangadex.org/title/7c418a1c-9241-451e-995a-31f673b4340a"
+    },
+    {
+      "source": "mangadex",
+      "key": "7df6b14b-16b1-4835-bd22-58dccf59808b",
+      "title": "Tank Tankuro",
+      "url": "https://mangadex.org/title/7df6b14b-16b1-4835-bd22-58dccf59808b"
+    },
+    {
+      "source": "mangadex",
+      "key": "b753dae4-5c05-4a3a-aa03-70aa94da90ec",
+      "title": "Debut or Die!",
+      "url": "https://mangadex.org/title/b753dae4-5c05-4a3a-aa03-70aa94da90ec"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "848363a4-f350-4e21-866c-410b004c5044",
+      "title": "Mist Story",
+      "url": "https://mangadex.org/title/848363a4-f350-4e21-866c-410b004c5044",
+      "removed_at": "2026-12-06T18:47:54Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "3dcbc46f-809a-4f52-aee1-1019941bd264",
+      "title": "Satsuki Koto's Ordeal",
+      "url": "https://mangadex.org/title/3dcbc46f-809a-4f52-aee1-1019941bd264",
+      "removed_at": "2026-12-06T18:47:54Z"
+    }
+  ]
+}

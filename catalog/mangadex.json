@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-06T10:01:06Z",
+  "updated_at": "2026-12-06T18:47:54Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15971,9 +15971,10 @@
       "title": "Mist Story",
       "url": "https://mangadex.org/title/848363a4-f350-4e21-866c-410b004c5044",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-22T23:42:48Z",
-      "removed_at": null
+      "removed_at": "2026-12-06T18:47:54Z",
+      "removed_by_source": true
     },
     "bdbe3d25-6597-449b-b497-c2722305521e": {
       "title": "Betiger",
@@ -16264,9 +16265,10 @@
       "title": "Satsuki Koto's Ordeal",
       "url": "https://mangadex.org/title/3dcbc46f-809a-4f52-aee1-1019941bd264",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-28T02:51:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-06T18:47:54Z",
+      "removed_by_source": true
     },
     "afc0d4fe-13a4-4afd-9a72-b490d2855287": {
       "title": "Babel 2",
@@ -16746,6 +16748,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-06T10:01:06Z",
+      "removed_at": null
+    },
+    "7c418a1c-9241-451e-995a-31f673b4340a": {
+      "title": "Sleepy Princess in the Demon Castle",
+      "url": "https://mangadex.org/title/7c418a1c-9241-451e-995a-31f673b4340a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T18:47:54Z",
+      "removed_at": null
+    },
+    "7df6b14b-16b1-4835-bd22-58dccf59808b": {
+      "title": "Tank Tankuro",
+      "url": "https://mangadex.org/title/7df6b14b-16b1-4835-bd22-58dccf59808b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T18:47:54Z",
+      "removed_at": null
+    },
+    "b753dae4-5c05-4a3a-aa03-70aa94da90ec": {
+      "title": "Debut or Die!",
+      "url": "https://mangadex.org/title/b753dae4-5c05-4a3a-aa03-70aa94da90ec",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T18:47:54Z",
       "removed_at": null
     }
   }
