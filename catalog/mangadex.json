@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-06T01:59:02Z",
+  "updated_at": "2026-12-06T10:01:06Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16722,6 +16722,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-06T01:59:02Z",
+      "removed_at": null
+    },
+    "37e8bcef-918f-4220-ac81-53f3a5919304": {
+      "title": "Stray Cat & Wolf",
+      "url": "https://mangadex.org/title/37e8bcef-918f-4220-ac81-53f3a5919304",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T10:01:06Z",
+      "removed_at": null
+    },
+    "52ab10b8-d539-4839-9b31-7937fb08c813": {
+      "title": "I Love Amy",
+      "url": "https://mangadex.org/title/52ab10b8-d539-4839-9b31-7937fb08c813",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T10:01:06Z",
+      "removed_at": null
+    },
+    "9f86feea-b572-4fba-9cf5-e328a3c67614": {
+      "title": "Plant Monster Girl Diary ~I was a saint, but I was betrayed and reincarnated into Alraune, so from now on I will spend my plant life quietly while photosynthesizing~",
+      "url": "https://mangadex.org/title/9f86feea-b572-4fba-9cf5-e328a3c67614",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T10:01:06Z",
       "removed_at": null
     }
   }
