@@ -6,7 +6,7 @@ plugins {
 
 keiyoushi {
     name = "MEGA compartilhamento (PT-BR)"
-    versionCode = 4
+    versionCode = 5
     contentWarning = ContentWarning.SAFE
     libVersion = "1.4"
 
@@ -14,4 +14,8 @@ keiyoushi {
         lang = "all"
         baseUrl = "https://g.api.mega.co.nz"
     }
+}
+
+dependencies {
+    implementation(project(":lib:archive"))
 }

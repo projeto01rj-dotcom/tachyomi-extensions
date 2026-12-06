@@ -6,6 +6,7 @@ import android.content.SharedPreferences
 import android.util.Base64
 import androidx.preference.EditTextPreference
 import androidx.preference.PreferenceScreen
+import eu.kanade.tachiyomi.lib.archive.ArchiveKind
 import eu.kanade.tachiyomi.network.POST
 import eu.kanade.tachiyomi.source.ConfigurableSource
 import eu.kanade.tachiyomi.source.model.FilterList
@@ -30,6 +31,7 @@ import okhttp3.Request
 import okhttp3.RequestBody.Companion.toRequestBody
 import okhttp3.Response
 import okhttp3.ResponseBody.Companion.toResponseBody
+import java.io.File
 import javax.crypto.Cipher
 import javax.crypto.spec.IvParameterSpec
 import javax.crypto.spec.SecretKeySpec
@@ -49,8 +51,12 @@ abstract class MegaCompartilhamento :
     private val shareUrl: String
         get() = preferences.getString(PREF_SHARE_LINK, DEFAULT_LINK).orEmpty().trim()
     private val apiHost = "https://g.api.mega.co.nz"
+    private val archiveCache by lazy {
+        MegaArchiveCache(File(application.cacheDir, "mega-cbz"), ::downloadDecryptedFile)
+    }
 
     override val client: OkHttpClient = network.client.newBuilder()
+        .addInterceptor(MegaPageInterceptor(archiveCache))
         .addInterceptor { chain ->
             val request = chain.request()
             val rawKey = request.header(KEY_HEADER)
@@ -101,24 +107,53 @@ abstract class MegaCompartilhamento :
     override fun chapterListParse(response: Response): List<SChapter> {
         val id = response.request.url.queryParameter("manga") ?: return emptyList()
         val nodes = parseNodes(response)
-        return nodes.filter { it.parent == id && it.type == 1 }
+        return nodes.filter { it.parent == id && (it.type == 1 || it.isCbz()) }
             .sortedByDescending { chapterNumber(it.name) }
             .map { node ->
                 SChapter.create().apply {
-                    url = "chapter:${node.id}"
+                    url = if (node.isCbz()) "archive:${node.id}!${encode(node.key)}" else "chapter:${node.id}"
                     name = node.name
                     chapter_number = chapterNumber(node.name)
                 }
             }
     }
 
-    override fun pageListRequest(chapter: SChapter): Request = megaRequest(listRequest(), chapter.url.substringAfter(':'))
+    override fun pageListRequest(chapter: SChapter): Request {
+        val value = chapter.url.substringAfter(':')
+        return if (chapter.url.startsWith("archive:")) {
+            val request = megaRequest(listRequest())
+            request.newBuilder()
+                .url(request.url.newBuilder().addQueryParameter("archive", value).build())
+                .build()
+        } else {
+            megaRequest(listRequest(), value)
+        }
+    }
     override fun pageListParse(response: Response): List<Page> {
+        response.request.url.queryParameter("archive")?.let { archive ->
+            val parts = archive.split('!', limit = 2)
+            if (parts.size == 2) {
+                val count = archiveCache.pageCount(parts[0], decode(parts[1]))
+                return (0 until count).map { index ->
+                    Page(index, imageUrl = MegaPageInterceptor.pageUrl(parts[0], parts[1], index).toString())
+                }
+            }
+        }
         val id = response.request.url.queryParameter("manga") ?: return emptyList()
         val nodes = parseNodes(response)
+        var index = 0
         return nodes.filter { it.parent == id && it.type == 0 }
-            .sortedBy { it.name.lowercase().padStart(12, '0') }
-            .mapIndexed { index, node -> Page(index, imageUrl = "mega://${node.id}!${encode(node.key)}") }
+            .sortedBy { naturalKey(it.name) }
+            .flatMap { node ->
+                if (node.isCbz()) {
+                    val count = archiveCache.pageCount(node.id, node.key)
+                    (0 until count).map { page ->
+                        Page(index++, imageUrl = MegaPageInterceptor.pageUrl(node.id, encode(node.key), page).toString())
+                    }
+                } else {
+                    listOf(Page(index++, imageUrl = "mega://${node.id}!${encode(node.key)}"))
+                }
+            }
     }
 
     override fun imageRequest(page: Page): Request {
@@ -129,6 +164,13 @@ abstract class MegaCompartilhamento :
     }
 
     override fun imageUrlParse(response: Response): String = response.request.url.toString()
+
+    private fun downloadDecryptedFile(id: String, key: ByteArray): ByteArray {
+        val request = megaRequest(downloadRequest(id), host = apiHost).newBuilder()
+            .header(KEY_HEADER, encode(key))
+            .build()
+        return client.newCall(request).execute().use { it.body!!.bytes() }
+    }
 
     override fun setupPreferenceScreen(screen: PreferenceScreen) {
         EditTextPreference(screen.context).apply {
@@ -260,6 +302,8 @@ abstract class MegaCompartilhamento :
         .trim()
 
     private data class Node(val id: String, val parent: String, val type: Int, val name: String, val key: ByteArray) {
+        fun isCbz(): Boolean = type == 0 && ArchiveKind.of(name) == ArchiveKind.CBZ
+
         fun toManga() = SManga.create().apply {
             url = "manga:$id"
             title = name
