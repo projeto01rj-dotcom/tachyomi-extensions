@@ -168,35 +168,49 @@ abstract class MegaCompartilhamento :
         val (shareHandle, shareKey) = shareParts()
         val folderKeys = mutableMapOf<String, ByteArray>()
         val nodeArray = root["f"] as? JsonArray ?: return emptyList()
-        return nodeArray.mapNotNull { element ->
-            val obj = element as? JsonObject ?: return@mapNotNull null
-            val id = obj["h"]?.jsonPrimitive?.content ?: return@mapNotNull null
-            val type = obj["t"]?.jsonPrimitive?.int ?: return@mapNotNull null
-            val parent = obj["p"]?.jsonPrimitive?.content ?: ""
-            val keyParts = obj["k"]?.jsonPrimitive?.content
-                ?.split('/')
-                ?.mapNotNull { part -> part.split(':', limit = 2).takeIf { it.size == 2 } }
-                ?: return@mapNotNull null
-            // Nodes in a public shared folder carry a key encrypted with the
-            // shared-folder handle (not necessarily with their immediate
-            // parent). Prefer that entry for the whole tree; retain the
-            // parent-key fallback for legacy/shared-node responses.
-            val sharedKeyPart = keyParts.firstOrNull { it[0] == shareHandle }
-            val encryptedNodeKey = sharedKeyPart?.get(1)
-                ?: keyParts.firstOrNull { it[0] == parent }?.get(1)
-                ?: keyParts.lastOrNull()?.get(1)
-                ?: return@mapNotNull null
-            val decryptingKey = if (sharedKeyPart != null) {
-                shareKey
-            } else {
-                folderKeys[parent] ?: shareKey
+        val pending = nodeArray.mapNotNull { it as? JsonObject }.toMutableList()
+        val nodes = mutableListOf<Node>()
+        val nodeIds = pending.mapNotNull { it["h"]?.jsonPrimitive?.content }.toSet()
+
+        // MEGA does not guarantee parent-before-child ordering in the API.
+        // Resolve the root first and retry descendants after their parent key
+        // becomes available, so home -> Mangas -> title -> chapter -> image
+        // works regardless of the response order.
+        while (pending.isNotEmpty()) {
+            var resolvedThisPass = 0
+            val iterator = pending.iterator()
+            while (iterator.hasNext()) {
+                val obj = iterator.next()
+                val id = obj["h"]?.jsonPrimitive?.content ?: continue
+                val type = obj["t"]?.jsonPrimitive?.int ?: continue
+                val parent = obj["p"]?.jsonPrimitive?.content ?: ""
+                val keyParts = obj["k"]?.jsonPrimitive?.content
+                    ?.split('/')
+                    ?.mapNotNull { part -> part.split(':', limit = 2).takeIf { it.size == 2 } }
+                    ?: continue
+                val sharedKeyPart = keyParts.firstOrNull { it[0] == shareHandle }
+                val encryptedNodeKey = sharedKeyPart?.get(1)
+                    ?: keyParts.firstOrNull { it[0] == parent }?.get(1)
+                    ?: keyParts.lastOrNull()?.get(1)
+                    ?: continue
+                val decryptingKey = if (sharedKeyPart != null || parent !in nodeIds) {
+                    shareKey
+                } else {
+                    folderKeys[parent] ?: continue
+                }
+                val rawKey = runCatching { decryptKey(decode(encryptedNodeKey), decryptingKey) }.getOrNull()
+                    ?: continue
+                val attributes = obj["a"]?.jsonPrimitive?.content ?: continue
+                val name = decryptAttributes(decode(attributes), if (type == 0) xorKey(rawKey) else rawKey)
+                    ?: continue
+                if (type == 1) folderKeys[id] = rawKey
+                nodes += Node(id, parent, type, name, rawKey)
+                iterator.remove()
+                resolvedThisPass++
             }
-            val rawKey = decryptKey(decode(encryptedNodeKey), decryptingKey)
-            val attributes = obj["a"]?.jsonPrimitive?.content ?: return@mapNotNull null
-            val name = decryptAttributes(decode(attributes), if (type == 0) xorKey(rawKey) else rawKey) ?: return@mapNotNull null
-            if (type == 1) folderKeys[id] = rawKey
-            Node(id, parent, type, name, rawKey)
+            if (resolvedThisPass == 0) break
         }
+        return nodes
     }
 
     private fun shareParts(): Pair<String, ByteArray> {
