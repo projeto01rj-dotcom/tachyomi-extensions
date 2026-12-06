@@ -16,8 +16,7 @@ class MegaArchiveCache(
 
     fun pageCount(id: String, key: ByteArray): Int = reader.pageCount(ArchiveKind.CBZ, file(id, key))
 
-    fun page(id: String, key: ByteArray, index: Int): Pair<ByteArray, String> =
-        reader.page(ArchiveKind.CBZ, file(id, key), index)
+    fun page(id: String, key: ByteArray, index: Int): Pair<ByteArray, String> = reader.page(ArchiveKind.CBZ, file(id, key), index)
 
     private fun file(id: String, key: ByteArray): File {
         val target = File(directory, id)

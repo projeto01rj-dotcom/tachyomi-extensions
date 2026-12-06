@@ -31,15 +31,13 @@ class MegaPageInterceptor(private val archives: MegaArchiveCache) : Interceptor 
     companion object {
         private const val HOST = "mega.local"
 
-        fun pageUrl(id: String, key: String, index: Int) =
-            "http://$HOST/cbz/$id/$index".toHttpUrl().newBuilder()
-                .addQueryParameter("key", key)
-                .build()
+        fun pageUrl(id: String, key: String, index: Int) = "http://$HOST/cbz/$id/$index".toHttpUrl().newBuilder()
+            .addQueryParameter("key", key)
+            .build()
 
-        private fun decodeKey(value: String): ByteArray =
-            android.util.Base64.decode(
-                value.replace('-', '+').replace('_', '/').padEnd((value.length + 3) / 4 * 4, '='),
-                android.util.Base64.DEFAULT,
-            )
+        private fun decodeKey(value: String): ByteArray = android.util.Base64.decode(
+            value.replace('-', '+').replace('_', '/').padEnd((value.length + 3) / 4 * 4, '='),
+            android.util.Base64.DEFAULT,
+        )
     }
 }
