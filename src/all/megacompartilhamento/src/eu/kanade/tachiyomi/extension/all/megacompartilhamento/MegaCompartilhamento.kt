@@ -8,6 +8,7 @@ import androidx.preference.EditTextPreference
 import androidx.preference.PreferenceScreen
 import eu.kanade.tachiyomi.lib.archive.ArchiveKind
 import eu.kanade.tachiyomi.lib.archive.NaturalOrder
+import eu.kanade.tachiyomi.network.GET
 import eu.kanade.tachiyomi.network.POST
 import eu.kanade.tachiyomi.source.ConfigurableSource
 import eu.kanade.tachiyomi.source.model.FilterList
@@ -158,7 +159,9 @@ abstract class MegaCompartilhamento :
     }
 
     override fun imageRequest(page: Page): Request {
-        val parts = page.imageUrl!!.removePrefix("mega://").split('!', limit = 2)
+        val imageUrl = page.imageUrl!!
+        if (imageUrl.startsWith("http://mega.local/")) return GET(imageUrl)
+        val parts = imageUrl.removePrefix("mega://").split('!', limit = 2)
         return megaRequest(downloadRequest(parts[0]), host = apiHost).newBuilder()
             .header(KEY_HEADER, parts[1])
             .build()
