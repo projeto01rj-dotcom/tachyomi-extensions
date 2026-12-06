@@ -1,0 +1,25 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-06T01:59:02Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "420fac61-50f6-43ee-aa31-5cdd02d68833",
+      "title": "Disgusting Otaku, Become an Idol!",
+      "url": "https://mangadex.org/title/420fac61-50f6-43ee-aa31-5cdd02d68833"
+    },
+    {
+      "source": "mangadex",
+      "key": "94be07be-2a8f-4557-a575-7a26a8a6194e",
+      "title": "Captain Tsubasa",
+      "url": "https://mangadex.org/title/94be07be-2a8f-4557-a575-7a26a8a6194e"
+    },
+    {
+      "source": "mangadex",
+      "key": "bbdaa3a3-ea49-4f12-9e1c-baa452f0830d",
+      "title": "It Shows on Your Face, Ichijou-San",
+      "url": "https://mangadex.org/title/bbdaa3a3-ea49-4f12-9e1c-baa452f0830d"
+    }
+  ],
+  "removed": []
+}

@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-05T20:45:28Z",
+  "updated_at": "2026-12-06T01:59:02Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16698,6 +16698,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-05T20:45:28Z",
+      "removed_at": null
+    },
+    "420fac61-50f6-43ee-aa31-5cdd02d68833": {
+      "title": "Disgusting Otaku, Become an Idol!",
+      "url": "https://mangadex.org/title/420fac61-50f6-43ee-aa31-5cdd02d68833",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T01:59:02Z",
+      "removed_at": null
+    },
+    "94be07be-2a8f-4557-a575-7a26a8a6194e": {
+      "title": "Captain Tsubasa",
+      "url": "https://mangadex.org/title/94be07be-2a8f-4557-a575-7a26a8a6194e",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T01:59:02Z",
+      "removed_at": null
+    },
+    "bbdaa3a3-ea49-4f12-9e1c-baa452f0830d": {
+      "title": "It Shows on Your Face, Ichijou-San",
+      "url": "https://mangadex.org/title/bbdaa3a3-ea49-4f12-9e1c-baa452f0830d",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-06T01:59:02Z",
       "removed_at": null
     }
   }
