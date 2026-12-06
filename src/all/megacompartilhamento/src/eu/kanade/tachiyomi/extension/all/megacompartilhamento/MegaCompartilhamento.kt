@@ -236,16 +236,20 @@ abstract class MegaCompartilhamento :
                     ?: keyParts.firstOrNull { it[0] == parent }?.get(1)
                     ?: keyParts.lastOrNull()?.get(1)
                     ?: continue
-                val decryptingKey = if (sharedKeyPart != null || parent !in nodeIds) {
-                    shareKey
-                } else {
-                    folderKeys[parent] ?: continue
-                }
-                val rawKey = runCatching { decryptKey(decode(encryptedNodeKey), decryptingKey) }.getOrNull()
-                    ?: continue
                 val attributes = obj["a"]?.jsonPrimitive?.content ?: continue
-                val name = decryptAttributes(decode(attributes), if (type == 0) xorKey(rawKey) else rawKey)
-                    ?: continue
+                val candidateKeys = buildList {
+                    add(shareKey)
+                    folderKeys[parent]?.let(::add)
+                }.distinctBy { it.contentToString() }
+                val resolved = candidateKeys.firstNotNullOfOrNull { decryptingKey ->
+                    val rawKey = runCatching { decryptKey(decode(encryptedNodeKey), decryptingKey) }.getOrNull()
+                        ?: return@firstNotNullOfOrNull null
+                    val name = decryptAttributes(decode(attributes), if (type == 0) xorKey(rawKey) else rawKey)
+                        ?: return@firstNotNullOfOrNull null
+                    rawKey to name
+                } ?: continue
+                val rawKey = resolved.first
+                val name = resolved.second
                 if (type == 1) folderKeys[id] = rawKey
                 nodes += Node(id, parent, type, name, rawKey)
                 iterator.remove()
