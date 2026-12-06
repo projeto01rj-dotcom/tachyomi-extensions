@@ -201,7 +201,7 @@ abstract class MegaCompartilhamento :
 
     private fun megaRequest(payload: JsonObject, parent: String? = null, host: String = apiHost): Request {
         val body = buildJsonArray { add(payload) }.toString().toRequestBody("application/json".toMediaType())
-        val publicFolder = payload["a"]?.jsonPrimitive?.content == "f"
+        val publicFolder = payload["a"]?.jsonPrimitive?.content in setOf("f", "g")
         val url = "$host/cs?id=${System.currentTimeMillis()}" +
             (if (publicFolder) "&n=${shareParts().first}" else "") +
             (parent?.let { "&manga=$it" } ?: "")
