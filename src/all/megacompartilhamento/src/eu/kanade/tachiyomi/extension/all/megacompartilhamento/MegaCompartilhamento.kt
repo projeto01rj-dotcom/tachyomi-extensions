@@ -7,6 +7,7 @@ import android.util.Base64
 import androidx.preference.EditTextPreference
 import androidx.preference.PreferenceScreen
 import eu.kanade.tachiyomi.lib.archive.ArchiveKind
+import eu.kanade.tachiyomi.lib.archive.NaturalOrder
 import eu.kanade.tachiyomi.network.POST
 import eu.kanade.tachiyomi.source.ConfigurableSource
 import eu.kanade.tachiyomi.source.model.FilterList
@@ -143,7 +144,7 @@ abstract class MegaCompartilhamento :
         val nodes = parseNodes(response)
         var index = 0
         return nodes.filter { it.parent == id && it.type == 0 }
-            .sortedBy { naturalKey(it.name) }
+            .sortedWith(compareBy(NaturalOrder) { it.name })
             .flatMap { node ->
                 if (node.isCbz()) {
                     val count = archiveCache.pageCount(node.id, node.key)
@@ -293,8 +294,6 @@ abstract class MegaCompartilhamento :
     private fun decode(value: String): ByteArray = Base64.decode(value.replace('-', '+').replace('_', '/').padEnd((value.length + 3) / 4 * 4, '='), Base64.DEFAULT)
     private fun encode(value: ByteArray): String = Base64.encodeToString(value, Base64.NO_WRAP or Base64.URL_SAFE)
     private fun chapterNumber(name: String): Float = Regex("(?:chapter|capitulo|capítulo)\\s*([0-9]+(?:\\.[0-9]+)?)", RegexOption.IGNORE_CASE).find(name)?.groupValues?.get(1)?.toFloatOrNull() ?: -1f
-    private fun naturalKey(value: String): List<String> = Regex("\\d+|\\D+").findAll(value.lowercase()).map { it.value }.toList()
-
     private fun String.normalizedName(): String = java.text.Normalizer
         .normalize(this, java.text.Normalizer.Form.NFD)
         .replace("\\p{Mn}+".toRegex(), "")
