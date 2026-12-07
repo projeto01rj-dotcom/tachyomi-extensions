@@ -1,0 +1,40 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-07T23:06:41Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "3422cc56-814e-4b68-88ab-e77daf3a763e",
+      "title": "Sakura Wants To Be Insulted",
+      "url": "https://mangadex.org/title/3422cc56-814e-4b68-88ab-e77daf3a763e"
+    },
+    {
+      "source": "mangadex",
+      "key": "d4b74b3a-6be3-4916-bc9c-ad2158f23dd0",
+      "title": "Record of Wortenia War",
+      "url": "https://mangadex.org/title/d4b74b3a-6be3-4916-bc9c-ad2158f23dd0"
+    },
+    {
+      "source": "mangadex",
+      "key": "f898761d-a6b0-4ac9-b78b-50021eb93205",
+      "title": "Fate/Grand Order -Epic of Remnant- Pseudo-Singularity I: Quarantined Territory of Malice, Shinjuku - Shinjuku Phantom Incident",
+      "url": "https://mangadex.org/title/f898761d-a6b0-4ac9-b78b-50021eb93205"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "fd917921-5e97-479f-b22c-5d7f00e1c830",
+      "title": "JoJo's Bizarre Adventure, Part 5: Golden Wind - Digital Colored Comics",
+      "url": "https://mangadex.org/title/fd917921-5e97-479f-b22c-5d7f00e1c830",
+      "removed_at": "2026-12-07T23:06:41Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "9e76dadd-e0c6-452a-9f7d-b9f2ae85bc35",
+      "title": "The Hitman Stans",
+      "url": "https://mangadex.org/title/9e76dadd-e0c6-452a-9f7d-b9f2ae85bc35",
+      "removed_at": "2026-12-07T23:06:41Z"
+    }
+  ]
+}

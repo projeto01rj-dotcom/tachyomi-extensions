@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-07T09:15:55Z",
+  "updated_at": "2026-12-07T23:06:41Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15989,9 +15989,10 @@
       "title": "JoJo's Bizarre Adventure, Part 5: Golden Wind - Digital Colored Comics",
       "url": "https://mangadex.org/title/fd917921-5e97-479f-b22c-5d7f00e1c830",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-22T23:42:48Z",
-      "removed_at": null
+      "removed_at": "2026-12-07T23:06:41Z",
+      "removed_by_source": true
     },
     "a3d8d4b6-5365-4994-b0b2-e76ffaded8cf": {
       "title": "Hebizuka-san Wants to Eat Her Senpai",
@@ -16462,9 +16463,10 @@
       "title": "The Hitman Stans",
       "url": "https://mangadex.org/title/9e76dadd-e0c6-452a-9f7d-b9f2ae85bc35",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-02T03:15:43Z",
-      "removed_at": null
+      "removed_at": "2026-12-07T23:06:41Z",
+      "removed_by_source": true
     },
     "abc9b5c1-7ac4-4b1b-ab30-578e28d3f1a3": {
       "title": "Kuni ni Sute Rareta Rakuin Yuusha, Youjo ni Hirowarete Shiawasena Slow Life wo Hajimeru",
@@ -16800,6 +16802,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-07T09:15:55Z",
+      "removed_at": null
+    },
+    "3422cc56-814e-4b68-88ab-e77daf3a763e": {
+      "title": "Sakura Wants To Be Insulted",
+      "url": "https://mangadex.org/title/3422cc56-814e-4b68-88ab-e77daf3a763e",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-07T23:06:41Z",
+      "removed_at": null
+    },
+    "d4b74b3a-6be3-4916-bc9c-ad2158f23dd0": {
+      "title": "Record of Wortenia War",
+      "url": "https://mangadex.org/title/d4b74b3a-6be3-4916-bc9c-ad2158f23dd0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-07T23:06:41Z",
+      "removed_at": null
+    },
+    "f898761d-a6b0-4ac9-b78b-50021eb93205": {
+      "title": "Fate/Grand Order -Epic of Remnant- Pseudo-Singularity I: Quarantined Territory of Malice, Shinjuku - Shinjuku Phantom Incident",
+      "url": "https://mangadex.org/title/f898761d-a6b0-4ac9-b78b-50021eb93205",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-07T23:06:41Z",
       "removed_at": null
     }
   }
