@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-07T00:49:15Z",
+  "updated_at": "2026-12-07T09:15:55Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16418,17 +16418,19 @@
       "title": "I'm curious about the girl who's always hanging out next to the popular girl.",
       "url": "https://mangadex.org/title/8e015b2f-a690-479f-bcfc-37100a13bbc1",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-01T06:20:09Z",
-      "removed_at": null
+      "removed_at": "2026-12-07T09:15:55Z",
+      "removed_by_source": true
     },
     "b49b87d2-c1f7-47dd-a79a-df11cbf1b0e8": {
       "title": "Cookie Run: Science Basics",
       "url": "https://mangadex.org/title/b49b87d2-c1f7-47dd-a79a-df11cbf1b0e8",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-01T06:20:09Z",
-      "removed_at": null
+      "removed_at": "2026-12-07T09:15:55Z",
+      "removed_by_source": true
     },
     "d1c0d3f9-f359-467c-8474-0b2ea8e06f3d": {
       "title": "Bocchi-sensei! Teach me MangaDex! [OBSOLETE]",
@@ -16790,6 +16792,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-07T00:49:15Z",
+      "removed_at": null
+    },
+    "8ac205e8-d337-4b38-9da9-d508a483c644": {
+      "title": "The Gyaru Sitting Next to Me",
+      "url": "https://mangadex.org/title/8ac205e8-d337-4b38-9da9-d508a483c644",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-07T09:15:55Z",
       "removed_at": null
     }
   }

@@ -1,0 +1,28 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-07T09:15:55Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "8ac205e8-d337-4b38-9da9-d508a483c644",
+      "title": "The Gyaru Sitting Next to Me",
+      "url": "https://mangadex.org/title/8ac205e8-d337-4b38-9da9-d508a483c644"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "8e015b2f-a690-479f-bcfc-37100a13bbc1",
+      "title": "I'm curious about the girl who's always hanging out next to the popular girl.",
+      "url": "https://mangadex.org/title/8e015b2f-a690-479f-bcfc-37100a13bbc1",
+      "removed_at": "2026-12-07T09:15:55Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "b49b87d2-c1f7-47dd-a79a-df11cbf1b0e8",
+      "title": "Cookie Run: Science Basics",
+      "url": "https://mangadex.org/title/b49b87d2-c1f7-47dd-a79a-df11cbf1b0e8",
+      "removed_at": "2026-12-07T09:15:55Z"
+    }
+  ]
+}
