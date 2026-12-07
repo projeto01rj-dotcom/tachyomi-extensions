@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-06T18:47:54Z",
+  "updated_at": "2026-12-07T00:49:15Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16434,17 +16434,19 @@
       "title": "Bocchi-sensei! Teach me MangaDex! [OBSOLETE]",
       "url": "https://mangadex.org/title/d1c0d3f9-f359-467c-8474-0b2ea8e06f3d",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-01T06:20:09Z",
-      "removed_at": null
+      "removed_at": "2026-12-07T00:49:15Z",
+      "removed_by_source": true
     },
     "e23c3c00-67bc-4a41-8345-d3c290f0c113": {
       "title": "My Contract Husband Resembles the Male Protagonist",
       "url": "https://mangadex.org/title/e23c3c00-67bc-4a41-8345-d3c290f0c113",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-01T06:20:09Z",
-      "removed_at": null
+      "removed_at": "2026-12-07T00:49:15Z",
+      "removed_by_source": true
     },
     "5c21aab3-dba7-46fd-be36-6c860a22d950": {
       "title": "Wild West Murim",
@@ -16772,6 +16774,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-06T18:47:54Z",
+      "removed_at": null
+    },
+    "95a1c518-98f1-44a8-9f5d-5d2b35358a9a": {
+      "title": "Even if My Only Strength is Water Magic, Having Modern Knowledge Should be Sufficient, Right?",
+      "url": "https://mangadex.org/title/95a1c518-98f1-44a8-9f5d-5d2b35358a9a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-07T00:49:15Z",
+      "removed_at": null
+    },
+    "a787b10a-02d0-46c0-8236-0d01d69ad4a3": {
+      "title": "Naruto (Official Colored)",
+      "url": "https://mangadex.org/title/a787b10a-02d0-46c0-8236-0d01d69ad4a3",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-07T00:49:15Z",
       "removed_at": null
     }
   }
