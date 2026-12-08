@@ -1,0 +1,39 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-08T08:23:17Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "0f237a5f-07ad-4e43-bbd9-2a320694434d",
+      "title": "The Rising of the Shield Hero",
+      "url": "https://mangadex.org/title/0f237a5f-07ad-4e43-bbd9-2a320694434d"
+    },
+    {
+      "source": "mangadex",
+      "key": "25207a08-73d7-42cd-98c7-c954bff6338c",
+      "title": "For Some Reason, the Scary Girl in the Seat Next to Me Is “Super Sweet” to Me",
+      "url": "https://mangadex.org/title/25207a08-73d7-42cd-98c7-c954bff6338c"
+    },
+    {
+      "source": "mangadex",
+      "key": "28be05d2-a767-4429-8e4e-19e4e196f42e",
+      "title": "Kakushigoto: My Dad's Secret Ambition",
+      "url": "https://mangadex.org/title/28be05d2-a767-4429-8e4e-19e4e196f42e"
+    },
+    {
+      "source": "mangadex",
+      "key": "fc671773-a9e7-4cb3-810c-eea9f9bfee2b",
+      "title": "After-School Duty",
+      "url": "https://mangadex.org/title/fc671773-a9e7-4cb3-810c-eea9f9bfee2b"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "a2ec1288-3532-4b42-af96-9fb8195b835c",
+      "title": "Shinu Hodo Sukitte Ittajan.",
+      "url": "https://mangadex.org/title/a2ec1288-3532-4b42-af96-9fb8195b835c",
+      "removed_at": "2026-12-08T08:23:17Z"
+    }
+  ]
+}

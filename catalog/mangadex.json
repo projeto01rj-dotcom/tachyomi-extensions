@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-07T23:06:41Z",
+  "updated_at": "2026-12-08T08:23:17Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16512,9 +16512,10 @@
       "title": "Shinu Hodo Sukitte Ittajan.",
       "url": "https://mangadex.org/title/a2ec1288-3532-4b42-af96-9fb8195b835c",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-03T02:49:49Z",
-      "removed_at": null
+      "removed_at": "2026-12-08T08:23:17Z",
+      "removed_by_source": true
     },
     "e563a8e9-a730-4216-ba42-734aee59b3f3": {
       "title": "The Meals Of A Single Woman (26) At Her Limit",
@@ -16826,6 +16827,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-07T23:06:41Z",
+      "removed_at": null
+    },
+    "0f237a5f-07ad-4e43-bbd9-2a320694434d": {
+      "title": "The Rising of the Shield Hero",
+      "url": "https://mangadex.org/title/0f237a5f-07ad-4e43-bbd9-2a320694434d",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T08:23:17Z",
+      "removed_at": null
+    },
+    "25207a08-73d7-42cd-98c7-c954bff6338c": {
+      "title": "For Some Reason, the Scary Girl in the Seat Next to Me Is “Super Sweet” to Me",
+      "url": "https://mangadex.org/title/25207a08-73d7-42cd-98c7-c954bff6338c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T08:23:17Z",
+      "removed_at": null
+    },
+    "28be05d2-a767-4429-8e4e-19e4e196f42e": {
+      "title": "Kakushigoto: My Dad's Secret Ambition",
+      "url": "https://mangadex.org/title/28be05d2-a767-4429-8e4e-19e4e196f42e",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T08:23:17Z",
+      "removed_at": null
+    },
+    "fc671773-a9e7-4cb3-810c-eea9f9bfee2b": {
+      "title": "After-School Duty",
+      "url": "https://mangadex.org/title/fc671773-a9e7-4cb3-810c-eea9f9bfee2b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T08:23:17Z",
       "removed_at": null
     }
   }
