@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-08T08:23:17Z",
+  "updated_at": "2026-12-08T20:40:40Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16488,25 +16488,28 @@
       "title": "Sem título",
       "url": "https://mangadex.org/title/4ee5e960-6329-4e1d-b038-93e8e0d53589",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-03T02:49:49Z",
-      "removed_at": null
+      "removed_at": "2026-12-08T20:40:40Z",
+      "removed_by_source": true
     },
     "5a7a5fa6-731e-41dd-8ec3-41dcdfd13776": {
       "title": "An Angel's Love at First Sight",
       "url": "https://mangadex.org/title/5a7a5fa6-731e-41dd-8ec3-41dcdfd13776",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-03T02:49:49Z",
-      "removed_at": null
+      "removed_at": "2026-12-08T20:40:40Z",
+      "removed_by_source": true
     },
     "5e9a2a3e-f992-4af4-a887-cd130460c9e5": {
       "title": "Baki's Way: \"Nomi no Sukune\" Arc",
       "url": "https://mangadex.org/title/5e9a2a3e-f992-4af4-a887-cd130460c9e5",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-03T02:49:49Z",
-      "removed_at": null
+      "removed_at": "2026-12-08T20:40:40Z",
+      "removed_by_source": true
     },
     "a2ec1288-3532-4b42-af96-9fb8195b835c": {
       "title": "Shinu Hodo Sukitte Ittajan.",
@@ -16521,9 +16524,10 @@
       "title": "The Meals Of A Single Woman (26) At Her Limit",
       "url": "https://mangadex.org/title/e563a8e9-a730-4216-ba42-734aee59b3f3",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-03T02:49:49Z",
-      "removed_at": null
+      "removed_at": "2026-12-08T20:40:40Z",
+      "removed_by_source": true
     },
     "14b81959-13ed-46eb-a277-da66f672acb5": {
       "title": "The World After the Fall",
@@ -16569,9 +16573,10 @@
       "title": "JoJo's Bizarre Adventure - 'Till we Eternally Rest (Doujinshi)",
       "url": "https://mangadex.org/title/b513ebdf-7c18-49d1-b537-bec9a3b7498a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T03:45:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-08T20:40:40Z",
+      "removed_by_source": true
     },
     "b5cac06d-27f1-48ba-8627-df834b15622a": {
       "title": "Fresh Pretty Cure!",
@@ -16593,9 +16598,10 @@
       "title": "Poppin' Poppin' Penalty",
       "url": "https://mangadex.org/title/fffb0c48-5c49-4240-99b5-cee0345f2192",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T03:45:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-08T20:40:40Z",
+      "removed_by_source": true
     },
     "0295d266-4870-4ea3-814b-35f9afc7a9fd": {
       "title": "The Friend's Sister",
@@ -16859,6 +16865,62 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-08T08:23:17Z",
+      "removed_at": null
+    },
+    "764e2437-58a1-4c87-86f9-5f555527d7ce": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/764e2437-58a1-4c87-86f9-5f555527d7ce",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T20:40:40Z",
+      "removed_at": null
+    },
+    "797c6902-0fde-4935-bbd5-f352eb003c99": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/797c6902-0fde-4935-bbd5-f352eb003c99",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T20:40:40Z",
+      "removed_at": null
+    },
+    "82757478-87b2-4064-a99e-5e628c700956": {
+      "title": "You Talk Too Much, So Just Shut It Already!",
+      "url": "https://mangadex.org/title/82757478-87b2-4064-a99e-5e628c700956",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T20:40:40Z",
+      "removed_at": null
+    },
+    "83d2b89c-664c-4195-9f24-a66878855952": {
+      "title": "The Tale of Zatoichi Noir",
+      "url": "https://mangadex.org/title/83d2b89c-664c-4195-9f24-a66878855952",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T20:40:40Z",
+      "removed_at": null
+    },
+    "9a7de37a-be71-4488-ae22-e27230dcb52c": {
+      "title": "Spending Christmas with the Sharp-Eyed Maid",
+      "url": "https://mangadex.org/title/9a7de37a-be71-4488-ae22-e27230dcb52c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T20:40:40Z",
+      "removed_at": null
+    },
+    "cc121572-858e-4bd2-b5f3-ef505eca0081": {
+      "title": "Hazure Skill: The Guild Member with a Worthless Skill Is Actually a Legendary Assassin",
+      "url": "https://mangadex.org/title/cc121572-858e-4bd2-b5f3-ef505eca0081",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T20:40:40Z",
+      "removed_at": null
+    },
+    "efbd7593-c29f-45ec-aacb-497029978136": {
+      "title": "Sensitive Boy",
+      "url": "https://mangadex.org/title/efbd7593-c29f-45ec-aacb-497029978136",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-08T20:40:40Z",
       "removed_at": null
     }
   }
