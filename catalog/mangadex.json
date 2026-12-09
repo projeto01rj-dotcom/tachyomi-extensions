@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-09T05:13:58Z",
+  "updated_at": "2026-12-09T19:13:17Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16152,9 +16152,10 @@
       "title": "The Banished Lifestyle Mage Who Aims to Be the Strongest Support ~Damage Dealer? No, I'm the Support!~",
       "url": "https://mangadex.org/title/3fc50a58-ad0a-4b41-b0b8-f9ac973632bb",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-26T19:11:20Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "9f2571b9-f1ba-42fd-82d2-6d371e79ae62": {
       "title": "Soara and the House of Monsters",
@@ -16543,25 +16544,28 @@
       "title": "Rokudenashi Majutsu Koushi to Akashic Records",
       "url": "https://mangadex.org/title/35b4d551-82d2-40c0-b070-62879f5f16f1",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T03:45:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "393f6175-a690-4d32-93de-f04eaf851db9": {
       "title": "I am Sera",
       "url": "https://mangadex.org/title/393f6175-a690-4d32-93de-f04eaf851db9",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T03:45:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "84ec6569-a03a-4a40-b82f-d3732c363fe1": {
       "title": "Kono Subarashii Sekai ni Shukufuku wo! - A Day of KazuMegu (Doujinshi)",
       "url": "https://mangadex.org/title/84ec6569-a03a-4a40-b82f-d3732c363fe1",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T03:45:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "951034a6-f967-49d0-bbbe-72e2344214f0": {
       "title": "Ryu's Road",
@@ -16584,17 +16588,19 @@
       "title": "Fresh Pretty Cure!",
       "url": "https://mangadex.org/title/b5cac06d-27f1-48ba-8627-df834b15622a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T03:45:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "ba132c0d-68fa-4a1b-8db4-ff00caeceb55": {
       "title": "Aroma-chan wa Konya mo Hazukashii",
       "url": "https://mangadex.org/title/ba132c0d-68fa-4a1b-8db4-ff00caeceb55",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T03:45:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "fffb0c48-5c49-4240-99b5-cee0345f2192": {
       "title": "Poppin' Poppin' Penalty",
@@ -16609,17 +16615,19 @@
       "title": "The Friend's Sister",
       "url": "https://mangadex.org/title/0295d266-4870-4ea3-814b-35f9afc7a9fd",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T13:50:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "238d617c-46d0-4358-b5e3-0eee7adde221": {
       "title": "On Your Hands and Knees, Begging Your Femboy Friend to Crossdress",
       "url": "https://mangadex.org/title/238d617c-46d0-4358-b5e3-0eee7adde221",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T13:50:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "29f07a76-e8e0-4fea-83b2-68eba5d11aab": {
       "title": "An Older Brother Who Wants to Be a Girl and a Younger Sister Who Wants to Be a Boy",
@@ -16633,9 +16641,10 @@
       "title": "It Shouldn’t Have Turned Out like This, Thought the Femboy",
       "url": "https://mangadex.org/title/bda01ee3-4126-4beb-bba2-23ca1ffefc22",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T13:50:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-09T19:13:17Z",
+      "removed_by_source": true
     },
     "32252a48-b20a-4a1d-b1b0-b46679bbae47": {
       "title": "Shimotsuki-san Likes the Mob: This Shy Girl is Only Sweet Towards Me",
@@ -16939,6 +16948,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-09T05:13:58Z",
+      "removed_at": null
+    },
+    "457fb754-d7fc-458b-b833-a223a2e9848a": {
+      "title": "My Older-Sister-like Childhood Friend Who Became a Gyaru Is Still...",
+      "url": "https://mangadex.org/title/457fb754-d7fc-458b-b833-a223a2e9848a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-09T19:13:17Z",
+      "removed_at": null
+    },
+    "4798a38e-8771-445e-a55f-e9ef641a77db": {
+      "title": "The Fox Girl Who Wants to Get Chummy With the Human Boy She Likes",
+      "url": "https://mangadex.org/title/4798a38e-8771-445e-a55f-e9ef641a77db",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-09T19:13:17Z",
+      "removed_at": null
+    },
+    "4e836868-6459-4c58-b3b3-92ee808a197f": {
+      "title": "The Path of an S-Class Adventurer: The Exiled Boy Becomes the World's Strongest with His True Ability, \"Weapon Master\"",
+      "url": "https://mangadex.org/title/4e836868-6459-4c58-b3b3-92ee808a197f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-09T19:13:17Z",
       "removed_at": null
     }
   }
