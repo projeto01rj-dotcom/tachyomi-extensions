@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-08T20:40:40Z",
+  "ran_at": "2026-12-09T05:13:58Z",
   "changed": true,
   "sources": {
     "mangadex": {
       "ok": true,
       "present": 500,
-      "registered": 1888,
-      "added": 7,
-      "removed": 6
+      "registered": 1890,
+      "added": 2,
+      "removed": 2
     },
     "saikai": {
       "ok": false,
@@ -25,5 +25,5 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noxmangas.org/releases?page=1"
     }
   },
-  "removed": 6
+  "removed": 2
 }

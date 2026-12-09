@@ -1,0 +1,34 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-09T05:13:58Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "9fc391db-1810-4e72-842d-8151155bbe0f",
+      "title": "Uesugi-kun Wants to Quit Being a Girl",
+      "url": "https://mangadex.org/title/9fc391db-1810-4e72-842d-8151155bbe0f"
+    },
+    {
+      "source": "mangadex",
+      "key": "b3a16bc0-bfe4-4020-a825-18b49fd85aba",
+      "title": "Sorry, I like you",
+      "url": "https://mangadex.org/title/b3a16bc0-bfe4-4020-a825-18b49fd85aba"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "2b5c2f34-6de4-4a81-8671-bca8c9409f79",
+      "title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+      "url": "https://mangadex.org/title/2b5c2f34-6de4-4a81-8671-bca8c9409f79",
+      "removed_at": "2026-12-09T05:13:58Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "14b81959-13ed-46eb-a277-da66f672acb5",
+      "title": "The World After the Fall",
+      "url": "https://mangadex.org/title/14b81959-13ed-46eb-a277-da66f672acb5",
+      "removed_at": "2026-12-09T05:13:58Z"
+    }
+  ]
+}
