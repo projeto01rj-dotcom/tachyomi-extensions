@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-09T19:13:17Z",
+  "updated_at": "2026-12-10T08:26:57Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -11680,9 +11680,10 @@
       "title": "The Ghostly Doctor",
       "url": "https://mangadex.org/title/e900135b-8eba-4d29-85c9-db3d5ae885c7",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-10-14T18:05:04Z",
-      "removed_at": null
+      "removed_at": "2026-12-10T08:26:57Z",
+      "removed_by_source": true
     },
     "d587a5c2-842a-4fc5-a323-cddb5e41a2cb": {
       "title": "Scooped up by an S-Rank Adventurer! This White Mage Is One Heck of a Healer",
@@ -15705,9 +15706,10 @@
       "title": "A Tale of Adventure About Pouring 25 Years of Life into a Useless Skill and Now It Being the Strongest",
       "url": "https://mangadex.org/title/28bf349e-41e5-4443-84f0-f0581752519b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-19T17:30:13Z",
-      "removed_at": null
+      "removed_at": "2026-12-10T08:26:57Z",
+      "removed_by_source": true
     },
     "323da437-2cdf-4a08-b91b-374c806f753c": {
       "title": "Sasori",
@@ -16633,9 +16635,10 @@
       "title": "An Older Brother Who Wants to Be a Girl and a Younger Sister Who Wants to Be a Boy",
       "url": "https://mangadex.org/title/29f07a76-e8e0-4fea-83b2-68eba5d11aab",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T13:50:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-10T08:26:57Z",
+      "removed_by_source": true
     },
     "bda01ee3-4126-4beb-bba2-23ca1ffefc22": {
       "title": "It Shouldn’t Have Turned Out like This, Thought the Femboy",
@@ -16666,9 +16669,10 @@
       "title": "Sem título",
       "url": "https://mangadex.org/title/56f7e1ce-2e3f-434d-ae61-f969549d922e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T21:45:08Z",
-      "removed_at": null
+      "removed_at": "2026-12-10T08:26:57Z",
+      "removed_by_source": true
     },
     "03c58f34-412f-4459-a76e-db0093b4a422": {
       "title": "That One Classmate Makes Me Question My Own Masculinity",
@@ -16972,6 +16976,70 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-09T19:13:17Z",
+      "removed_at": null
+    },
+    "10a4985d-0713-462e-a9d6-767bf91e4fd7": {
+      "title": "Helck",
+      "url": "https://mangadex.org/title/10a4985d-0713-462e-a9d6-767bf91e4fd7",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-10T08:26:57Z",
+      "removed_at": null
+    },
+    "262ed105-86c5-4ee2-a3dc-b864525b2648": {
+      "title": "The Terrifying Devil Won't Let Me Go Back to Work",
+      "url": "https://mangadex.org/title/262ed105-86c5-4ee2-a3dc-b864525b2648",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-10T08:26:57Z",
+      "removed_at": null
+    },
+    "609da7ab-805e-4613-99ec-f486ed56bec9": {
+      "title": "They are here! Powerpuff Girls Z!",
+      "url": "https://mangadex.org/title/609da7ab-805e-4613-99ec-f486ed56bec9",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-10T08:26:57Z",
+      "removed_at": null
+    },
+    "b7400612-94f9-4daf-bb66-e84733d3fed4": {
+      "title": "Until the Dull Glistens in the Colour of the Rainbow",
+      "url": "https://mangadex.org/title/b7400612-94f9-4daf-bb66-e84733d3fed4",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-10T08:26:57Z",
+      "removed_at": null
+    },
+    "b82b2ae1-2de9-4253-aa48-5de7200882a0": {
+      "title": "Good Morning, Great Old One",
+      "url": "https://mangadex.org/title/b82b2ae1-2de9-4253-aa48-5de7200882a0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-10T08:26:57Z",
+      "removed_at": null
+    },
+    "c9a68c3d-cb2f-4d86-aff5-14eb3218d493": {
+      "title": "Poetry Girl",
+      "url": "https://mangadex.org/title/c9a68c3d-cb2f-4d86-aff5-14eb3218d493",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-10T08:26:57Z",
+      "removed_at": null
+    },
+    "f1d82e50-4c28-4621-a470-8f107eddeccd": {
+      "title": "The Otherworldly Genius Method Actor",
+      "url": "https://mangadex.org/title/f1d82e50-4c28-4621-a470-8f107eddeccd",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-10T08:26:57Z",
+      "removed_at": null
+    },
+    "f5ccab9c-da1f-4d7c-876b-bb0094cfc64b": {
+      "title": "Eunos",
+      "url": "https://mangadex.org/title/f5ccab9c-da1f-4d7c-876b-bb0094cfc64b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-10T08:26:57Z",
       "removed_at": null
     }
   }

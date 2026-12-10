@@ -1,0 +1,84 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-10T08:26:57Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "10a4985d-0713-462e-a9d6-767bf91e4fd7",
+      "title": "Helck",
+      "url": "https://mangadex.org/title/10a4985d-0713-462e-a9d6-767bf91e4fd7"
+    },
+    {
+      "source": "mangadex",
+      "key": "262ed105-86c5-4ee2-a3dc-b864525b2648",
+      "title": "The Terrifying Devil Won't Let Me Go Back to Work",
+      "url": "https://mangadex.org/title/262ed105-86c5-4ee2-a3dc-b864525b2648"
+    },
+    {
+      "source": "mangadex",
+      "key": "609da7ab-805e-4613-99ec-f486ed56bec9",
+      "title": "They are here! Powerpuff Girls Z!",
+      "url": "https://mangadex.org/title/609da7ab-805e-4613-99ec-f486ed56bec9"
+    },
+    {
+      "source": "mangadex",
+      "key": "b7400612-94f9-4daf-bb66-e84733d3fed4",
+      "title": "Until the Dull Glistens in the Colour of the Rainbow",
+      "url": "https://mangadex.org/title/b7400612-94f9-4daf-bb66-e84733d3fed4"
+    },
+    {
+      "source": "mangadex",
+      "key": "b82b2ae1-2de9-4253-aa48-5de7200882a0",
+      "title": "Good Morning, Great Old One",
+      "url": "https://mangadex.org/title/b82b2ae1-2de9-4253-aa48-5de7200882a0"
+    },
+    {
+      "source": "mangadex",
+      "key": "c9a68c3d-cb2f-4d86-aff5-14eb3218d493",
+      "title": "Poetry Girl",
+      "url": "https://mangadex.org/title/c9a68c3d-cb2f-4d86-aff5-14eb3218d493"
+    },
+    {
+      "source": "mangadex",
+      "key": "f1d82e50-4c28-4621-a470-8f107eddeccd",
+      "title": "The Otherworldly Genius Method Actor",
+      "url": "https://mangadex.org/title/f1d82e50-4c28-4621-a470-8f107eddeccd"
+    },
+    {
+      "source": "mangadex",
+      "key": "f5ccab9c-da1f-4d7c-876b-bb0094cfc64b",
+      "title": "Eunos",
+      "url": "https://mangadex.org/title/f5ccab9c-da1f-4d7c-876b-bb0094cfc64b"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "e900135b-8eba-4d29-85c9-db3d5ae885c7",
+      "title": "The Ghostly Doctor",
+      "url": "https://mangadex.org/title/e900135b-8eba-4d29-85c9-db3d5ae885c7",
+      "removed_at": "2026-12-10T08:26:57Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "28bf349e-41e5-4443-84f0-f0581752519b",
+      "title": "A Tale of Adventure About Pouring 25 Years of Life into a Useless Skill and Now It Being the Strongest",
+      "url": "https://mangadex.org/title/28bf349e-41e5-4443-84f0-f0581752519b",
+      "removed_at": "2026-12-10T08:26:57Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "29f07a76-e8e0-4fea-83b2-68eba5d11aab",
+      "title": "An Older Brother Who Wants to Be a Girl and a Younger Sister Who Wants to Be a Boy",
+      "url": "https://mangadex.org/title/29f07a76-e8e0-4fea-83b2-68eba5d11aab",
+      "removed_at": "2026-12-10T08:26:57Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "56f7e1ce-2e3f-434d-ae61-f969549d922e",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/56f7e1ce-2e3f-434d-ae61-f969549d922e",
+      "removed_at": "2026-12-10T08:26:57Z"
+    }
+  ]
+}
