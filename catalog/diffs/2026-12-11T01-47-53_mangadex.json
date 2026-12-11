@@ -1,0 +1,73 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-11T01:47:53Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "77bdd559-482e-44b3-8c73-cd7b615329df",
+      "title": "TS Zombie Virus",
+      "url": "https://mangadex.org/title/77bdd559-482e-44b3-8c73-cd7b615329df"
+    },
+    {
+      "source": "mangadex",
+      "key": "79aba376-0181-4969-936a-aad19f29da88",
+      "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
+      "url": "https://mangadex.org/title/79aba376-0181-4969-936a-aad19f29da88"
+    },
+    {
+      "source": "mangadex",
+      "key": "98052ef1-49a9-4722-a8f5-60baac437e2e",
+      "title": "The Devil is a Part-Timer!",
+      "url": "https://mangadex.org/title/98052ef1-49a9-4722-a8f5-60baac437e2e"
+    },
+    {
+      "source": "mangadex",
+      "key": "aac3ff3d-5e87-4213-aa01-3d03e5a3db76",
+      "title": "20xx-nen Level Up Saigai: Kami Kara Sazukarishi Arata Naru Chikara",
+      "url": "https://mangadex.org/title/aac3ff3d-5e87-4213-aa01-3d03e5a3db76"
+    },
+    {
+      "source": "mangadex",
+      "key": "c7421641-dc50-4a3c-80a5-5cdcb2cae890",
+      "title": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀",
+      "url": "https://mangadex.org/title/c7421641-dc50-4a3c-80a5-5cdcb2cae890"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "d104c1c3-5d20-484d-9f36-24f149a6c889",
+      "title": "Something small and cute",
+      "url": "https://mangadex.org/title/d104c1c3-5d20-484d-9f36-24f149a6c889",
+      "removed_at": "2026-12-11T01:47:53Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "32252a48-b20a-4a1d-b1b0-b46679bbae47",
+      "title": "Shimotsuki-san Likes the Mob: This Shy Girl is Only Sweet Towards Me",
+      "url": "https://mangadex.org/title/32252a48-b20a-4a1d-b1b0-b46679bbae47",
+      "removed_at": "2026-12-11T01:47:53Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "03c58f34-412f-4459-a76e-db0093b4a422",
+      "title": "That One Classmate Makes Me Question My Own Masculinity",
+      "url": "https://mangadex.org/title/03c58f34-412f-4459-a76e-db0093b4a422",
+      "removed_at": "2026-12-11T01:47:53Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "1ae3ffbc-4754-4fb9-93e0-ac0ca8000ce6",
+      "title": "Getting into Ecchi Rom-com Situations",
+      "url": "https://mangadex.org/title/1ae3ffbc-4754-4fb9-93e0-ac0ca8000ce6",
+      "removed_at": "2026-12-11T01:47:53Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f2fa3a41-c11a-4b2d-899a-94f545fa8e46",
+      "title": "Gemini wa Otoshigoro",
+      "url": "https://mangadex.org/title/f2fa3a41-c11a-4b2d-899a-94f545fa8e46",
+      "removed_at": "2026-12-11T01:47:53Z"
+    }
+  ]
+}
