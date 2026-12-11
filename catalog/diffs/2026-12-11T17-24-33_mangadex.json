@@ -1,0 +1,46 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-11T17:24:33Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "7a29375a-13bc-4dcd-b42b-84bd204be080",
+      "title": "Dr. Frost",
+      "url": "https://mangadex.org/title/7a29375a-13bc-4dcd-b42b-84bd204be080"
+    },
+    {
+      "source": "mangadex",
+      "key": "8af494c5-f47c-48f8-81ee-a94ea9109302",
+      "title": "The Skirt Sings at the Landing",
+      "url": "https://mangadex.org/title/8af494c5-f47c-48f8-81ee-a94ea9109302"
+    },
+    {
+      "source": "mangadex",
+      "key": "a7f97411-a9a1-402d-9f11-fcd0168ed556",
+      "title": "The Emperor's Puppy (Pre-serialization)",
+      "url": "https://mangadex.org/title/a7f97411-a9a1-402d-9f11-fcd0168ed556"
+    },
+    {
+      "source": "mangadex",
+      "key": "c1335097-b9b6-452f-842b-50caa71fd9ea",
+      "title": "Shashin-bu no senpai",
+      "url": "https://mangadex.org/title/c1335097-b9b6-452f-842b-50caa71fd9ea"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "6e769716-df1e-4d66-89cc-32f3b46e17dc",
+      "title": "Damn Reincarnation",
+      "url": "https://mangadex.org/title/6e769716-df1e-4d66-89cc-32f3b46e17dc",
+      "removed_at": "2026-12-11T17:24:33Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "77fd8118-61b0-4b1f-95a6-2b839d754f81",
+      "title": "Reincarnated as a Sword",
+      "url": "https://mangadex.org/title/77fd8118-61b0-4b1f-95a6-2b839d754f81",
+      "removed_at": "2026-12-11T17:24:33Z"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-11T01:47:53Z",
+  "updated_at": "2026-12-11T17:24:33Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15483,9 +15483,10 @@
       "title": "Damn Reincarnation",
       "url": "https://mangadex.org/title/6e769716-df1e-4d66-89cc-32f3b46e17dc",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-16T08:48:27Z",
-      "removed_at": null
+      "removed_at": "2026-12-11T17:24:33Z",
+      "removed_by_source": true
     },
     "74112e07-9efd-4d57-8f2b-3d4ed5abcd5a": {
       "title": "What a Wonderful World!",
@@ -16731,9 +16732,10 @@
       "title": "Reincarnated as a Sword",
       "url": "https://mangadex.org/title/77fd8118-61b0-4b1f-95a6-2b839d754f81",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-05T20:45:28Z",
-      "removed_at": null
+      "removed_at": "2026-12-11T17:24:33Z",
+      "removed_by_source": true
     },
     "420fac61-50f6-43ee-aa31-5cdd02d68833": {
       "title": "Disgusting Otaku, Become an Idol!",
@@ -17085,6 +17087,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-11T01:47:53Z",
+      "removed_at": null
+    },
+    "7a29375a-13bc-4dcd-b42b-84bd204be080": {
+      "title": "Dr. Frost",
+      "url": "https://mangadex.org/title/7a29375a-13bc-4dcd-b42b-84bd204be080",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-11T17:24:33Z",
+      "removed_at": null
+    },
+    "8af494c5-f47c-48f8-81ee-a94ea9109302": {
+      "title": "The Skirt Sings at the Landing",
+      "url": "https://mangadex.org/title/8af494c5-f47c-48f8-81ee-a94ea9109302",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-11T17:24:33Z",
+      "removed_at": null
+    },
+    "a7f97411-a9a1-402d-9f11-fcd0168ed556": {
+      "title": "The Emperor's Puppy (Pre-serialization)",
+      "url": "https://mangadex.org/title/a7f97411-a9a1-402d-9f11-fcd0168ed556",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-11T17:24:33Z",
+      "removed_at": null
+    },
+    "c1335097-b9b6-452f-842b-50caa71fd9ea": {
+      "title": "Shashin-bu no senpai",
+      "url": "https://mangadex.org/title/c1335097-b9b6-452f-842b-50caa71fd9ea",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-11T17:24:33Z",
       "removed_at": null
     }
   }
