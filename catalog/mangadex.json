@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-11T17:24:33Z",
+  "updated_at": "2026-12-12T08:54:02Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16741,9 +16741,10 @@
       "title": "Disgusting Otaku, Become an Idol!",
       "url": "https://mangadex.org/title/420fac61-50f6-43ee-aa31-5cdd02d68833",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-06T01:59:02Z",
-      "removed_at": null
+      "removed_at": "2026-12-12T08:54:02Z",
+      "removed_by_source": true
     },
     "94be07be-2a8f-4557-a575-7a26a8a6194e": {
       "title": "Captain Tsubasa",
@@ -16765,9 +16766,10 @@
       "title": "Stray Cat & Wolf",
       "url": "https://mangadex.org/title/37e8bcef-918f-4220-ac81-53f3a5919304",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-06T10:01:06Z",
-      "removed_at": null
+      "removed_at": "2026-12-12T08:54:02Z",
+      "removed_by_source": true
     },
     "52ab10b8-d539-4839-9b31-7937fb08c813": {
       "title": "I Love Amy",
@@ -16781,9 +16783,10 @@
       "title": "Plant Monster Girl Diary ~I was a saint, but I was betrayed and reincarnated into Alraune, so from now on I will spend my plant life quietly while photosynthesizing~",
       "url": "https://mangadex.org/title/9f86feea-b572-4fba-9cf5-e328a3c67614",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-06T10:01:06Z",
-      "removed_at": null
+      "removed_at": "2026-12-12T08:54:02Z",
+      "removed_by_source": true
     },
     "7c418a1c-9241-451e-995a-31f673b4340a": {
       "title": "Sleepy Princess in the Demon Castle",
@@ -17119,6 +17122,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-11T17:24:33Z",
+      "removed_at": null
+    },
+    "01daae41-7093-477d-95e2-147aad1aee55": {
+      "title": "FRONT MISSION ～THE DRIVE～",
+      "url": "https://mangadex.org/title/01daae41-7093-477d-95e2-147aad1aee55",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-12T08:54:02Z",
+      "removed_at": null
+    },
+    "4a433d6b-f51a-4c2f-a183-85419fe98efc": {
+      "title": "Medalist",
+      "url": "https://mangadex.org/title/4a433d6b-f51a-4c2f-a183-85419fe98efc",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-12T08:54:02Z",
+      "removed_at": null
+    },
+    "e9dc373b-314c-44ff-9428-ae63319ae86b": {
+      "title": "Toradora!",
+      "url": "https://mangadex.org/title/e9dc373b-314c-44ff-9428-ae63319ae86b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-12T08:54:02Z",
       "removed_at": null
     }
   }

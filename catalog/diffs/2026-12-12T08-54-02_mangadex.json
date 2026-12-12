@@ -1,0 +1,47 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-12T08:54:02Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "01daae41-7093-477d-95e2-147aad1aee55",
+      "title": "FRONT MISSION ～THE DRIVE～",
+      "url": "https://mangadex.org/title/01daae41-7093-477d-95e2-147aad1aee55"
+    },
+    {
+      "source": "mangadex",
+      "key": "4a433d6b-f51a-4c2f-a183-85419fe98efc",
+      "title": "Medalist",
+      "url": "https://mangadex.org/title/4a433d6b-f51a-4c2f-a183-85419fe98efc"
+    },
+    {
+      "source": "mangadex",
+      "key": "e9dc373b-314c-44ff-9428-ae63319ae86b",
+      "title": "Toradora!",
+      "url": "https://mangadex.org/title/e9dc373b-314c-44ff-9428-ae63319ae86b"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "420fac61-50f6-43ee-aa31-5cdd02d68833",
+      "title": "Disgusting Otaku, Become an Idol!",
+      "url": "https://mangadex.org/title/420fac61-50f6-43ee-aa31-5cdd02d68833",
+      "removed_at": "2026-12-12T08:54:02Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "37e8bcef-918f-4220-ac81-53f3a5919304",
+      "title": "Stray Cat & Wolf",
+      "url": "https://mangadex.org/title/37e8bcef-918f-4220-ac81-53f3a5919304",
+      "removed_at": "2026-12-12T08:54:02Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "9f86feea-b572-4fba-9cf5-e328a3c67614",
+      "title": "Plant Monster Girl Diary ~I was a saint, but I was betrayed and reincarnated into Alraune, so from now on I will spend my plant life quietly while photosynthesizing~",
+      "url": "https://mangadex.org/title/9f86feea-b572-4fba-9cf5-e328a3c67614",
+      "removed_at": "2026-12-12T08:54:02Z"
+    }
+  ]
+}

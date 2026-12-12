@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-11T17:24:33Z",
+  "ran_at": "2026-12-12T08:54:02Z",
   "changed": true,
   "sources": {
     "mangadex": {
       "ok": true,
       "present": 500,
-      "registered": 1910,
-      "added": 4,
-      "removed": 2
+      "registered": 1913,
+      "added": 3,
+      "removed": 3
     },
     "saikai": {
       "ok": false,
@@ -15,7 +15,7 @@
     },
     "mangaonline": {
       "ok": true,
-      "present": 272,
+      "present": 0,
       "registered": 272,
       "added": 0,
       "removed": 0
@@ -25,5 +25,5 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noxmangas.org/releases?page=1"
     }
   },
-  "removed": 2
+  "removed": 3
 }
