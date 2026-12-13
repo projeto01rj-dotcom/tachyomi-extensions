@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-12T08:54:02Z",
+  "updated_at": "2026-12-13T00:45:50Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15395,9 +15395,10 @@
       "title": "Blue Orchestra",
       "url": "https://mangadex.org/title/7777c3aa-fe0f-47d6-8672-6a1d60a1a9e8",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-15T10:12:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-13T00:45:50Z",
+      "removed_by_source": true
     },
     "93d4f5c2-253d-49ee-9a8c-8684163757b2": {
       "title": "Witch on the Holy Night",
@@ -16792,41 +16793,46 @@
       "title": "Sleepy Princess in the Demon Castle",
       "url": "https://mangadex.org/title/7c418a1c-9241-451e-995a-31f673b4340a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-06T18:47:54Z",
-      "removed_at": null
+      "removed_at": "2026-12-13T00:45:50Z",
+      "removed_by_source": true
     },
     "7df6b14b-16b1-4835-bd22-58dccf59808b": {
       "title": "Tank Tankuro",
       "url": "https://mangadex.org/title/7df6b14b-16b1-4835-bd22-58dccf59808b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-06T18:47:54Z",
-      "removed_at": null
+      "removed_at": "2026-12-13T00:45:50Z",
+      "removed_by_source": true
     },
     "b753dae4-5c05-4a3a-aa03-70aa94da90ec": {
       "title": "Debut or Die!",
       "url": "https://mangadex.org/title/b753dae4-5c05-4a3a-aa03-70aa94da90ec",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-06T18:47:54Z",
-      "removed_at": null
+      "removed_at": "2026-12-13T00:45:50Z",
+      "removed_by_source": true
     },
     "95a1c518-98f1-44a8-9f5d-5d2b35358a9a": {
       "title": "Even if My Only Strength is Water Magic, Having Modern Knowledge Should be Sufficient, Right?",
       "url": "https://mangadex.org/title/95a1c518-98f1-44a8-9f5d-5d2b35358a9a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-07T00:49:15Z",
-      "removed_at": null
+      "removed_at": "2026-12-13T00:45:50Z",
+      "removed_by_source": true
     },
     "a787b10a-02d0-46c0-8236-0d01d69ad4a3": {
       "title": "Naruto (Official Colored)",
       "url": "https://mangadex.org/title/a787b10a-02d0-46c0-8236-0d01d69ad4a3",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-07T00:49:15Z",
-      "removed_at": null
+      "removed_at": "2026-12-13T00:45:50Z",
+      "removed_by_source": true
     },
     "8ac205e8-d337-4b38-9da9-d508a483c644": {
       "title": "The Gyaru Sitting Next to Me",
@@ -17146,6 +17152,46 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-12T08:54:02Z",
+      "removed_at": null
+    },
+    "11308313-0faa-4364-9ba2-0a02e9c02787": {
+      "title": "Female Character Manga Compilation",
+      "url": "https://mangadex.org/title/11308313-0faa-4364-9ba2-0a02e9c02787",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-13T00:45:50Z",
+      "removed_at": null
+    },
+    "751254d3-ba82-4f3d-9c3c-97c070469bff": {
+      "title": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
+      "url": "https://mangadex.org/title/751254d3-ba82-4f3d-9c3c-97c070469bff",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-13T00:45:50Z",
+      "removed_at": null
+    },
+    "9977816e-f921-46d3-85b4-1ffc0a139efa": {
+      "title": "DuskMaiden",
+      "url": "https://mangadex.org/title/9977816e-f921-46d3-85b4-1ffc0a139efa",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-13T00:45:50Z",
+      "removed_at": null
+    },
+    "a4896718-ecef-4701-8497-5ba07d4e89cc": {
+      "title": "I Killed the Main Player",
+      "url": "https://mangadex.org/title/a4896718-ecef-4701-8497-5ba07d4e89cc",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-13T00:45:50Z",
+      "removed_at": null
+    },
+    "f5bf9cc3-d003-47fe-bc76-99774b2a0562": {
+      "title": "Nichijou",
+      "url": "https://mangadex.org/title/f5bf9cc3-d003-47fe-bc76-99774b2a0562",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-13T00:45:50Z",
       "removed_at": null
     }
   }
