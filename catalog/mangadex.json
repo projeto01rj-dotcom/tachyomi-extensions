@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-13T00:45:50Z",
+  "updated_at": "2026-12-13T14:00:23Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16838,9 +16838,10 @@
       "title": "The Gyaru Sitting Next to Me",
       "url": "https://mangadex.org/title/8ac205e8-d337-4b38-9da9-d508a483c644",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-07T09:15:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-13T14:00:23Z",
+      "removed_by_source": true
     },
     "3422cc56-814e-4b68-88ab-e77daf3a763e": {
       "title": "Sakura Wants To Be Insulted",
@@ -17192,6 +17193,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-13T00:45:50Z",
+      "removed_at": null
+    },
+    "b4ce541c-5d03-47a8-beda-bbc09ad1ad16": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/b4ce541c-5d03-47a8-beda-bbc09ad1ad16",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-13T14:00:23Z",
+      "removed_at": null
+    },
+    "dbf8c3f9-345b-4ef2-a97c-53fe5cbe8139": {
+      "title": "Senpai, Will You Hire Me as a Housemaid?",
+      "url": "https://mangadex.org/title/dbf8c3f9-345b-4ef2-a97c-53fe5cbe8139",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-13T14:00:23Z",
       "removed_at": null
     }
   }

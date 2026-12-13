@@ -1,0 +1,27 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-13T14:00:23Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "b4ce541c-5d03-47a8-beda-bbc09ad1ad16",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/b4ce541c-5d03-47a8-beda-bbc09ad1ad16"
+    },
+    {
+      "source": "mangadex",
+      "key": "dbf8c3f9-345b-4ef2-a97c-53fe5cbe8139",
+      "title": "Senpai, Will You Hire Me as a Housemaid?",
+      "url": "https://mangadex.org/title/dbf8c3f9-345b-4ef2-a97c-53fe5cbe8139"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "8ac205e8-d337-4b38-9da9-d508a483c644",
+      "title": "The Gyaru Sitting Next to Me",
+      "url": "https://mangadex.org/title/8ac205e8-d337-4b38-9da9-d508a483c644",
+      "removed_at": "2026-12-13T14:00:23Z"
+    }
+  ]
+}
