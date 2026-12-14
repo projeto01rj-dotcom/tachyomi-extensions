@@ -1,0 +1,79 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-14T05:10:56Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "55f1461b-b2e2-479b-82b6-b7e6babee52b",
+      "title": "The Girl I Picked up in the Back Alley Turned out to Be the Heroine of a Bad Ending Otome Game",
+      "url": "https://mangadex.org/title/55f1461b-b2e2-479b-82b6-b7e6babee52b"
+    },
+    {
+      "source": "mangadex",
+      "key": "5eb1e122-f4bc-4b69-8ab1-906cdfb245a0",
+      "title": "The Reincarnated Vampire Wants an Afternoon Nap",
+      "url": "https://mangadex.org/title/5eb1e122-f4bc-4b69-8ab1-906cdfb245a0"
+    },
+    {
+      "source": "mangadex",
+      "key": "69423cb0-f99d-4d93-8fd3-f01bed85970a",
+      "title": "NARUTO: Tokubetsu Bangai-hen - After The Last",
+      "url": "https://mangadex.org/title/69423cb0-f99d-4d93-8fd3-f01bed85970a"
+    },
+    {
+      "source": "mangadex",
+      "key": "73322fd7-eb05-452a-a264-f852a20dc723",
+      "title": "What Do You Call This Trash?",
+      "url": "https://mangadex.org/title/73322fd7-eb05-452a-a264-f852a20dc723"
+    },
+    {
+      "source": "mangadex",
+      "key": "aceae7a9-54ba-4fb5-999f-29528a7e4a2a",
+      "title": "Bokura no Suki wa Warikirenai",
+      "url": "https://mangadex.org/title/aceae7a9-54ba-4fb5-999f-29528a7e4a2a"
+    },
+    {
+      "source": "mangadex",
+      "key": "dab973c8-3930-428f-85b2-2356d5412e05",
+      "title": "Tabletop Koshien",
+      "url": "https://mangadex.org/title/dab973c8-3930-428f-85b2-2356d5412e05"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "3422cc56-814e-4b68-88ab-e77daf3a763e",
+      "title": "Sakura Wants To Be Insulted",
+      "url": "https://mangadex.org/title/3422cc56-814e-4b68-88ab-e77daf3a763e",
+      "removed_at": "2026-12-14T05:10:56Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "d4b74b3a-6be3-4916-bc9c-ad2158f23dd0",
+      "title": "Record of Wortenia War",
+      "url": "https://mangadex.org/title/d4b74b3a-6be3-4916-bc9c-ad2158f23dd0",
+      "removed_at": "2026-12-14T05:10:56Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f898761d-a6b0-4ac9-b78b-50021eb93205",
+      "title": "Fate/Grand Order -Epic of Remnant- Pseudo-Singularity I: Quarantined Territory of Malice, Shinjuku - Shinjuku Phantom Incident",
+      "url": "https://mangadex.org/title/f898761d-a6b0-4ac9-b78b-50021eb93205",
+      "removed_at": "2026-12-14T05:10:56Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "25207a08-73d7-42cd-98c7-c954bff6338c",
+      "title": "For Some Reason, the Scary Girl in the Seat Next to Me Is “Super Sweet” to Me",
+      "url": "https://mangadex.org/title/25207a08-73d7-42cd-98c7-c954bff6338c",
+      "removed_at": "2026-12-14T05:10:56Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "fc671773-a9e7-4cb3-810c-eea9f9bfee2b",
+      "title": "After-School Duty",
+      "url": "https://mangadex.org/title/fc671773-a9e7-4cb3-810c-eea9f9bfee2b",
+      "removed_at": "2026-12-14T05:10:56Z"
+    }
+  ]
+}

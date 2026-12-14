@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-13T14:00:23Z",
+  "updated_at": "2026-12-14T05:10:56Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16847,25 +16847,28 @@
       "title": "Sakura Wants To Be Insulted",
       "url": "https://mangadex.org/title/3422cc56-814e-4b68-88ab-e77daf3a763e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-07T23:06:41Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T05:10:56Z",
+      "removed_by_source": true
     },
     "d4b74b3a-6be3-4916-bc9c-ad2158f23dd0": {
       "title": "Record of Wortenia War",
       "url": "https://mangadex.org/title/d4b74b3a-6be3-4916-bc9c-ad2158f23dd0",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-07T23:06:41Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T05:10:56Z",
+      "removed_by_source": true
     },
     "f898761d-a6b0-4ac9-b78b-50021eb93205": {
       "title": "Fate/Grand Order -Epic of Remnant- Pseudo-Singularity I: Quarantined Territory of Malice, Shinjuku - Shinjuku Phantom Incident",
       "url": "https://mangadex.org/title/f898761d-a6b0-4ac9-b78b-50021eb93205",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-07T23:06:41Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T05:10:56Z",
+      "removed_by_source": true
     },
     "0f237a5f-07ad-4e43-bbd9-2a320694434d": {
       "title": "The Rising of the Shield Hero",
@@ -16879,9 +16882,10 @@
       "title": "For Some Reason, the Scary Girl in the Seat Next to Me Is “Super Sweet” to Me",
       "url": "https://mangadex.org/title/25207a08-73d7-42cd-98c7-c954bff6338c",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T08:23:17Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T05:10:56Z",
+      "removed_by_source": true
     },
     "28be05d2-a767-4429-8e4e-19e4e196f42e": {
       "title": "Kakushigoto: My Dad's Secret Ambition",
@@ -16895,9 +16899,10 @@
       "title": "After-School Duty",
       "url": "https://mangadex.org/title/fc671773-a9e7-4cb3-810c-eea9f9bfee2b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T08:23:17Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T05:10:56Z",
+      "removed_by_source": true
     },
     "764e2437-58a1-4c87-86f9-5f555527d7ce": {
       "title": "Sem título",
@@ -17209,6 +17214,54 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-13T14:00:23Z",
+      "removed_at": null
+    },
+    "55f1461b-b2e2-479b-82b6-b7e6babee52b": {
+      "title": "The Girl I Picked up in the Back Alley Turned out to Be the Heroine of a Bad Ending Otome Game",
+      "url": "https://mangadex.org/title/55f1461b-b2e2-479b-82b6-b7e6babee52b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-14T05:10:56Z",
+      "removed_at": null
+    },
+    "5eb1e122-f4bc-4b69-8ab1-906cdfb245a0": {
+      "title": "The Reincarnated Vampire Wants an Afternoon Nap",
+      "url": "https://mangadex.org/title/5eb1e122-f4bc-4b69-8ab1-906cdfb245a0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-14T05:10:56Z",
+      "removed_at": null
+    },
+    "69423cb0-f99d-4d93-8fd3-f01bed85970a": {
+      "title": "NARUTO: Tokubetsu Bangai-hen - After The Last",
+      "url": "https://mangadex.org/title/69423cb0-f99d-4d93-8fd3-f01bed85970a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-14T05:10:56Z",
+      "removed_at": null
+    },
+    "73322fd7-eb05-452a-a264-f852a20dc723": {
+      "title": "What Do You Call This Trash?",
+      "url": "https://mangadex.org/title/73322fd7-eb05-452a-a264-f852a20dc723",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-14T05:10:56Z",
+      "removed_at": null
+    },
+    "aceae7a9-54ba-4fb5-999f-29528a7e4a2a": {
+      "title": "Bokura no Suki wa Warikirenai",
+      "url": "https://mangadex.org/title/aceae7a9-54ba-4fb5-999f-29528a7e4a2a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-14T05:10:56Z",
+      "removed_at": null
+    },
+    "dab973c8-3930-428f-85b2-2356d5412e05": {
+      "title": "Tabletop Koshien",
+      "url": "https://mangadex.org/title/dab973c8-3930-428f-85b2-2356d5412e05",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-14T05:10:56Z",
       "removed_at": null
     }
   }
