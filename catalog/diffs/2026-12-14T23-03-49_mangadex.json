@@ -1,0 +1,83 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-14T23:03:49Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "aed198a4-8c78-4f05-872a-4e722d38c033",
+      "title": "No Game No Life Chapter 2 - Eastern Union Arc",
+      "url": "https://mangadex.org/title/aed198a4-8c78-4f05-872a-4e722d38c033"
+    },
+    {
+      "source": "mangadex",
+      "key": "e7b2e734-77c5-49c3-8caf-180bde7a00fd",
+      "title": "One-Eyed Witch-chan",
+      "url": "https://mangadex.org/title/e7b2e734-77c5-49c3-8caf-180bde7a00fd"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "5c9d1254-f074-4b5c-8795-6f0641b2597b",
+      "title": "Girl and Science",
+      "url": "https://mangadex.org/title/5c9d1254-f074-4b5c-8795-6f0641b2597b",
+      "removed_at": "2026-12-14T23:03:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "0f237a5f-07ad-4e43-bbd9-2a320694434d",
+      "title": "The Rising of the Shield Hero",
+      "url": "https://mangadex.org/title/0f237a5f-07ad-4e43-bbd9-2a320694434d",
+      "removed_at": "2026-12-14T23:03:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "764e2437-58a1-4c87-86f9-5f555527d7ce",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/764e2437-58a1-4c87-86f9-5f555527d7ce",
+      "removed_at": "2026-12-14T23:03:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "797c6902-0fde-4935-bbd5-f352eb003c99",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/797c6902-0fde-4935-bbd5-f352eb003c99",
+      "removed_at": "2026-12-14T23:03:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "82757478-87b2-4064-a99e-5e628c700956",
+      "title": "You Talk Too Much, So Just Shut It Already!",
+      "url": "https://mangadex.org/title/82757478-87b2-4064-a99e-5e628c700956",
+      "removed_at": "2026-12-14T23:03:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "83d2b89c-664c-4195-9f24-a66878855952",
+      "title": "The Tale of Zatoichi Noir",
+      "url": "https://mangadex.org/title/83d2b89c-664c-4195-9f24-a66878855952",
+      "removed_at": "2026-12-14T23:03:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "9a7de37a-be71-4488-ae22-e27230dcb52c",
+      "title": "Spending Christmas with the Sharp-Eyed Maid",
+      "url": "https://mangadex.org/title/9a7de37a-be71-4488-ae22-e27230dcb52c",
+      "removed_at": "2026-12-14T23:03:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "cc121572-858e-4bd2-b5f3-ef505eca0081",
+      "title": "Hazure Skill: The Guild Member with a Worthless Skill Is Actually a Legendary Assassin",
+      "url": "https://mangadex.org/title/cc121572-858e-4bd2-b5f3-ef505eca0081",
+      "removed_at": "2026-12-14T23:03:49Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "efbd7593-c29f-45ec-aacb-497029978136",
+      "title": "Sensitive Boy",
+      "url": "https://mangadex.org/title/efbd7593-c29f-45ec-aacb-497029978136",
+      "removed_at": "2026-12-14T23:03:49Z"
+    }
+  ]
+}

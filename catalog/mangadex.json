@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-14T05:10:56Z",
+  "updated_at": "2026-12-14T23:03:49Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -1417,9 +1417,10 @@
       "title": "Girl and Science",
       "url": "https://mangadex.org/title/5c9d1254-f074-4b5c-8795-6f0641b2597b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-09-18T11:47:59Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "5dd2b3f4-b3aa-40c5-8920-64643b144f1e": {
       "title": "STRAVAGANZA The Queen in the Iron Mask",
@@ -16874,9 +16875,10 @@
       "title": "The Rising of the Shield Hero",
       "url": "https://mangadex.org/title/0f237a5f-07ad-4e43-bbd9-2a320694434d",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T08:23:17Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "25207a08-73d7-42cd-98c7-c954bff6338c": {
       "title": "For Some Reason, the Scary Girl in the Seat Next to Me Is “Super Sweet” to Me",
@@ -16908,57 +16910,64 @@
       "title": "Sem título",
       "url": "https://mangadex.org/title/764e2437-58a1-4c87-86f9-5f555527d7ce",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T20:40:40Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "797c6902-0fde-4935-bbd5-f352eb003c99": {
       "title": "Sem título",
       "url": "https://mangadex.org/title/797c6902-0fde-4935-bbd5-f352eb003c99",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T20:40:40Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "82757478-87b2-4064-a99e-5e628c700956": {
       "title": "You Talk Too Much, So Just Shut It Already!",
       "url": "https://mangadex.org/title/82757478-87b2-4064-a99e-5e628c700956",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T20:40:40Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "83d2b89c-664c-4195-9f24-a66878855952": {
       "title": "The Tale of Zatoichi Noir",
       "url": "https://mangadex.org/title/83d2b89c-664c-4195-9f24-a66878855952",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T20:40:40Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "9a7de37a-be71-4488-ae22-e27230dcb52c": {
       "title": "Spending Christmas with the Sharp-Eyed Maid",
       "url": "https://mangadex.org/title/9a7de37a-be71-4488-ae22-e27230dcb52c",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T20:40:40Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "cc121572-858e-4bd2-b5f3-ef505eca0081": {
       "title": "Hazure Skill: The Guild Member with a Worthless Skill Is Actually a Legendary Assassin",
       "url": "https://mangadex.org/title/cc121572-858e-4bd2-b5f3-ef505eca0081",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T20:40:40Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "efbd7593-c29f-45ec-aacb-497029978136": {
       "title": "Sensitive Boy",
       "url": "https://mangadex.org/title/efbd7593-c29f-45ec-aacb-497029978136",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T20:40:40Z",
-      "removed_at": null
+      "removed_at": "2026-12-14T23:03:49Z",
+      "removed_by_source": true
     },
     "9fc391db-1810-4e72-842d-8151155bbe0f": {
       "title": "Uesugi-kun Wants to Quit Being a Girl",
@@ -17262,6 +17271,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-14T05:10:56Z",
+      "removed_at": null
+    },
+    "aed198a4-8c78-4f05-872a-4e722d38c033": {
+      "title": "No Game No Life Chapter 2 - Eastern Union Arc",
+      "url": "https://mangadex.org/title/aed198a4-8c78-4f05-872a-4e722d38c033",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-14T23:03:49Z",
+      "removed_at": null
+    },
+    "e7b2e734-77c5-49c3-8caf-180bde7a00fd": {
+      "title": "One-Eyed Witch-chan",
+      "url": "https://mangadex.org/title/e7b2e734-77c5-49c3-8caf-180bde7a00fd",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-14T23:03:49Z",
       "removed_at": null
     }
   }
