@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-14T23:03:49Z",
+  "updated_at": "2026-12-15T16:54:05Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -1615,9 +1615,10 @@
       "title": "Legend of Star General",
       "url": "https://mangadex.org/title/65208a20-4253-42c8-b0e7-56524bbe795b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-09-18T11:47:59Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T16:54:05Z",
+      "removed_by_source": true
     },
     "657ccfcc-5847-40f7-8859-5631eeeb3784": {
       "title": "A Cool Girl and a 12cm Promise",
@@ -13112,9 +13113,10 @@
       "title": "Sanda",
       "url": "https://mangadex.org/title/b04582e8-d98b-4f6e-b605-c300f3a5e3bd",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-10-26T05:38:17Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T16:54:05Z",
+      "removed_by_source": true
     },
     "b98c4daf-be1a-46c8-ad83-21d532995240": {
       "title": "My Food Looks Very Cute",
@@ -15109,9 +15111,10 @@
       "title": "Please Follow Salamander!",
       "url": "https://mangadex.org/title/e7bed782-c002-4299-afd9-a2900534b487",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-12T10:29:45Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T16:54:05Z",
+      "removed_by_source": true
     },
     "30b76fde-1574-461f-8b52-949518500483": {
       "title": "Even 'Used Goods' Wants to Experience Love!",
@@ -16257,9 +16260,10 @@
       "title": "Shed That Skin, Ryugasaki-san!",
       "url": "https://mangadex.org/title/a611ee7c-0705-4160-949b-ceda61649aab",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-27T20:07:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T16:54:05Z",
+      "removed_by_source": true
     },
     "d150141a-80b8-4cc1-8086-a2cf816075ec": {
       "title": "A Kat's (GOD AWFUL!!!) Blessing",
@@ -16981,25 +16985,28 @@
       "title": "Sorry, I like you",
       "url": "https://mangadex.org/title/b3a16bc0-bfe4-4020-a825-18b49fd85aba",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-09T05:13:58Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T16:54:05Z",
+      "removed_by_source": true
     },
     "457fb754-d7fc-458b-b833-a223a2e9848a": {
       "title": "My Older-Sister-like Childhood Friend Who Became a Gyaru Is Still...",
       "url": "https://mangadex.org/title/457fb754-d7fc-458b-b833-a223a2e9848a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-09T19:13:17Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T16:54:05Z",
+      "removed_by_source": true
     },
     "4798a38e-8771-445e-a55f-e9ef641a77db": {
       "title": "The Fox Girl Who Wants to Get Chummy With the Human Boy She Likes",
       "url": "https://mangadex.org/title/4798a38e-8771-445e-a55f-e9ef641a77db",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-09T19:13:17Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T16:54:05Z",
+      "removed_by_source": true
     },
     "4e836868-6459-4c58-b3b3-92ee808a197f": {
       "title": "The Path of an S-Class Adventurer: The Exiled Boy Becomes the World's Strongest with His True Ability, \"Weapon Master\"",
@@ -17287,6 +17294,54 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-14T23:03:49Z",
+      "removed_at": null
+    },
+    "2e7b879e-af6c-4dea-8f23-6461c734c0ed": {
+      "title": "I Want You to Say I'm Cool!",
+      "url": "https://mangadex.org/title/2e7b879e-af6c-4dea-8f23-6461c734c0ed",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-15T16:54:05Z",
+      "removed_at": null
+    },
+    "37e54096-a9da-458e-8c7f-9ed852bff25d": {
+      "title": "UFO Robo Grendizer",
+      "url": "https://mangadex.org/title/37e54096-a9da-458e-8c7f-9ed852bff25d",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-15T16:54:05Z",
+      "removed_at": null
+    },
+    "41fbd08c-e2da-4f62-ae84-5ce55503e116": {
+      "title": "My Fake Girlfriend's Defending Against Their Attacks",
+      "url": "https://mangadex.org/title/41fbd08c-e2da-4f62-ae84-5ce55503e116",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-15T16:54:05Z",
+      "removed_at": null
+    },
+    "43f963e3-8839-41f8-912e-38e44f761ac8": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/43f963e3-8839-41f8-912e-38e44f761ac8",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-15T16:54:05Z",
+      "removed_at": null
+    },
+    "837e31bb-9d39-40dd-8981-fe286857f440": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/837e31bb-9d39-40dd-8981-fe286857f440",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-15T16:54:05Z",
+      "removed_at": null
+    },
+    "e6f77ce9-f4de-447f-a2cb-e1f2cd777eda": {
+      "title": "Cyberpunk Chivalry",
+      "url": "https://mangadex.org/title/e6f77ce9-f4de-447f-a2cb-e1f2cd777eda",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-15T16:54:05Z",
       "removed_at": null
     }
   }
