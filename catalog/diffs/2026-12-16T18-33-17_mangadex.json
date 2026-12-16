@@ -1,0 +1,27 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-16T18:33:17Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "72bf36df-ffea-48de-9982-1084e067397a",
+      "title": "Headphone Girl’s Secret",
+      "url": "https://mangadex.org/title/72bf36df-ffea-48de-9982-1084e067397a"
+    },
+    {
+      "source": "mangadex",
+      "key": "eb228f42-f442-4f50-ab2b-b5123ae5eace",
+      "title": "May My Father Die Soon.",
+      "url": "https://mangadex.org/title/eb228f42-f442-4f50-ab2b-b5123ae5eace"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "aac3ff3d-5e87-4213-aa01-3d03e5a3db76",
+      "title": "20xx-nen Level Up Saigai: Kami Kara Sazukarishi Arata Naru Chikara",
+      "url": "https://mangadex.org/title/aac3ff3d-5e87-4213-aa01-3d03e5a3db76",
+      "removed_at": "2026-12-16T18:33:17Z"
+    }
+  ]
+}

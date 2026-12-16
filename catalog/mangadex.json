@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-16T07:50:05Z",
+  "updated_at": "2026-12-16T18:33:17Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17119,9 +17119,10 @@
       "title": "20xx-nen Level Up Saigai: Kami Kara Sazukarishi Arata Naru Chikara",
       "url": "https://mangadex.org/title/aac3ff3d-5e87-4213-aa01-3d03e5a3db76",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-11T01:47:53Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T18:33:17Z",
+      "removed_by_source": true
     },
     "c7421641-dc50-4a3c-80a5-5cdcb2cae890": {
       "title": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀",
@@ -17385,6 +17386,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-16T07:50:05Z",
+      "removed_at": null
+    },
+    "72bf36df-ffea-48de-9982-1084e067397a": {
+      "title": "Headphone Girl’s Secret",
+      "url": "https://mangadex.org/title/72bf36df-ffea-48de-9982-1084e067397a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-16T18:33:17Z",
+      "removed_at": null
+    },
+    "eb228f42-f442-4f50-ab2b-b5123ae5eace": {
+      "title": "May My Father Die Soon.",
+      "url": "https://mangadex.org/title/eb228f42-f442-4f50-ab2b-b5123ae5eace",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-16T18:33:17Z",
       "removed_at": null
     }
   }
