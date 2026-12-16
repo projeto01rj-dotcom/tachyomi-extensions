@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-15T16:54:05Z",
+  "updated_at": "2026-12-16T07:50:05Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15839,9 +15839,10 @@
       "title": "The Suspects of Necromancy",
       "url": "https://mangadex.org/title/9d4de066-d4ef-46e6-82e4-0ed25143421a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-20T14:13:18Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "a8a0504a-6dd7-4346-88bf-7c2dc3fab0c3": {
       "title": "Is a Mother in Her 30s Like Me Alright?",
@@ -16714,9 +16715,10 @@
       "title": "Stop at This Sound!",
       "url": "https://mangadex.org/title/df9be021-ff37-419e-ba6e-dda3e28eb763",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-05T12:21:37Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "41bfb7ca-3256-4af0-b6b2-1017d714d1ed": {
       "title": "Summer Trend",
@@ -16756,9 +16758,10 @@
       "title": "Captain Tsubasa",
       "url": "https://mangadex.org/title/94be07be-2a8f-4557-a575-7a26a8a6194e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-06T01:59:02Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "bbdaa3a3-ea49-4f12-9e1c-baa452f0830d": {
       "title": "It Shows on Your Face, Ichijou-San",
@@ -17012,57 +17015,64 @@
       "title": "The Path of an S-Class Adventurer: The Exiled Boy Becomes the World's Strongest with His True Ability, \"Weapon Master\"",
       "url": "https://mangadex.org/title/4e836868-6459-4c58-b3b3-92ee808a197f",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-09T19:13:17Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "10a4985d-0713-462e-a9d6-767bf91e4fd7": {
       "title": "Helck",
       "url": "https://mangadex.org/title/10a4985d-0713-462e-a9d6-767bf91e4fd7",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-10T08:26:57Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "262ed105-86c5-4ee2-a3dc-b864525b2648": {
       "title": "The Terrifying Devil Won't Let Me Go Back to Work",
       "url": "https://mangadex.org/title/262ed105-86c5-4ee2-a3dc-b864525b2648",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-10T08:26:57Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "609da7ab-805e-4613-99ec-f486ed56bec9": {
       "title": "They are here! Powerpuff Girls Z!",
       "url": "https://mangadex.org/title/609da7ab-805e-4613-99ec-f486ed56bec9",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-10T08:26:57Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "b7400612-94f9-4daf-bb66-e84733d3fed4": {
       "title": "Until the Dull Glistens in the Colour of the Rainbow",
       "url": "https://mangadex.org/title/b7400612-94f9-4daf-bb66-e84733d3fed4",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-10T08:26:57Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "b82b2ae1-2de9-4253-aa48-5de7200882a0": {
       "title": "Good Morning, Great Old One",
       "url": "https://mangadex.org/title/b82b2ae1-2de9-4253-aa48-5de7200882a0",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-10T08:26:57Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "c9a68c3d-cb2f-4d86-aff5-14eb3218d493": {
       "title": "Poetry Girl",
       "url": "https://mangadex.org/title/c9a68c3d-cb2f-4d86-aff5-14eb3218d493",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-10T08:26:57Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "f1d82e50-4c28-4621-a470-8f107eddeccd": {
       "title": "The Otherworldly Genius Method Actor",
@@ -17076,9 +17086,10 @@
       "title": "Eunos",
       "url": "https://mangadex.org/title/f5ccab9c-da1f-4d7c-876b-bb0094cfc64b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-10T08:26:57Z",
-      "removed_at": null
+      "removed_at": "2026-12-16T07:50:05Z",
+      "removed_by_source": true
     },
     "77bdd559-482e-44b3-8c73-cd7b615329df": {
       "title": "TS Zombie Virus",
@@ -17342,6 +17353,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-15T16:54:05Z",
+      "removed_at": null
+    },
+    "30375994-8774-4cb0-92ff-7cae9f966f7b": {
+      "title": "Jibaku-kun: Twelve World Story",
+      "url": "https://mangadex.org/title/30375994-8774-4cb0-92ff-7cae9f966f7b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-16T07:50:05Z",
+      "removed_at": null
+    },
+    "6b281edc-542e-4706-891f-ec3b162eb779": {
+      "title": "Fate/Samurai Remnant",
+      "url": "https://mangadex.org/title/6b281edc-542e-4706-891f-ec3b162eb779",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-16T07:50:05Z",
+      "removed_at": null
+    },
+    "cbf53f02-9594-42e7-9dbf-8ae1c783466f": {
+      "title": "Mystic Musketeer",
+      "url": "https://mangadex.org/title/cbf53f02-9594-42e7-9dbf-8ae1c783466f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-16T07:50:05Z",
+      "removed_at": null
+    },
+    "da4b94d4-6ddd-4df0-8e45-7a8dc75bf133": {
+      "title": "Saint Seiya THEN",
+      "url": "https://mangadex.org/title/da4b94d4-6ddd-4df0-8e45-7a8dc75bf133",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-16T07:50:05Z",
       "removed_at": null
     }
   }

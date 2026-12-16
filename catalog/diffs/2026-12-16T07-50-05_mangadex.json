@@ -1,0 +1,109 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-16T07:50:05Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "30375994-8774-4cb0-92ff-7cae9f966f7b",
+      "title": "Jibaku-kun: Twelve World Story",
+      "url": "https://mangadex.org/title/30375994-8774-4cb0-92ff-7cae9f966f7b"
+    },
+    {
+      "source": "mangadex",
+      "key": "6b281edc-542e-4706-891f-ec3b162eb779",
+      "title": "Fate/Samurai Remnant",
+      "url": "https://mangadex.org/title/6b281edc-542e-4706-891f-ec3b162eb779"
+    },
+    {
+      "source": "mangadex",
+      "key": "cbf53f02-9594-42e7-9dbf-8ae1c783466f",
+      "title": "Mystic Musketeer",
+      "url": "https://mangadex.org/title/cbf53f02-9594-42e7-9dbf-8ae1c783466f"
+    },
+    {
+      "source": "mangadex",
+      "key": "da4b94d4-6ddd-4df0-8e45-7a8dc75bf133",
+      "title": "Saint Seiya THEN",
+      "url": "https://mangadex.org/title/da4b94d4-6ddd-4df0-8e45-7a8dc75bf133"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "9d4de066-d4ef-46e6-82e4-0ed25143421a",
+      "title": "The Suspects of Necromancy",
+      "url": "https://mangadex.org/title/9d4de066-d4ef-46e6-82e4-0ed25143421a",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "df9be021-ff37-419e-ba6e-dda3e28eb763",
+      "title": "Stop at This Sound!",
+      "url": "https://mangadex.org/title/df9be021-ff37-419e-ba6e-dda3e28eb763",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "94be07be-2a8f-4557-a575-7a26a8a6194e",
+      "title": "Captain Tsubasa",
+      "url": "https://mangadex.org/title/94be07be-2a8f-4557-a575-7a26a8a6194e",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "4e836868-6459-4c58-b3b3-92ee808a197f",
+      "title": "The Path of an S-Class Adventurer: The Exiled Boy Becomes the World's Strongest with His True Ability, \"Weapon Master\"",
+      "url": "https://mangadex.org/title/4e836868-6459-4c58-b3b3-92ee808a197f",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "10a4985d-0713-462e-a9d6-767bf91e4fd7",
+      "title": "Helck",
+      "url": "https://mangadex.org/title/10a4985d-0713-462e-a9d6-767bf91e4fd7",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "262ed105-86c5-4ee2-a3dc-b864525b2648",
+      "title": "The Terrifying Devil Won't Let Me Go Back to Work",
+      "url": "https://mangadex.org/title/262ed105-86c5-4ee2-a3dc-b864525b2648",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "609da7ab-805e-4613-99ec-f486ed56bec9",
+      "title": "They are here! Powerpuff Girls Z!",
+      "url": "https://mangadex.org/title/609da7ab-805e-4613-99ec-f486ed56bec9",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "b7400612-94f9-4daf-bb66-e84733d3fed4",
+      "title": "Until the Dull Glistens in the Colour of the Rainbow",
+      "url": "https://mangadex.org/title/b7400612-94f9-4daf-bb66-e84733d3fed4",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "b82b2ae1-2de9-4253-aa48-5de7200882a0",
+      "title": "Good Morning, Great Old One",
+      "url": "https://mangadex.org/title/b82b2ae1-2de9-4253-aa48-5de7200882a0",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "c9a68c3d-cb2f-4d86-aff5-14eb3218d493",
+      "title": "Poetry Girl",
+      "url": "https://mangadex.org/title/c9a68c3d-cb2f-4d86-aff5-14eb3218d493",
+      "removed_at": "2026-12-16T07:50:05Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f5ccab9c-da1f-4d7c-876b-bb0094cfc64b",
+      "title": "Eunos",
+      "url": "https://mangadex.org/title/f5ccab9c-da1f-4d7c-876b-bb0094cfc64b",
+      "removed_at": "2026-12-16T07:50:05Z"
+    }
+  ]
+}
