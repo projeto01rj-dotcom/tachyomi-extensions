@@ -1,0 +1,21 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-17T22:37:45Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "3c078883-d60e-4435-bd38-8f37b46ba9c9",
+      "title": "Crows Gaiden Housenka - the beginning of HOUSEN",
+      "url": "https://mangadex.org/title/3c078883-d60e-4435-bd38-8f37b46ba9c9"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "c1335097-b9b6-452f-842b-50caa71fd9ea",
+      "title": "Shashin-bu no senpai",
+      "url": "https://mangadex.org/title/c1335097-b9b6-452f-842b-50caa71fd9ea",
+      "removed_at": "2026-12-17T22:37:45Z"
+    }
+  ]
+}

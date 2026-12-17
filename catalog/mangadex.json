@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-17T18:46:07Z",
+  "updated_at": "2026-12-17T22:37:45Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17166,9 +17166,10 @@
       "title": "Shashin-bu no senpai",
       "url": "https://mangadex.org/title/c1335097-b9b6-452f-842b-50caa71fd9ea",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-11T17:24:33Z",
-      "removed_at": null
+      "removed_at": "2026-12-17T22:37:45Z",
+      "removed_by_source": true
     },
     "01daae41-7093-477d-95e2-147aad1aee55": {
       "title": "FRONT MISSION ～THE DRIVE～",
@@ -17457,6 +17458,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-17T18:46:07Z",
+      "removed_at": null
+    },
+    "3c078883-d60e-4435-bd38-8f37b46ba9c9": {
+      "title": "Crows Gaiden Housenka - the beginning of HOUSEN",
+      "url": "https://mangadex.org/title/3c078883-d60e-4435-bd38-8f37b46ba9c9",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-17T22:37:45Z",
       "removed_at": null
     }
   }
