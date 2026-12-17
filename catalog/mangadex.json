@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-16T18:33:17Z",
+  "updated_at": "2026-12-17T00:41:28Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17095,9 +17095,10 @@
       "title": "TS Zombie Virus",
       "url": "https://mangadex.org/title/77bdd559-482e-44b3-8c73-cd7b615329df",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-11T01:47:53Z",
-      "removed_at": null
+      "removed_at": "2026-12-17T00:41:28Z",
+      "removed_by_source": true
     },
     "79aba376-0181-4969-936a-aad19f29da88": {
       "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
@@ -17128,9 +17129,10 @@
       "title": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀",
       "url": "https://mangadex.org/title/c7421641-dc50-4a3c-80a5-5cdcb2cae890",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-11T01:47:53Z",
-      "removed_at": null
+      "removed_at": "2026-12-17T00:41:28Z",
+      "removed_by_source": true
     },
     "7a29375a-13bc-4dcd-b42b-84bd204be080": {
       "title": "Dr. Frost",
@@ -17402,6 +17404,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-16T18:33:17Z",
+      "removed_at": null
+    },
+    "aa0399ae-d9e8-44ce-9459-30763de36604": {
+      "title": "Blue Spring Ride",
+      "url": "https://mangadex.org/title/aa0399ae-d9e8-44ce-9459-30763de36604",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-17T00:41:28Z",
+      "removed_at": null
+    },
+    "e44ed146-2f9f-4f35-b73a-aadfbf6eceba": {
+      "title": "One Skeleton per Second: I Unleashed the Undead Calamity During the College Entrance Exam!",
+      "url": "https://mangadex.org/title/e44ed146-2f9f-4f35-b73a-aadfbf6eceba",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-17T00:41:28Z",
+      "removed_at": null
+    },
+    "ec42aa52-4c67-4532-9595-10263042040f": {
+      "title": "Turning into a Tentacle Monster, Made Me Crazier",
+      "url": "https://mangadex.org/title/ec42aa52-4c67-4532-9595-10263042040f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-17T00:41:28Z",
+      "removed_at": null
+    },
+    "f1e64d47-0868-4b2b-999a-982271aeba89": {
+      "title": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular! Anthology",
+      "url": "https://mangadex.org/title/f1e64d47-0868-4b2b-999a-982271aeba89",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-17T00:41:28Z",
       "removed_at": null
     }
   }

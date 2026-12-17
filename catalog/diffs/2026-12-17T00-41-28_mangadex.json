@@ -1,0 +1,46 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-17T00:41:28Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "aa0399ae-d9e8-44ce-9459-30763de36604",
+      "title": "Blue Spring Ride",
+      "url": "https://mangadex.org/title/aa0399ae-d9e8-44ce-9459-30763de36604"
+    },
+    {
+      "source": "mangadex",
+      "key": "e44ed146-2f9f-4f35-b73a-aadfbf6eceba",
+      "title": "One Skeleton per Second: I Unleashed the Undead Calamity During the College Entrance Exam!",
+      "url": "https://mangadex.org/title/e44ed146-2f9f-4f35-b73a-aadfbf6eceba"
+    },
+    {
+      "source": "mangadex",
+      "key": "ec42aa52-4c67-4532-9595-10263042040f",
+      "title": "Turning into a Tentacle Monster, Made Me Crazier",
+      "url": "https://mangadex.org/title/ec42aa52-4c67-4532-9595-10263042040f"
+    },
+    {
+      "source": "mangadex",
+      "key": "f1e64d47-0868-4b2b-999a-982271aeba89",
+      "title": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular! Anthology",
+      "url": "https://mangadex.org/title/f1e64d47-0868-4b2b-999a-982271aeba89"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "77bdd559-482e-44b3-8c73-cd7b615329df",
+      "title": "TS Zombie Virus",
+      "url": "https://mangadex.org/title/77bdd559-482e-44b3-8c73-cd7b615329df",
+      "removed_at": "2026-12-17T00:41:28Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "c7421641-dc50-4a3c-80a5-5cdcb2cae890",
+      "title": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀",
+      "url": "https://mangadex.org/title/c7421641-dc50-4a3c-80a5-5cdcb2cae890",
+      "removed_at": "2026-12-17T00:41:28Z"
+    }
+  ]
+}
