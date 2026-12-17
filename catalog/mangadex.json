@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-17T00:41:28Z",
+  "updated_at": "2026-12-17T06:47:46Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16468,9 +16468,10 @@
       "title": "Wild West Murim",
       "url": "https://mangadex.org/title/5c21aab3-dba7-46fd-be36-6c860a22d950",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-02T03:15:43Z",
-      "removed_at": null
+      "removed_at": "2026-12-17T06:47:46Z",
+      "removed_by_source": true
     },
     "9e76dadd-e0c6-452a-9f7d-b9f2ae85bc35": {
       "title": "The Hitman Stans",
@@ -16724,9 +16725,10 @@
       "title": "Summer Trend",
       "url": "https://mangadex.org/title/41bfb7ca-3256-4af0-b6b2-1017d714d1ed",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-05T20:45:28Z",
-      "removed_at": null
+      "removed_at": "2026-12-17T06:47:46Z",
+      "removed_by_source": true
     },
     "553547c0-d37e-44df-a176-5a2315b8a258": {
       "title": "Gabai",

@@ -1,0 +1,21 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-17T06:47:46Z",
+  "added": [],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "5c21aab3-dba7-46fd-be36-6c860a22d950",
+      "title": "Wild West Murim",
+      "url": "https://mangadex.org/title/5c21aab3-dba7-46fd-be36-6c860a22d950",
+      "removed_at": "2026-12-17T06:47:46Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "41bfb7ca-3256-4af0-b6b2-1017d714d1ed",
+      "title": "Summer Trend",
+      "url": "https://mangadex.org/title/41bfb7ca-3256-4af0-b6b2-1017d714d1ed",
+      "removed_at": "2026-12-17T06:47:46Z"
+    }
+  ]
+}
