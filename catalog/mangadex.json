@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-17T06:47:46Z",
+  "updated_at": "2026-12-17T13:54:41Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17140,9 +17140,10 @@
       "title": "Dr. Frost",
       "url": "https://mangadex.org/title/7a29375a-13bc-4dcd-b42b-84bd204be080",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-11T17:24:33Z",
-      "removed_at": null
+      "removed_at": "2026-12-17T13:54:41Z",
+      "removed_by_source": true
     },
     "8af494c5-f47c-48f8-81ee-a94ea9109302": {
       "title": "The Skirt Sings at the Landing",
@@ -17438,6 +17439,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-17T00:41:28Z",
+      "removed_at": null
+    },
+    "1dc3ebf9-c86c-431c-bcca-5e35ac124f28": {
+      "title": "Lout of Count's Family",
+      "url": "https://mangadex.org/title/1dc3ebf9-c86c-431c-bcca-5e35ac124f28",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-17T13:54:41Z",
       "removed_at": null
     }
   }

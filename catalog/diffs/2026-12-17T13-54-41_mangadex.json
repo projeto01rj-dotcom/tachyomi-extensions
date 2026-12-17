@@ -1,0 +1,21 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-17T13:54:41Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "1dc3ebf9-c86c-431c-bcca-5e35ac124f28",
+      "title": "Lout of Count's Family",
+      "url": "https://mangadex.org/title/1dc3ebf9-c86c-431c-bcca-5e35ac124f28"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "7a29375a-13bc-4dcd-b42b-84bd204be080",
+      "title": "Dr. Frost",
+      "url": "https://mangadex.org/title/7a29375a-13bc-4dcd-b42b-84bd204be080",
+      "removed_at": "2026-12-17T13:54:41Z"
+    }
+  ]
+}
