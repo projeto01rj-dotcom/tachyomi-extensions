@@ -1,0 +1,28 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-17T18:46:07Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "54191787-36d6-44c6-86aa-a16458f2b277",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/54191787-36d6-44c6-86aa-a16458f2b277"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "a7f97411-a9a1-402d-9f11-fcd0168ed556",
+      "title": "The Emperor's Puppy (Pre-serialization)",
+      "url": "https://mangadex.org/title/a7f97411-a9a1-402d-9f11-fcd0168ed556",
+      "removed_at": "2026-12-17T18:46:07Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "e9dc373b-314c-44ff-9428-ae63319ae86b",
+      "title": "Toradora!",
+      "url": "https://mangadex.org/title/e9dc373b-314c-44ff-9428-ae63319ae86b",
+      "removed_at": "2026-12-17T18:46:07Z"
+    }
+  ]
+}

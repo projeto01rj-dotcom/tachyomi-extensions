@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-17T13:54:41Z",
+  "updated_at": "2026-12-17T18:46:07Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17157,9 +17157,10 @@
       "title": "The Emperor's Puppy (Pre-serialization)",
       "url": "https://mangadex.org/title/a7f97411-a9a1-402d-9f11-fcd0168ed556",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-11T17:24:33Z",
-      "removed_at": null
+      "removed_at": "2026-12-17T18:46:07Z",
+      "removed_by_source": true
     },
     "c1335097-b9b6-452f-842b-50caa71fd9ea": {
       "title": "Shashin-bu no senpai",
@@ -17189,9 +17190,10 @@
       "title": "Toradora!",
       "url": "https://mangadex.org/title/e9dc373b-314c-44ff-9428-ae63319ae86b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-12T08:54:02Z",
-      "removed_at": null
+      "removed_at": "2026-12-17T18:46:07Z",
+      "removed_by_source": true
     },
     "11308313-0faa-4364-9ba2-0a02e9c02787": {
       "title": "Female Character Manga Compilation",
@@ -17447,6 +17449,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-17T13:54:41Z",
+      "removed_at": null
+    },
+    "54191787-36d6-44c6-86aa-a16458f2b277": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/54191787-36d6-44c6-86aa-a16458f2b277",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-17T18:46:07Z",
       "removed_at": null
     }
   }
