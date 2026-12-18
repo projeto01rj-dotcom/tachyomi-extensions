@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-18T19:23:41Z",
+  "updated_at": "2026-12-18T22:56:56Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17219,9 +17219,10 @@
       "title": "DuskMaiden",
       "url": "https://mangadex.org/title/9977816e-f921-46d3-85b4-1ffc0a139efa",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-13T00:45:50Z",
-      "removed_at": null
+      "removed_at": "2026-12-18T22:56:56Z",
+      "removed_by_source": true
     },
     "a4896718-ecef-4701-8497-5ba07d4e89cc": {
       "title": "I Killed the Main Player",
@@ -17235,9 +17236,10 @@
       "title": "Nichijou",
       "url": "https://mangadex.org/title/f5bf9cc3-d003-47fe-bc76-99774b2a0562",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-13T00:45:50Z",
-      "removed_at": null
+      "removed_at": "2026-12-18T22:56:56Z",
+      "removed_by_source": true
     },
     "b4ce541c-5d03-47a8-beda-bbc09ad1ad16": {
       "title": "Sem título",

@@ -1,0 +1,21 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-18T22:56:56Z",
+  "added": [],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "9977816e-f921-46d3-85b4-1ffc0a139efa",
+      "title": "DuskMaiden",
+      "url": "https://mangadex.org/title/9977816e-f921-46d3-85b4-1ffc0a139efa",
+      "removed_at": "2026-12-18T22:56:56Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f5bf9cc3-d003-47fe-bc76-99774b2a0562",
+      "title": "Nichijou",
+      "url": "https://mangadex.org/title/f5bf9cc3-d003-47fe-bc76-99774b2a0562",
+      "removed_at": "2026-12-18T22:56:56Z"
+    }
+  ]
+}
