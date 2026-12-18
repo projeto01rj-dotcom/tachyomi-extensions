@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-18T14:32:10Z",
+  "updated_at": "2026-12-18T19:23:41Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17210,9 +17210,10 @@
       "title": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
       "url": "https://mangadex.org/title/751254d3-ba82-4f3d-9c3c-97c070469bff",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-13T00:45:50Z",
-      "removed_at": null
+      "removed_at": "2026-12-18T19:23:41Z",
+      "removed_by_source": true
     },
     "9977816e-f921-46d3-85b4-1ffc0a139efa": {
       "title": "DuskMaiden",
