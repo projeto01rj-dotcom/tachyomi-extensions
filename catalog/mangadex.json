@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-17T22:37:45Z",
+  "updated_at": "2026-12-18T01:52:43Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17466,6 +17466,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-17T22:37:45Z",
+      "removed_at": null
+    },
+    "69e218ec-93eb-4025-ae39-33d47b1160e0": {
+      "title": "MAGIC EMPEROR",
+      "url": "https://mangadex.org/title/69e218ec-93eb-4025-ae39-33d47b1160e0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-18T01:52:43Z",
       "removed_at": null
     }
   }
