@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-18T07:34:07Z",
+  "updated_at": "2026-12-18T14:32:10Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16902,9 +16902,10 @@
       "title": "Kakushigoto: My Dad's Secret Ambition",
       "url": "https://mangadex.org/title/28be05d2-a767-4429-8e4e-19e4e196f42e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-08T08:23:17Z",
-      "removed_at": null
+      "removed_at": "2026-12-18T14:32:10Z",
+      "removed_by_source": true
     },
     "fc671773-a9e7-4cb3-810c-eea9f9bfee2b": {
       "title": "After-School Duty",
@@ -17114,9 +17115,10 @@
       "title": "The Devil is a Part-Timer!",
       "url": "https://mangadex.org/title/98052ef1-49a9-4722-a8f5-60baac437e2e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-11T01:47:53Z",
-      "removed_at": null
+      "removed_at": "2026-12-18T14:32:10Z",
+      "removed_by_source": true
     },
     "aac3ff3d-5e87-4213-aa01-3d03e5a3db76": {
       "title": "20xx-nen Level Up Saigai: Kami Kara Sazukarishi Arata Naru Chikara",
@@ -17474,6 +17476,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-18T01:52:43Z",
+      "removed_at": null
+    },
+    "3fc308c9-4b00-4dc3-943e-1f39242bc708": {
+      "title": "Overgeared",
+      "url": "https://mangadex.org/title/3fc308c9-4b00-4dc3-943e-1f39242bc708",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-18T14:32:10Z",
+      "removed_at": null
+    },
+    "a9a664d6-4ea7-4f3b-b96b-4861673c8e5d": {
+      "title": "Misato is a Little Too Strict with Her Pushover Boss",
+      "url": "https://mangadex.org/title/a9a664d6-4ea7-4f3b-b96b-4861673c8e5d",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-18T14:32:10Z",
       "removed_at": null
     }
   }

@@ -1,0 +1,34 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-18T14:32:10Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "3fc308c9-4b00-4dc3-943e-1f39242bc708",
+      "title": "Overgeared",
+      "url": "https://mangadex.org/title/3fc308c9-4b00-4dc3-943e-1f39242bc708"
+    },
+    {
+      "source": "mangadex",
+      "key": "a9a664d6-4ea7-4f3b-b96b-4861673c8e5d",
+      "title": "Misato is a Little Too Strict with Her Pushover Boss",
+      "url": "https://mangadex.org/title/a9a664d6-4ea7-4f3b-b96b-4861673c8e5d"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "28be05d2-a767-4429-8e4e-19e4e196f42e",
+      "title": "Kakushigoto: My Dad's Secret Ambition",
+      "url": "https://mangadex.org/title/28be05d2-a767-4429-8e4e-19e4e196f42e",
+      "removed_at": "2026-12-18T14:32:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "98052ef1-49a9-4722-a8f5-60baac437e2e",
+      "title": "The Devil is a Part-Timer!",
+      "url": "https://mangadex.org/title/98052ef1-49a9-4722-a8f5-60baac437e2e",
+      "removed_at": "2026-12-18T14:32:10Z"
+    }
+  ]
+}
