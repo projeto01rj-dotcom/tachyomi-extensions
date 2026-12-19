@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-19T01:52:11Z",
+  "updated_at": "2026-12-19T07:15:44Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17081,9 +17081,10 @@
       "title": "The Otherworldly Genius Method Actor",
       "url": "https://mangadex.org/title/f1d82e50-4c28-4621-a470-8f107eddeccd",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-10T08:26:57Z",
-      "removed_at": null
+      "removed_at": "2026-12-19T07:15:44Z",
+      "removed_by_source": true
     },
     "f5ccab9c-da1f-4d7c-876b-bb0094cfc64b": {
       "title": "Eunos",
@@ -17228,9 +17229,10 @@
       "title": "I Killed the Main Player",
       "url": "https://mangadex.org/title/a4896718-ecef-4701-8497-5ba07d4e89cc",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-13T00:45:50Z",
-      "removed_at": null
+      "removed_at": "2026-12-19T07:15:44Z",
+      "removed_by_source": true
     },
     "f5bf9cc3-d003-47fe-bc76-99774b2a0562": {
       "title": "Nichijou",
