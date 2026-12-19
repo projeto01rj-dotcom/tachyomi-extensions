@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-19T13:27:07Z",
+  "updated_at": "2026-12-19T17:45:59Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17514,6 +17514,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-19T13:27:07Z",
+      "removed_at": null
+    },
+    "5d5eab11-c930-4d2f-a669-d9108b4ac7a0": {
+      "title": "Food Wars!: Shokugeki no Sanji",
+      "url": "https://mangadex.org/title/5d5eab11-c930-4d2f-a669-d9108b4ac7a0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-19T17:45:59Z",
       "removed_at": null
     }
   }
