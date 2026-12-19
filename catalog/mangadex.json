@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-19T20:44:37Z",
+  "updated_at": "2026-12-19T23:39:49Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17522,6 +17522,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-19T17:45:59Z",
+      "removed_at": null
+    },
+    "0fa5dab2-250a-4f69-bd15-9ceea54176fa": {
+      "title": "My Status as an Assassin Obviously Exceeds the Hero's",
+      "url": "https://mangadex.org/title/0fa5dab2-250a-4f69-bd15-9ceea54176fa",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-19T23:39:49Z",
       "removed_at": null
     }
   }
