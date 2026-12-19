@@ -1,0 +1,27 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-19T13:27:07Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "69dcebee-7446-4eb2-8244-d903f12a6712",
+      "title": "The Isekai Returnee is Too OP for the Modern World",
+      "url": "https://mangadex.org/title/69dcebee-7446-4eb2-8244-d903f12a6712"
+    },
+    {
+      "source": "mangadex",
+      "key": "e9b5ba78-9b32-43ed-ac1a-f226c3516017",
+      "title": "#Project AC",
+      "url": "https://mangadex.org/title/e9b5ba78-9b32-43ed-ac1a-f226c3516017"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "b4ce541c-5d03-47a8-beda-bbc09ad1ad16",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/b4ce541c-5d03-47a8-beda-bbc09ad1ad16",
+      "removed_at": "2026-12-19T13:27:07Z"
+    }
+  ]
+}
