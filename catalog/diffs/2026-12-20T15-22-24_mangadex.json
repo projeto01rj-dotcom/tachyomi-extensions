@@ -1,0 +1,33 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-20T15:22:24Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "6344897b-fa6f-464b-8de4-ec6a2d816879",
+      "title": "Dollhouse",
+      "url": "https://mangadex.org/title/6344897b-fa6f-464b-8de4-ec6a2d816879"
+    },
+    {
+      "source": "mangadex",
+      "key": "a992efe2-752e-47c4-b2f0-6923cb3b2b16",
+      "title": "Chiyo Kuno the Psychic",
+      "url": "https://mangadex.org/title/a992efe2-752e-47c4-b2f0-6923cb3b2b16"
+    },
+    {
+      "source": "mangadex",
+      "key": "b17b675e-fb9f-4903-b4db-7c7deb2d1cac",
+      "title": "After Ten Millennia in Hell",
+      "url": "https://mangadex.org/title/b17b675e-fb9f-4903-b4db-7c7deb2d1cac"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "5eb1e122-f4bc-4b69-8ab1-906cdfb245a0",
+      "title": "The Reincarnated Vampire Wants an Afternoon Nap",
+      "url": "https://mangadex.org/title/5eb1e122-f4bc-4b69-8ab1-906cdfb245a0",
+      "removed_at": "2026-12-20T15:22:24Z"
+    }
+  ]
+}
