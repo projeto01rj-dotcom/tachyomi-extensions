@@ -1,0 +1,27 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-20T09:02:52Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "26937cf3-0fba-4651-995d-5ebcc8a15eb2",
+      "title": "Reborn!",
+      "url": "https://mangadex.org/title/26937cf3-0fba-4651-995d-5ebcc8a15eb2"
+    },
+    {
+      "source": "mangadex",
+      "key": "5038f970-6b0f-44f4-b264-299d4e34ab97",
+      "title": "Black Santa",
+      "url": "https://mangadex.org/title/5038f970-6b0f-44f4-b264-299d4e34ab97"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "3e8cf40f-ba17-480a-b60b-a675db032ee2",
+      "title": "I Have a Crush at Work",
+      "url": "https://mangadex.org/title/3e8cf40f-ba17-480a-b60b-a675db032ee2",
+      "removed_at": "2026-12-20T09:02:52Z"
+    }
+  ]
+}
