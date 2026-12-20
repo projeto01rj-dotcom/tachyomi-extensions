@@ -1,0 +1,140 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-20T19:26:29Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "1f0b8175-eccc-4e24-93c1-f2f87628f07c",
+      "title": "Scissors",
+      "url": "https://mangadex.org/title/1f0b8175-eccc-4e24-93c1-f2f87628f07c"
+    },
+    {
+      "source": "mangadex",
+      "key": "2b12e46d-deec-4641-afcb-6fa3c4bb63a1",
+      "title": "Pollon of Olympus",
+      "url": "https://mangadex.org/title/2b12e46d-deec-4641-afcb-6fa3c4bb63a1"
+    },
+    {
+      "source": "mangadex",
+      "key": "2bbbfe73-4d38-4860-9ac0-1138ab3bf389",
+      "title": "Cocktail Ponytail",
+      "url": "https://mangadex.org/title/2bbbfe73-4d38-4860-9ac0-1138ab3bf389"
+    },
+    {
+      "source": "mangadex",
+      "key": "3f6995b7-78f8-4c03-b6dd-cd75a6de53d2",
+      "title": "Miyuki",
+      "url": "https://mangadex.org/title/3f6995b7-78f8-4c03-b6dd-cd75a6de53d2"
+    },
+    {
+      "source": "mangadex",
+      "key": "47141b64-5924-4ff1-a76f-72ce3178d24b",
+      "title": "Bloody Angels",
+      "url": "https://mangadex.org/title/47141b64-5924-4ff1-a76f-72ce3178d24b"
+    },
+    {
+      "source": "mangadex",
+      "key": "4f4146f3-e4ea-4fc2-af7a-01dfe6b85639",
+      "title": "Giséle Alain",
+      "url": "https://mangadex.org/title/4f4146f3-e4ea-4fc2-af7a-01dfe6b85639"
+    },
+    {
+      "source": "mangadex",
+      "key": "87d9e3d1-cad1-47c4-800f-632396927aa2",
+      "title": "Splash!!",
+      "url": "https://mangadex.org/title/87d9e3d1-cad1-47c4-800f-632396927aa2"
+    },
+    {
+      "source": "mangadex",
+      "key": "9936f047-9b24-4f20-9c93-739fcb34f669",
+      "title": "The Returner Lady Opened a Dessert Shop",
+      "url": "https://mangadex.org/title/9936f047-9b24-4f20-9c93-739fcb34f669"
+    },
+    {
+      "source": "mangadex",
+      "key": "c321d4ab-ef4b-4b9b-93b8-ec9a718dd0e7",
+      "title": "No Side",
+      "url": "https://mangadex.org/title/c321d4ab-ef4b-4b9b-93b8-ec9a718dd0e7"
+    },
+    {
+      "source": "mangadex",
+      "key": "cbff44f3-4d48-4dbc-9e76-9c670e70b38a",
+      "title": "Racket Ecchan",
+      "url": "https://mangadex.org/title/cbff44f3-4d48-4dbc-9e76-9c670e70b38a"
+    },
+    {
+      "source": "mangadex",
+      "key": "d11bc009-689a-449a-834d-ef7a0d2af41a",
+      "title": "PIL",
+      "url": "https://mangadex.org/title/d11bc009-689a-449a-834d-ef7a0d2af41a"
+    },
+    {
+      "source": "mangadex",
+      "key": "ed3bc054-c57b-4145-bd1a-378b3d984e14",
+      "title": "Hello Doc",
+      "url": "https://mangadex.org/title/ed3bc054-c57b-4145-bd1a-378b3d984e14"
+    },
+    {
+      "source": "mangadex",
+      "key": "f4a63f5d-6715-497f-8f35-ba6658cd292c",
+      "title": "Stand Up!",
+      "url": "https://mangadex.org/title/f4a63f5d-6715-497f-8f35-ba6658cd292c"
+    },
+    {
+      "source": "mangadex",
+      "key": "fa6c64e2-cfb5-45d8-98ac-47ec34d33005",
+      "title": "Bamboo Blade",
+      "url": "https://mangadex.org/title/fa6c64e2-cfb5-45d8-98ac-47ec34d33005"
+    },
+    {
+      "source": "mangadex",
+      "key": "fed3c9e4-1267-4fd4-a507-5a5cc39e3eee",
+      "title": "Girls in My Glasses",
+      "url": "https://mangadex.org/title/fed3c9e4-1267-4fd4-a507-5a5cc39e3eee"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "4a433d6b-f51a-4c2f-a183-85419fe98efc",
+      "title": "Medalist",
+      "url": "https://mangadex.org/title/4a433d6b-f51a-4c2f-a183-85419fe98efc",
+      "removed_at": "2026-12-20T19:26:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "69423cb0-f99d-4d93-8fd3-f01bed85970a",
+      "title": "NARUTO: Tokubetsu Bangai-hen - After The Last",
+      "url": "https://mangadex.org/title/69423cb0-f99d-4d93-8fd3-f01bed85970a",
+      "removed_at": "2026-12-20T19:26:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "73322fd7-eb05-452a-a264-f852a20dc723",
+      "title": "What Do You Call This Trash?",
+      "url": "https://mangadex.org/title/73322fd7-eb05-452a-a264-f852a20dc723",
+      "removed_at": "2026-12-20T19:26:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "aceae7a9-54ba-4fb5-999f-29528a7e4a2a",
+      "title": "Bokura no Suki wa Warikirenai",
+      "url": "https://mangadex.org/title/aceae7a9-54ba-4fb5-999f-29528a7e4a2a",
+      "removed_at": "2026-12-20T19:26:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "dab973c8-3930-428f-85b2-2356d5412e05",
+      "title": "Tabletop Koshien",
+      "url": "https://mangadex.org/title/dab973c8-3930-428f-85b2-2356d5412e05",
+      "removed_at": "2026-12-20T19:26:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "aed198a4-8c78-4f05-872a-4e722d38c033",
+      "title": "No Game No Life Chapter 2 - Eastern Union Arc",
+      "url": "https://mangadex.org/title/aed198a4-8c78-4f05-872a-4e722d38c033",
+      "removed_at": "2026-12-20T19:26:29Z"
+    }
+  ]
+}
