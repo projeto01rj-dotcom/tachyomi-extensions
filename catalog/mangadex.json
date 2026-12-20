@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-20T19:26:29Z",
+  "updated_at": "2026-12-20T22:38:16Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17698,6 +17698,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-20T19:26:29Z",
+      "removed_at": null
+    },
+    "0bb1d5f7-ddf6-40b3-8052-9a9b6cdaaf67": {
+      "title": "Infatuation Unwanted",
+      "url": "https://mangadex.org/title/0bb1d5f7-ddf6-40b3-8052-9a9b6cdaaf67",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-20T22:38:16Z",
+      "removed_at": null
+    },
+    "15def101-a7ed-469f-b93c-549aa861cf54": {
+      "title": "Fushigi Yugi",
+      "url": "https://mangadex.org/title/15def101-a7ed-469f-b93c-549aa861cf54",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-20T22:38:16Z",
+      "removed_at": null
+    },
+    "75d828f0-e88c-40fb-ab71-4accce9069e0": {
+      "title": "Guilty Library",
+      "url": "https://mangadex.org/title/75d828f0-e88c-40fb-ab71-4accce9069e0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-20T22:38:16Z",
+      "removed_at": null
+    },
+    "940aa8da-e313-4084-afea-efbca397b5cf": {
+      "title": "I Summoned a Girlfriend!?",
+      "url": "https://mangadex.org/title/940aa8da-e313-4084-afea-efbca397b5cf",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-20T22:38:16Z",
       "removed_at": null
     }
   }
