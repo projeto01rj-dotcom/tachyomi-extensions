@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-21T08:09:55Z",
+  "updated_at": "2026-12-21T18:02:08Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17339,9 +17339,10 @@
       "title": "I Want You to Say I'm Cool!",
       "url": "https://mangadex.org/title/2e7b879e-af6c-4dea-8f23-6461c734c0ed",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-15T16:54:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-21T18:02:08Z",
+      "removed_by_source": true
     },
     "37e54096-a9da-458e-8c7f-9ed852bff25d": {
       "title": "UFO Robo Grendizer",
@@ -17766,6 +17767,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-21T08:09:55Z",
+      "removed_at": null
+    },
+    "26f0cb27-721a-42ea-b9bb-f0116bc1bb8a": {
+      "title": "Chou Chou Chou Daimahou Touge",
+      "url": "https://mangadex.org/title/26f0cb27-721a-42ea-b9bb-f0116bc1bb8a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-21T18:02:08Z",
+      "removed_at": null
+    },
+    "6f18c4ef-3eb6-40ee-98a4-507343f05855": {
+      "title": "The Novel’s Extra",
+      "url": "https://mangadex.org/title/6f18c4ef-3eb6-40ee-98a4-507343f05855",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-21T18:02:08Z",
+      "removed_at": null
+    },
+    "8a1a79e4-7f90-450d-854c-0c780179f47f": {
+      "title": "The Martial God Who Regressed Back to Level 2",
+      "url": "https://mangadex.org/title/8a1a79e4-7f90-450d-854c-0c780179f47f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-21T18:02:08Z",
+      "removed_at": null
+    },
+    "e662db0b-a562-4f2e-a9eb-5a1fd638b9e8": {
+      "title": "Oh Pantaku Boy",
+      "url": "https://mangadex.org/title/e662db0b-a562-4f2e-a9eb-5a1fd638b9e8",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-21T18:02:08Z",
       "removed_at": null
     }
   }
