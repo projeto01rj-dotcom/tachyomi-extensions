@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-20T22:38:16Z",
+  "updated_at": "2026-12-21T01:44:03Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17328,9 +17328,10 @@
       "title": "One-Eyed Witch-chan",
       "url": "https://mangadex.org/title/e7b2e734-77c5-49c3-8caf-180bde7a00fd",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-14T23:03:49Z",
-      "removed_at": null
+      "removed_at": "2026-12-21T01:44:03Z",
+      "removed_by_source": true
     },
     "2e7b879e-af6c-4dea-8f23-6461c734c0ed": {
       "title": "I Want You to Say I'm Cool!",
@@ -17730,6 +17731,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-20T22:38:16Z",
+      "removed_at": null
+    },
+    "334b0fcd-46b3-49a3-aeb5-47f6628c9031": {
+      "title": "Kanbara-san, the Omnipotent Gal",
+      "url": "https://mangadex.org/title/334b0fcd-46b3-49a3-aeb5-47f6628c9031",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-21T01:44:03Z",
+      "removed_at": null
+    },
+    "48ba72c5-5d2c-4f9a-9fec-6c1351eba689": {
+      "title": "Aria of the Withered Branch",
+      "url": "https://mangadex.org/title/48ba72c5-5d2c-4f9a-9fec-6c1351eba689",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-21T01:44:03Z",
       "removed_at": null
     }
   }

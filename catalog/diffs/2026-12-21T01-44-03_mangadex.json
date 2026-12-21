@@ -1,0 +1,27 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-21T01:44:03Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "334b0fcd-46b3-49a3-aeb5-47f6628c9031",
+      "title": "Kanbara-san, the Omnipotent Gal",
+      "url": "https://mangadex.org/title/334b0fcd-46b3-49a3-aeb5-47f6628c9031"
+    },
+    {
+      "source": "mangadex",
+      "key": "48ba72c5-5d2c-4f9a-9fec-6c1351eba689",
+      "title": "Aria of the Withered Branch",
+      "url": "https://mangadex.org/title/48ba72c5-5d2c-4f9a-9fec-6c1351eba689"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "e7b2e734-77c5-49c3-8caf-180bde7a00fd",
+      "title": "One-Eyed Witch-chan",
+      "url": "https://mangadex.org/title/e7b2e734-77c5-49c3-8caf-180bde7a00fd",
+      "removed_at": "2026-12-21T01:44:03Z"
+    }
+  ]
+}
