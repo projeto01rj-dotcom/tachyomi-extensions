@@ -1,0 +1,41 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-21T08:09:55Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "0f351d48-44d3-48d1-8b6f-58d0e4291e3e",
+      "title": "JoJo's Bizarre Adventure, Part 9:  The JOJOLands",
+      "url": "https://mangadex.org/title/0f351d48-44d3-48d1-8b6f-58d0e4291e3e"
+    },
+    {
+      "source": "mangadex",
+      "key": "c79dceb6-9d5b-4d52-9d58-89afde9c264f",
+      "title": "The Merchant Hero Takes Control of Another World!: The Cultivation Skill Will Increase Anything!",
+      "url": "https://mangadex.org/title/c79dceb6-9d5b-4d52-9d58-89afde9c264f"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "553547c0-d37e-44df-a176-5a2315b8a258",
+      "title": "Gabai",
+      "url": "https://mangadex.org/title/553547c0-d37e-44df-a176-5a2315b8a258",
+      "removed_at": "2026-12-21T08:09:55Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "79aba376-0181-4969-936a-aad19f29da88",
+      "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
+      "url": "https://mangadex.org/title/79aba376-0181-4969-936a-aad19f29da88",
+      "removed_at": "2026-12-21T08:09:55Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "37e54096-a9da-458e-8c7f-9ed852bff25d",
+      "title": "UFO Robo Grendizer",
+      "url": "https://mangadex.org/title/37e54096-a9da-458e-8c7f-9ed852bff25d",
+      "removed_at": "2026-12-21T08:09:55Z"
+    }
+  ]
+}
