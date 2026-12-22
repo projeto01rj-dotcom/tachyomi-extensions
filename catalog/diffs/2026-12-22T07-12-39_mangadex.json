@@ -1,0 +1,42 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-22T07:12:39Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "5d6e0cb9-9d7a-4d06-8d01-e5bd165537c6",
+      "title": "Touhou Project - Kiss Day (Doujinshi)",
+      "url": "https://mangadex.org/title/5d6e0cb9-9d7a-4d06-8d01-e5bd165537c6"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "abc9b5c1-7ac4-4b1b-ab30-578e28d3f1a3",
+      "title": "Kuni ni Sute Rareta Rakuin Yuusha, Youjo ni Hirowarete Shiawasena Slow Life wo Hajimeru",
+      "url": "https://mangadex.org/title/abc9b5c1-7ac4-4b1b-ab30-578e28d3f1a3",
+      "removed_at": "2026-12-22T07:12:39Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "837e31bb-9d39-40dd-8981-fe286857f440",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/837e31bb-9d39-40dd-8981-fe286857f440",
+      "removed_at": "2026-12-22T07:12:39Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "6b281edc-542e-4706-891f-ec3b162eb779",
+      "title": "Fate/Samurai Remnant",
+      "url": "https://mangadex.org/title/6b281edc-542e-4706-891f-ec3b162eb779",
+      "removed_at": "2026-12-22T07:12:39Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "cbf53f02-9594-42e7-9dbf-8ae1c783466f",
+      "title": "Mystic Musketeer",
+      "url": "https://mangadex.org/title/cbf53f02-9594-42e7-9dbf-8ae1c783466f",
+      "removed_at": "2026-12-22T07:12:39Z"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-22T00:54:06Z",
+  "updated_at": "2026-12-22T07:12:39Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16487,9 +16487,10 @@
       "title": "Kuni ni Sute Rareta Rakuin Yuusha, Youjo ni Hirowarete Shiawasena Slow Life wo Hajimeru",
       "url": "https://mangadex.org/title/abc9b5c1-7ac4-4b1b-ab30-578e28d3f1a3",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-02T03:15:43Z",
-      "removed_at": null
+      "removed_at": "2026-12-22T07:12:39Z",
+      "removed_by_source": true
     },
     "e93849b2-939f-40f3-91b4-79b96133052e": {
       "title": "I Bought a Medusa Slave",
@@ -17374,9 +17375,10 @@
       "title": "Sem título",
       "url": "https://mangadex.org/title/837e31bb-9d39-40dd-8981-fe286857f440",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-15T16:54:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-22T07:12:39Z",
+      "removed_by_source": true
     },
     "e6f77ce9-f4de-447f-a2cb-e1f2cd777eda": {
       "title": "Cyberpunk Chivalry",
@@ -17398,17 +17400,19 @@
       "title": "Fate/Samurai Remnant",
       "url": "https://mangadex.org/title/6b281edc-542e-4706-891f-ec3b162eb779",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-16T07:50:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-22T07:12:39Z",
+      "removed_by_source": true
     },
     "cbf53f02-9594-42e7-9dbf-8ae1c783466f": {
       "title": "Mystic Musketeer",
       "url": "https://mangadex.org/title/cbf53f02-9594-42e7-9dbf-8ae1c783466f",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-16T07:50:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-22T07:12:39Z",
+      "removed_by_source": true
     },
     "da4b94d4-6ddd-4df0-8e45-7a8dc75bf133": {
       "title": "Saint Seiya THEN",
@@ -17824,6 +17828,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-22T00:54:06Z",
+      "removed_at": null
+    },
+    "5d6e0cb9-9d7a-4d06-8d01-e5bd165537c6": {
+      "title": "Touhou Project - Kiss Day (Doujinshi)",
+      "url": "https://mangadex.org/title/5d6e0cb9-9d7a-4d06-8d01-e5bd165537c6",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-22T07:12:39Z",
       "removed_at": null
     }
   }
