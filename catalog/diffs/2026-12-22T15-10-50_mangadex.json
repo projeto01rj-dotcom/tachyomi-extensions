@@ -1,0 +1,41 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-22T15:10:50Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "9d1ab8f3-846d-42ff-94a6-9c7b7fe53761",
+      "title": "Dragon ball: Beyond",
+      "url": "https://mangadex.org/title/9d1ab8f3-846d-42ff-94a6-9c7b7fe53761"
+    },
+    {
+      "source": "mangadex",
+      "key": "a6c80411-273d-42ac-adf3-84b468304817",
+      "title": "Bakuon Rettou",
+      "url": "https://mangadex.org/title/a6c80411-273d-42ac-adf3-84b468304817"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "8af494c5-f47c-48f8-81ee-a94ea9109302",
+      "title": "The Skirt Sings at the Landing",
+      "url": "https://mangadex.org/title/8af494c5-f47c-48f8-81ee-a94ea9109302",
+      "removed_at": "2026-12-22T15:10:50Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "41fbd08c-e2da-4f62-ae84-5ce55503e116",
+      "title": "My Fake Girlfriend's Defending Against Their Attacks",
+      "url": "https://mangadex.org/title/41fbd08c-e2da-4f62-ae84-5ce55503e116",
+      "removed_at": "2026-12-22T15:10:50Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "30375994-8774-4cb0-92ff-7cae9f966f7b",
+      "title": "Jibaku-kun: Twelve World Story",
+      "url": "https://mangadex.org/title/30375994-8774-4cb0-92ff-7cae9f966f7b",
+      "removed_at": "2026-12-22T15:10:50Z"
+    }
+  ]
+}
