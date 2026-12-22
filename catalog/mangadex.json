@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-21T18:02:08Z",
+  "updated_at": "2026-12-22T00:54:06Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -15408,9 +15408,10 @@
       "title": "Witch on the Holy Night",
       "url": "https://mangadex.org/title/93d4f5c2-253d-49ee-9a8c-8684163757b2",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-15T10:12:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-22T00:54:06Z",
+      "removed_by_source": true
     },
     "a96ff05a-55d8-4318-bf30-2e6af2af81b3": {
       "title": "Dame Ningen to Tsukiatte Kureteiru Kanojo to Date Chuu",
@@ -17799,6 +17800,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-21T18:02:08Z",
+      "removed_at": null
+    },
+    "59793dd0-a2d8-41a2-9758-8197287a8539": {
+      "title": "Baby, Please Kill Me",
+      "url": "https://mangadex.org/title/59793dd0-a2d8-41a2-9758-8197287a8539",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-22T00:54:06Z",
+      "removed_at": null
+    },
+    "6d47e2d1-9ba8-4327-9ac2-e309e3215e16": {
+      "title": "The Atmosphere of the Novel Is in Crisis",
+      "url": "https://mangadex.org/title/6d47e2d1-9ba8-4327-9ac2-e309e3215e16",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-22T00:54:06Z",
+      "removed_at": null
+    },
+    "890eda31-541b-479a-ad8a-ceba4771093e": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/890eda31-541b-479a-ad8a-ceba4771093e",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-22T00:54:06Z",
       "removed_at": null
     }
   }
