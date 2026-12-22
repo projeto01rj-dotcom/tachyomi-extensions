@@ -1,0 +1,34 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-22T20:56:00Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "ae37d163-0848-4b6c-8652-cd999a60da68",
+      "title": "The Story of How I Helped the Cutest Senior at University and Became Drinking Buddies",
+      "url": "https://mangadex.org/title/ae37d163-0848-4b6c-8652-cd999a60da68"
+    },
+    {
+      "source": "mangadex",
+      "key": "f13cf3f1-3b54-4808-aa20-571207040e55",
+      "title": "The Brilliant Healer's New Life in the Shadows",
+      "url": "https://mangadex.org/title/f13cf3f1-3b54-4808-aa20-571207040e55"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "eb228f42-f442-4f50-ab2b-b5123ae5eace",
+      "title": "May My Father Die Soon.",
+      "url": "https://mangadex.org/title/eb228f42-f442-4f50-ab2b-b5123ae5eace",
+      "removed_at": "2026-12-22T20:56:00Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "aa0399ae-d9e8-44ce-9459-30763de36604",
+      "title": "Blue Spring Ride",
+      "url": "https://mangadex.org/title/aa0399ae-d9e8-44ce-9459-30763de36604",
+      "removed_at": "2026-12-22T20:56:00Z"
+    }
+  ]
+}
