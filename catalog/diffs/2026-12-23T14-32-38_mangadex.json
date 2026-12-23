@@ -1,0 +1,27 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-23T14:32:38Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "0033cf32-ed14-41fc-9aba-a2bb5946f310",
+      "title": "Bleach Unmasked",
+      "url": "https://mangadex.org/title/0033cf32-ed14-41fc-9aba-a2bb5946f310"
+    },
+    {
+      "source": "mangadex",
+      "key": "ee1eb629-79c9-410f-927c-dd7a4cd1d87b",
+      "title": "The Three Genius Beautiful Sisters are Way too Easily Flustered and Cute!?",
+      "url": "https://mangadex.org/title/ee1eb629-79c9-410f-927c-dd7a4cd1d87b"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "e6f77ce9-f4de-447f-a2cb-e1f2cd777eda",
+      "title": "Cyberpunk Chivalry",
+      "url": "https://mangadex.org/title/e6f77ce9-f4de-447f-a2cb-e1f2cd777eda",
+      "removed_at": "2026-12-23T14:32:38Z"
+    }
+  ]
+}

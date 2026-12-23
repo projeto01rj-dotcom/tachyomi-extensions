@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-23T06:48:33Z",
+  "updated_at": "2026-12-23T14:32:38Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17389,9 +17389,10 @@
       "title": "Cyberpunk Chivalry",
       "url": "https://mangadex.org/title/e6f77ce9-f4de-447f-a2cb-e1f2cd777eda",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-15T16:54:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-23T14:32:38Z",
+      "removed_by_source": true
     },
     "30375994-8774-4cb0-92ff-7cae9f966f7b": {
       "title": "Jibaku-kun: Twelve World Story",
@@ -17905,6 +17906,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-23T06:48:33Z",
+      "removed_at": null
+    },
+    "0033cf32-ed14-41fc-9aba-a2bb5946f310": {
+      "title": "Bleach Unmasked",
+      "url": "https://mangadex.org/title/0033cf32-ed14-41fc-9aba-a2bb5946f310",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-23T14:32:38Z",
+      "removed_at": null
+    },
+    "ee1eb629-79c9-410f-927c-dd7a4cd1d87b": {
+      "title": "The Three Genius Beautiful Sisters are Way too Easily Flustered and Cute!?",
+      "url": "https://mangadex.org/title/ee1eb629-79c9-410f-927c-dd7a4cd1d87b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-23T14:32:38Z",
       "removed_at": null
     }
   }
