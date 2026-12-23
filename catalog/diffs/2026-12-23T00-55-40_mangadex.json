@@ -1,0 +1,28 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-23T00:55:40Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "88949f72-43b8-48af-94a0-dc639e44be07",
+      "title": "On and Off: Work-Life Imbalance",
+      "url": "https://mangadex.org/title/88949f72-43b8-48af-94a0-dc639e44be07"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "e44ed146-2f9f-4f35-b73a-aadfbf6eceba",
+      "title": "One Skeleton per Second: I Unleashed the Undead Calamity During the College Entrance Exam!",
+      "url": "https://mangadex.org/title/e44ed146-2f9f-4f35-b73a-aadfbf6eceba",
+      "removed_at": "2026-12-23T00:55:40Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "ec42aa52-4c67-4532-9595-10263042040f",
+      "title": "Turning into a Tentacle Monster, Made Me Crazier",
+      "url": "https://mangadex.org/title/ec42aa52-4c67-4532-9595-10263042040f",
+      "removed_at": "2026-12-23T00:55:40Z"
+    }
+  ]
+}
