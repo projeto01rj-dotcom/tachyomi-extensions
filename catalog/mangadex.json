@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-23T00:55:40Z",
+  "updated_at": "2026-12-23T06:48:33Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -12529,9 +12529,10 @@
       "title": "History's Strongest Disciple Kenichi 2: Masters Arc",
       "url": "https://mangadex.org/title/cb05f225-2f4a-49ca-9b35-7e3e07d67fae",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-10-21T06:13:08Z",
-      "removed_at": null
+      "removed_at": "2026-12-23T06:48:33Z",
+      "removed_by_source": true
     },
     "0e526d86-e9ae-46a1-ae5a-f80bc1756660": {
       "title": "I Like My Little Sister's Breasts",
@@ -15849,9 +15850,10 @@
       "title": "Is a Mother in Her 30s Like Me Alright?",
       "url": "https://mangadex.org/title/a8a0504a-6dd7-4346-88bf-7c2dc3fab0c3",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-11-20T14:13:18Z",
-      "removed_at": null
+      "removed_at": "2026-12-23T06:48:33Z",
+      "removed_by_source": true
     },
     "72b28da7-eb5d-4dee-a5ca-2f18197deb02": {
       "title": "My Older Sister is a Sword Saint and My Younger Sister is a Sage",
@@ -16773,9 +16775,10 @@
       "title": "It Shows on Your Face, Ichijou-San",
       "url": "https://mangadex.org/title/bbdaa3a3-ea49-4f12-9e1c-baa452f0830d",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-06T01:59:02Z",
-      "removed_at": null
+      "removed_at": "2026-12-23T06:48:33Z",
+      "removed_by_source": true
     },
     "37e8bcef-918f-4220-ac81-53f3a5919304": {
       "title": "Stray Cat & Wolf",
@@ -17473,25 +17476,28 @@
       "title": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular! Anthology",
       "url": "https://mangadex.org/title/f1e64d47-0868-4b2b-999a-982271aeba89",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-17T00:41:28Z",
-      "removed_at": null
+      "removed_at": "2026-12-23T06:48:33Z",
+      "removed_by_source": true
     },
     "1dc3ebf9-c86c-431c-bcca-5e35ac124f28": {
       "title": "Lout of Count's Family",
       "url": "https://mangadex.org/title/1dc3ebf9-c86c-431c-bcca-5e35ac124f28",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-17T13:54:41Z",
-      "removed_at": null
+      "removed_at": "2026-12-23T06:48:33Z",
+      "removed_by_source": true
     },
     "54191787-36d6-44c6-86aa-a16458f2b277": {
       "title": "Sem título",
       "url": "https://mangadex.org/title/54191787-36d6-44c6-86aa-a16458f2b277",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-17T18:46:07Z",
-      "removed_at": null
+      "removed_at": "2026-12-23T06:48:33Z",
+      "removed_by_source": true
     },
     "3c078883-d60e-4435-bd38-8f37b46ba9c9": {
       "title": "Crows Gaiden Housenka - the beginning of HOUSEN",
@@ -17883,6 +17889,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-23T00:55:40Z",
+      "removed_at": null
+    },
+    "c834317b-70bb-4477-82c6-ec251b59ecd8": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/c834317b-70bb-4477-82c6-ec251b59ecd8",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-23T06:48:33Z",
+      "removed_at": null
+    },
+    "ed8a6312-14c1-4e15-a5c1-fac9ba62ef8f": {
+      "title": "Iljin Romance",
+      "url": "https://mangadex.org/title/ed8a6312-14c1-4e15-a5c1-fac9ba62ef8f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-23T06:48:33Z",
       "removed_at": null
     }
   }

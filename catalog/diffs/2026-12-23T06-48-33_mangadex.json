@@ -1,0 +1,62 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-23T06:48:33Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "c834317b-70bb-4477-82c6-ec251b59ecd8",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/c834317b-70bb-4477-82c6-ec251b59ecd8"
+    },
+    {
+      "source": "mangadex",
+      "key": "ed8a6312-14c1-4e15-a5c1-fac9ba62ef8f",
+      "title": "Iljin Romance",
+      "url": "https://mangadex.org/title/ed8a6312-14c1-4e15-a5c1-fac9ba62ef8f"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "cb05f225-2f4a-49ca-9b35-7e3e07d67fae",
+      "title": "History's Strongest Disciple Kenichi 2: Masters Arc",
+      "url": "https://mangadex.org/title/cb05f225-2f4a-49ca-9b35-7e3e07d67fae",
+      "removed_at": "2026-12-23T06:48:33Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "a8a0504a-6dd7-4346-88bf-7c2dc3fab0c3",
+      "title": "Is a Mother in Her 30s Like Me Alright?",
+      "url": "https://mangadex.org/title/a8a0504a-6dd7-4346-88bf-7c2dc3fab0c3",
+      "removed_at": "2026-12-23T06:48:33Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "bbdaa3a3-ea49-4f12-9e1c-baa452f0830d",
+      "title": "It Shows on Your Face, Ichijou-San",
+      "url": "https://mangadex.org/title/bbdaa3a3-ea49-4f12-9e1c-baa452f0830d",
+      "removed_at": "2026-12-23T06:48:33Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f1e64d47-0868-4b2b-999a-982271aeba89",
+      "title": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular! Anthology",
+      "url": "https://mangadex.org/title/f1e64d47-0868-4b2b-999a-982271aeba89",
+      "removed_at": "2026-12-23T06:48:33Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "1dc3ebf9-c86c-431c-bcca-5e35ac124f28",
+      "title": "Lout of Count's Family",
+      "url": "https://mangadex.org/title/1dc3ebf9-c86c-431c-bcca-5e35ac124f28",
+      "removed_at": "2026-12-23T06:48:33Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "54191787-36d6-44c6-86aa-a16458f2b277",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/54191787-36d6-44c6-86aa-a16458f2b277",
+      "removed_at": "2026-12-23T06:48:33Z"
+    }
+  ]
+}
