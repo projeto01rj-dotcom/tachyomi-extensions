@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-23T14:32:38Z",
+  "updated_at": "2026-12-23T20:20:21Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17504,9 +17504,10 @@
       "title": "Crows Gaiden Housenka - the beginning of HOUSEN",
       "url": "https://mangadex.org/title/3c078883-d60e-4435-bd38-8f37b46ba9c9",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-17T22:37:45Z",
-      "removed_at": null
+      "removed_at": "2026-12-23T20:20:21Z",
+      "removed_by_source": true
     },
     "69e218ec-93eb-4025-ae39-33d47b1160e0": {
       "title": "MAGIC EMPEROR",
