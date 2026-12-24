@@ -1,0 +1,52 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-24T00:34:58Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "1d6abf8e-550c-4a73-b193-f3b02d628ae3",
+      "title": "A Little Sister with Squishy Cheeks",
+      "url": "https://mangadex.org/title/1d6abf8e-550c-4a73-b193-f3b02d628ae3"
+    },
+    {
+      "source": "mangadex",
+      "key": "40da1219-1860-4d7f-b823-d3511ac67cac",
+      "title": "Positively Yours",
+      "url": "https://mangadex.org/title/40da1219-1860-4d7f-b823-d3511ac67cac"
+    },
+    {
+      "source": "mangadex",
+      "key": "49d9198b-b668-4484-a2a4-1afab054ae78",
+      "title": "Love’s a Fanfare!",
+      "url": "https://mangadex.org/title/49d9198b-b668-4484-a2a4-1afab054ae78"
+    },
+    {
+      "source": "mangadex",
+      "key": "b91f496a-2b8a-4f95-8efa-569d5622b369",
+      "title": "Flawed Almighty",
+      "url": "https://mangadex.org/title/b91f496a-2b8a-4f95-8efa-569d5622b369"
+    },
+    {
+      "source": "mangadex",
+      "key": "dd0855dd-938e-4fab-bfdb-59de872d57d8",
+      "title": "Isekai Tenseisha Koroshi – Cheat Slayer",
+      "url": "https://mangadex.org/title/dd0855dd-938e-4fab-bfdb-59de872d57d8"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "01daae41-7093-477d-95e2-147aad1aee55",
+      "title": "FRONT MISSION ～THE DRIVE～",
+      "url": "https://mangadex.org/title/01daae41-7093-477d-95e2-147aad1aee55",
+      "removed_at": "2026-12-24T00:34:58Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "55f1461b-b2e2-479b-82b6-b7e6babee52b",
+      "title": "The Girl I Picked up in the Back Alley Turned out to Be the Heroine of a Bad Ending Otome Game",
+      "url": "https://mangadex.org/title/55f1461b-b2e2-479b-82b6-b7e6babee52b",
+      "removed_at": "2026-12-24T00:34:58Z"
+    }
+  ]
+}

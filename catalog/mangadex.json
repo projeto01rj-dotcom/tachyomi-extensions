@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-23T20:20:21Z",
+  "updated_at": "2026-12-24T00:34:58Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17187,9 +17187,10 @@
       "title": "FRONT MISSION ～THE DRIVE～",
       "url": "https://mangadex.org/title/01daae41-7093-477d-95e2-147aad1aee55",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-12T08:54:02Z",
-      "removed_at": null
+      "removed_at": "2026-12-24T00:34:58Z",
+      "removed_by_source": true
     },
     "4a433d6b-f51a-4c2f-a183-85419fe98efc": {
       "title": "Medalist",
@@ -17274,9 +17275,10 @@
       "title": "The Girl I Picked up in the Back Alley Turned out to Be the Heroine of a Bad Ending Otome Game",
       "url": "https://mangadex.org/title/55f1461b-b2e2-479b-82b6-b7e6babee52b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-14T05:10:56Z",
-      "removed_at": null
+      "removed_at": "2026-12-24T00:34:58Z",
+      "removed_by_source": true
     },
     "5eb1e122-f4bc-4b69-8ab1-906cdfb245a0": {
       "title": "The Reincarnated Vampire Wants an Afternoon Nap",
@@ -17923,6 +17925,46 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-23T14:32:38Z",
+      "removed_at": null
+    },
+    "1d6abf8e-550c-4a73-b193-f3b02d628ae3": {
+      "title": "A Little Sister with Squishy Cheeks",
+      "url": "https://mangadex.org/title/1d6abf8e-550c-4a73-b193-f3b02d628ae3",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T00:34:58Z",
+      "removed_at": null
+    },
+    "40da1219-1860-4d7f-b823-d3511ac67cac": {
+      "title": "Positively Yours",
+      "url": "https://mangadex.org/title/40da1219-1860-4d7f-b823-d3511ac67cac",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T00:34:58Z",
+      "removed_at": null
+    },
+    "49d9198b-b668-4484-a2a4-1afab054ae78": {
+      "title": "Love’s a Fanfare!",
+      "url": "https://mangadex.org/title/49d9198b-b668-4484-a2a4-1afab054ae78",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T00:34:58Z",
+      "removed_at": null
+    },
+    "b91f496a-2b8a-4f95-8efa-569d5622b369": {
+      "title": "Flawed Almighty",
+      "url": "https://mangadex.org/title/b91f496a-2b8a-4f95-8efa-569d5622b369",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T00:34:58Z",
+      "removed_at": null
+    },
+    "dd0855dd-938e-4fab-bfdb-59de872d57d8": {
+      "title": "Isekai Tenseisha Koroshi – Cheat Slayer",
+      "url": "https://mangadex.org/title/dd0855dd-938e-4fab-bfdb-59de872d57d8",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T00:34:58Z",
       "removed_at": null
     }
   }
