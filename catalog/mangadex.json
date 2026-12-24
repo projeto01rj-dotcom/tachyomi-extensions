@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-24T06:55:36Z",
+  "updated_at": "2026-12-24T14:33:56Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17374,9 +17374,10 @@
       "title": "Sem título",
       "url": "https://mangadex.org/title/43f963e3-8839-41f8-912e-38e44f761ac8",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-15T16:54:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-24T14:33:56Z",
+      "removed_by_source": true
     },
     "837e31bb-9d39-40dd-8981-fe286857f440": {
       "title": "Sem título",
@@ -17516,9 +17517,10 @@
       "title": "MAGIC EMPEROR",
       "url": "https://mangadex.org/title/69e218ec-93eb-4025-ae39-33d47b1160e0",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-18T01:52:43Z",
-      "removed_at": null
+      "removed_at": "2026-12-24T14:33:56Z",
+      "removed_by_source": true
     },
     "3fc308c9-4b00-4dc3-943e-1f39242bc708": {
       "title": "Overgeared",
@@ -17992,6 +17994,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-24T06:55:36Z",
+      "removed_at": null
+    },
+    "50fe4f79-8c94-4052-bf66-2cf87f8efd34": {
+      "title": "Lupin III",
+      "url": "https://mangadex.org/title/50fe4f79-8c94-4052-bf66-2cf87f8efd34",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T14:33:56Z",
+      "removed_at": null
+    },
+    "6b077bee-9e67-403c-bf32-31fd566d6d83": {
+      "title": "Midsummer Fantasy",
+      "url": "https://mangadex.org/title/6b077bee-9e67-403c-bf32-31fd566d6d83",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T14:33:56Z",
+      "removed_at": null
+    },
+    "ad4a61f4-c3d1-4d4a-a925-e95658a8922d": {
+      "title": "Kuri Bocchi na Senpai to Santa na Kouhai",
+      "url": "https://mangadex.org/title/ad4a61f4-c3d1-4d4a-a925-e95658a8922d",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T14:33:56Z",
+      "removed_at": null
+    },
+    "cee2ab81-2ab5-4c91-8715-92848ef5b2d4": {
+      "title": "Fights Breaking Through The Heavens",
+      "url": "https://mangadex.org/title/cee2ab81-2ab5-4c91-8715-92848ef5b2d4",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T14:33:56Z",
       "removed_at": null
     }
   }

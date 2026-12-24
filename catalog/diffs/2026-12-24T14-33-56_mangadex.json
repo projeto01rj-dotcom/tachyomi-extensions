@@ -1,0 +1,46 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-24T14:33:56Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "50fe4f79-8c94-4052-bf66-2cf87f8efd34",
+      "title": "Lupin III",
+      "url": "https://mangadex.org/title/50fe4f79-8c94-4052-bf66-2cf87f8efd34"
+    },
+    {
+      "source": "mangadex",
+      "key": "6b077bee-9e67-403c-bf32-31fd566d6d83",
+      "title": "Midsummer Fantasy",
+      "url": "https://mangadex.org/title/6b077bee-9e67-403c-bf32-31fd566d6d83"
+    },
+    {
+      "source": "mangadex",
+      "key": "ad4a61f4-c3d1-4d4a-a925-e95658a8922d",
+      "title": "Kuri Bocchi na Senpai to Santa na Kouhai",
+      "url": "https://mangadex.org/title/ad4a61f4-c3d1-4d4a-a925-e95658a8922d"
+    },
+    {
+      "source": "mangadex",
+      "key": "cee2ab81-2ab5-4c91-8715-92848ef5b2d4",
+      "title": "Fights Breaking Through The Heavens",
+      "url": "https://mangadex.org/title/cee2ab81-2ab5-4c91-8715-92848ef5b2d4"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "43f963e3-8839-41f8-912e-38e44f761ac8",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/43f963e3-8839-41f8-912e-38e44f761ac8",
+      "removed_at": "2026-12-24T14:33:56Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "69e218ec-93eb-4025-ae39-33d47b1160e0",
+      "title": "MAGIC EMPEROR",
+      "url": "https://mangadex.org/title/69e218ec-93eb-4025-ae39-33d47b1160e0",
+      "removed_at": "2026-12-24T14:33:56Z"
+    }
+  ]
+}
