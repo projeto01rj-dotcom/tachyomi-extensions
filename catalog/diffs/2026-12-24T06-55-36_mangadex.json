@@ -1,0 +1,47 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-24T06:55:36Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "0d74989b-e68a-4b60-8f8d-1a21e66a4fcf",
+      "title": "Narutaru",
+      "url": "https://mangadex.org/title/0d74989b-e68a-4b60-8f8d-1a21e66a4fcf"
+    },
+    {
+      "source": "mangadex",
+      "key": "6d6d9fda-5cd3-40ac-948b-776b1a1a0eb1",
+      "title": "The Girl I Like Forgot Her Glasses",
+      "url": "https://mangadex.org/title/6d6d9fda-5cd3-40ac-948b-776b1a1a0eb1"
+    },
+    {
+      "source": "mangadex",
+      "key": "ae64c017-5f13-4f06-bca1-ddfc690e045c",
+      "title": "Seiseidoudou Futamata suru Hanashi",
+      "url": "https://mangadex.org/title/ae64c017-5f13-4f06-bca1-ddfc690e045c"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "72bf36df-ffea-48de-9982-1084e067397a",
+      "title": "Headphone Girl’s Secret",
+      "url": "https://mangadex.org/title/72bf36df-ffea-48de-9982-1084e067397a",
+      "removed_at": "2026-12-24T06:55:36Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "3fc308c9-4b00-4dc3-943e-1f39242bc708",
+      "title": "Overgeared",
+      "url": "https://mangadex.org/title/3fc308c9-4b00-4dc3-943e-1f39242bc708",
+      "removed_at": "2026-12-24T06:55:36Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "a9a664d6-4ea7-4f3b-b96b-4861673c8e5d",
+      "title": "Misato is a Little Too Strict with Her Pushover Boss",
+      "url": "https://mangadex.org/title/a9a664d6-4ea7-4f3b-b96b-4861673c8e5d",
+      "removed_at": "2026-12-24T06:55:36Z"
+    }
+  ]
+}
