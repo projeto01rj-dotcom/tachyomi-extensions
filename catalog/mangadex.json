@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-24T14:33:56Z",
+  "updated_at": "2026-12-24T20:24:05Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17267,9 +17267,10 @@
       "title": "Senpai, Will You Hire Me as a Housemaid?",
       "url": "https://mangadex.org/title/dbf8c3f9-345b-4ef2-a97c-53fe5cbe8139",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-13T14:00:23Z",
-      "removed_at": null
+      "removed_at": "2026-12-24T20:24:05Z",
+      "removed_by_source": true
     },
     "55f1461b-b2e2-479b-82b6-b7e6babee52b": {
       "title": "The Girl I Picked up in the Back Alley Turned out to Be the Heroine of a Bad Ending Otome Game",
@@ -17544,17 +17545,19 @@
       "title": "The Isekai Returnee is Too OP for the Modern World",
       "url": "https://mangadex.org/title/69dcebee-7446-4eb2-8244-d903f12a6712",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-19T13:27:07Z",
-      "removed_at": null
+      "removed_at": "2026-12-24T20:24:05Z",
+      "removed_by_source": true
     },
     "e9b5ba78-9b32-43ed-ac1a-f226c3516017": {
       "title": "#Project AC",
       "url": "https://mangadex.org/title/e9b5ba78-9b32-43ed-ac1a-f226c3516017",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-19T13:27:07Z",
-      "removed_at": null
+      "removed_at": "2026-12-24T20:24:05Z",
+      "removed_by_source": true
     },
     "5d5eab11-c930-4d2f-a669-d9108b4ac7a0": {
       "title": "Food Wars!: Shokugeki no Sanji",
@@ -18026,6 +18029,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-24T14:33:56Z",
+      "removed_at": null
+    },
+    "2b7f9fda-9ef0-4cb3-b15b-f3d148df17da": {
+      "title": "The Gyaru Next Door is Trying to Make Me Fall in Love with Her",
+      "url": "https://mangadex.org/title/2b7f9fda-9ef0-4cb3-b15b-f3d148df17da",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T20:24:05Z",
+      "removed_at": null
+    },
+    "4194fd93-a029-4cce-a963-58e6335b9681": {
+      "title": "Night Parade of 100 Demons Organizing Committee",
+      "url": "https://mangadex.org/title/4194fd93-a029-4cce-a963-58e6335b9681",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T20:24:05Z",
+      "removed_at": null
+    },
+    "465a2298-ec58-40cb-8b14-887c7604a884": {
+      "title": "Sugar² Rune",
+      "url": "https://mangadex.org/title/465a2298-ec58-40cb-8b14-887c7604a884",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-24T20:24:05Z",
       "removed_at": null
     }
   }
