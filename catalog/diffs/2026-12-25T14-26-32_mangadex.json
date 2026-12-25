@@ -1,0 +1,59 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-25T14:26:32Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "0486e6b2-6551-4938-894a-4e7a72749b47",
+      "title": "Keep Your Hands Off Eizouken!",
+      "url": "https://mangadex.org/title/0486e6b2-6551-4938-894a-4e7a72749b47"
+    },
+    {
+      "source": "mangadex",
+      "key": "25e145f0-a74f-48b6-9d89-b715e28f6417",
+      "title": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
+      "url": "https://mangadex.org/title/25e145f0-a74f-48b6-9d89-b715e28f6417"
+    },
+    {
+      "source": "mangadex",
+      "key": "2be6f59f-454c-4894-b08f-f490152c9312",
+      "title": "Central Asian Cooking",
+      "url": "https://mangadex.org/title/2be6f59f-454c-4894-b08f-f490152c9312"
+    },
+    {
+      "source": "mangadex",
+      "key": "620a3ff8-8440-4c1e-99ee-7b5f5c1c8c36",
+      "title": "To Dusk and Twilight",
+      "url": "https://mangadex.org/title/620a3ff8-8440-4c1e-99ee-7b5f5c1c8c36"
+    },
+    {
+      "source": "mangadex",
+      "key": "c4b36f15-4ee5-425f-a77d-c2e7cbb970d8",
+      "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "url": "https://mangadex.org/title/c4b36f15-4ee5-425f-a77d-c2e7cbb970d8"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "6344897b-fa6f-464b-8de4-ec6a2d816879",
+      "title": "Dollhouse",
+      "url": "https://mangadex.org/title/6344897b-fa6f-464b-8de4-ec6a2d816879",
+      "removed_at": "2026-12-25T14:26:32Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "a992efe2-752e-47c4-b2f0-6923cb3b2b16",
+      "title": "Chiyo Kuno the Psychic",
+      "url": "https://mangadex.org/title/a992efe2-752e-47c4-b2f0-6923cb3b2b16",
+      "removed_at": "2026-12-25T14:26:32Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "b17b675e-fb9f-4903-b4db-7c7deb2d1cac",
+      "title": "After Ten Millennia in Hell",
+      "url": "https://mangadex.org/title/b17b675e-fb9f-4903-b4db-7c7deb2d1cac",
+      "removed_at": "2026-12-25T14:26:32Z"
+    }
+  ]
+}

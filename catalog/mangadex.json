@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-25T06:44:56Z",
+  "updated_at": "2026-12-25T14:26:32Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17598,25 +17598,28 @@
       "title": "Dollhouse",
       "url": "https://mangadex.org/title/6344897b-fa6f-464b-8de4-ec6a2d816879",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T15:22:24Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T14:26:32Z",
+      "removed_by_source": true
     },
     "a992efe2-752e-47c4-b2f0-6923cb3b2b16": {
       "title": "Chiyo Kuno the Psychic",
       "url": "https://mangadex.org/title/a992efe2-752e-47c4-b2f0-6923cb3b2b16",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T15:22:24Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T14:26:32Z",
+      "removed_by_source": true
     },
     "b17b675e-fb9f-4903-b4db-7c7deb2d1cac": {
       "title": "After Ten Millennia in Hell",
       "url": "https://mangadex.org/title/b17b675e-fb9f-4903-b4db-7c7deb2d1cac",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T15:22:24Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T14:26:32Z",
+      "removed_by_source": true
     },
     "1f0b8175-eccc-4e24-93c1-f2f87628f07c": {
       "title": "Scissors",
@@ -18224,6 +18227,46 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "0486e6b2-6551-4938-894a-4e7a72749b47": {
+      "title": "Keep Your Hands Off Eizouken!",
+      "url": "https://mangadex.org/title/0486e6b2-6551-4938-894a-4e7a72749b47",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T14:26:32Z",
+      "removed_at": null
+    },
+    "25e145f0-a74f-48b6-9d89-b715e28f6417": {
+      "title": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
+      "url": "https://mangadex.org/title/25e145f0-a74f-48b6-9d89-b715e28f6417",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T14:26:32Z",
+      "removed_at": null
+    },
+    "2be6f59f-454c-4894-b08f-f490152c9312": {
+      "title": "Central Asian Cooking",
+      "url": "https://mangadex.org/title/2be6f59f-454c-4894-b08f-f490152c9312",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T14:26:32Z",
+      "removed_at": null
+    },
+    "620a3ff8-8440-4c1e-99ee-7b5f5c1c8c36": {
+      "title": "To Dusk and Twilight",
+      "url": "https://mangadex.org/title/620a3ff8-8440-4c1e-99ee-7b5f5c1c8c36",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T14:26:32Z",
+      "removed_at": null
+    },
+    "c4b36f15-4ee5-425f-a77d-c2e7cbb970d8": {
+      "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "url": "https://mangadex.org/title/c4b36f15-4ee5-425f-a77d-c2e7cbb970d8",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T14:26:32Z",
       "removed_at": null
     }
   }
