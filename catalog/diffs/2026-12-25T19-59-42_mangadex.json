@@ -1,0 +1,117 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-25T19:59:42Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "0612d28f-ab26-4515-98a2-727549b00c19",
+      "title": "Neko Majin",
+      "url": "https://mangadex.org/title/0612d28f-ab26-4515-98a2-727549b00c19"
+    },
+    {
+      "source": "mangadex",
+      "key": "195991a7-68c9-4130-8a27-1f64114de8d2",
+      "title": "Ilya",
+      "url": "https://mangadex.org/title/195991a7-68c9-4130-8a27-1f64114de8d2"
+    },
+    {
+      "source": "mangadex",
+      "key": "32f48067-68bf-451a-99aa-0acc3c73fa1b",
+      "title": "Mikami-san wo Furimukasetai",
+      "url": "https://mangadex.org/title/32f48067-68bf-451a-99aa-0acc3c73fa1b"
+    },
+    {
+      "source": "mangadex",
+      "key": "7880fb0e-f22a-40f6-b97c-013997df357f",
+      "title": "I've Found out the Quiet Boy's Shocking Secret",
+      "url": "https://mangadex.org/title/7880fb0e-f22a-40f6-b97c-013997df357f"
+    },
+    {
+      "source": "mangadex",
+      "key": "929b7bab-229b-4d1d-91cd-96888fafa021",
+      "title": "The Striking Mage and the Maverick Hero",
+      "url": "https://mangadex.org/title/929b7bab-229b-4d1d-91cd-96888fafa021"
+    },
+    {
+      "source": "mangadex",
+      "key": "a5747cd3-eb10-4e6e-b612-a81462df0623",
+      "title": "Rin Wants To Protect Me",
+      "url": "https://mangadex.org/title/a5747cd3-eb10-4e6e-b612-a81462df0623"
+    },
+    {
+      "source": "mangadex",
+      "key": "bebb20cd-89a1-4226-80f8-92d8ea12193d",
+      "title": "I Really Just Want to Do More",
+      "url": "https://mangadex.org/title/bebb20cd-89a1-4226-80f8-92d8ea12193d"
+    },
+    {
+      "source": "mangadex",
+      "key": "c4fbf93f-d35f-4d5c-b1ed-3b4d85d3e0ff",
+      "title": "Dragon Ball: That Time I Got Reincarnated as Yamcha!",
+      "url": "https://mangadex.org/title/c4fbf93f-d35f-4d5c-b1ed-3b4d85d3e0ff"
+    },
+    {
+      "source": "mangadex",
+      "key": "e91d919e-d888-40fd-bd3b-be4813a6c60f",
+      "title": "Pastell",
+      "url": "https://mangadex.org/title/e91d919e-d888-40fd-bd3b-be4813a6c60f"
+    },
+    {
+      "source": "mangadex",
+      "key": "f5ac1129-901d-4fe7-9fbc-cfc3cab5d86d",
+      "title": "Bride of Ignat",
+      "url": "https://mangadex.org/title/f5ac1129-901d-4fe7-9fbc-cfc3cab5d86d"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "26937cf3-0fba-4651-995d-5ebcc8a15eb2",
+      "title": "Reborn!",
+      "url": "https://mangadex.org/title/26937cf3-0fba-4651-995d-5ebcc8a15eb2",
+      "removed_at": "2026-12-25T19:59:42Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "2bbbfe73-4d38-4860-9ac0-1138ab3bf389",
+      "title": "Cocktail Ponytail",
+      "url": "https://mangadex.org/title/2bbbfe73-4d38-4860-9ac0-1138ab3bf389",
+      "removed_at": "2026-12-25T19:59:42Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "47141b64-5924-4ff1-a76f-72ce3178d24b",
+      "title": "Bloody Angels",
+      "url": "https://mangadex.org/title/47141b64-5924-4ff1-a76f-72ce3178d24b",
+      "removed_at": "2026-12-25T19:59:42Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "4f4146f3-e4ea-4fc2-af7a-01dfe6b85639",
+      "title": "Giséle Alain",
+      "url": "https://mangadex.org/title/4f4146f3-e4ea-4fc2-af7a-01dfe6b85639",
+      "removed_at": "2026-12-25T19:59:42Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "cbff44f3-4d48-4dbc-9e76-9c670e70b38a",
+      "title": "Racket Ecchan",
+      "url": "https://mangadex.org/title/cbff44f3-4d48-4dbc-9e76-9c670e70b38a",
+      "removed_at": "2026-12-25T19:59:42Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f4a63f5d-6715-497f-8f35-ba6658cd292c",
+      "title": "Stand Up!",
+      "url": "https://mangadex.org/title/f4a63f5d-6715-497f-8f35-ba6658cd292c",
+      "removed_at": "2026-12-25T19:59:42Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "fa6c64e2-cfb5-45d8-98ac-47ec34d33005",
+      "title": "Bamboo Blade",
+      "url": "https://mangadex.org/title/fa6c64e2-cfb5-45d8-98ac-47ec34d33005",
+      "removed_at": "2026-12-25T19:59:42Z"
+    }
+  ]
+}

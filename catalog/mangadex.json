@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-25T14:26:32Z",
+  "updated_at": "2026-12-25T19:59:42Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17581,9 +17581,10 @@
       "title": "Reborn!",
       "url": "https://mangadex.org/title/26937cf3-0fba-4651-995d-5ebcc8a15eb2",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T09:02:52Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T19:59:42Z",
+      "removed_by_source": true
     },
     "5038f970-6b0f-44f4-b264-299d4e34ab97": {
       "title": "Black Santa",
@@ -17641,9 +17642,10 @@
       "title": "Cocktail Ponytail",
       "url": "https://mangadex.org/title/2bbbfe73-4d38-4860-9ac0-1138ab3bf389",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T19:59:42Z",
+      "removed_by_source": true
     },
     "3f6995b7-78f8-4c03-b6dd-cd75a6de53d2": {
       "title": "Miyuki",
@@ -17657,17 +17659,19 @@
       "title": "Bloody Angels",
       "url": "https://mangadex.org/title/47141b64-5924-4ff1-a76f-72ce3178d24b",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T19:59:42Z",
+      "removed_by_source": true
     },
     "4f4146f3-e4ea-4fc2-af7a-01dfe6b85639": {
       "title": "Giséle Alain",
       "url": "https://mangadex.org/title/4f4146f3-e4ea-4fc2-af7a-01dfe6b85639",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T19:59:42Z",
+      "removed_by_source": true
     },
     "87d9e3d1-cad1-47c4-800f-632396927aa2": {
       "title": "Splash!!",
@@ -17697,9 +17701,10 @@
       "title": "Racket Ecchan",
       "url": "https://mangadex.org/title/cbff44f3-4d48-4dbc-9e76-9c670e70b38a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T19:59:42Z",
+      "removed_by_source": true
     },
     "d11bc009-689a-449a-834d-ef7a0d2af41a": {
       "title": "PIL",
@@ -17721,17 +17726,19 @@
       "title": "Stand Up!",
       "url": "https://mangadex.org/title/f4a63f5d-6715-497f-8f35-ba6658cd292c",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T19:59:42Z",
+      "removed_by_source": true
     },
     "fa6c64e2-cfb5-45d8-98ac-47ec34d33005": {
       "title": "Bamboo Blade",
       "url": "https://mangadex.org/title/fa6c64e2-cfb5-45d8-98ac-47ec34d33005",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T19:59:42Z",
+      "removed_by_source": true
     },
     "fed3c9e4-1267-4fd4-a507-5a5cc39e3eee": {
       "title": "Girls in My Glasses",
@@ -18267,6 +18274,86 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-25T14:26:32Z",
+      "removed_at": null
+    },
+    "0612d28f-ab26-4515-98a2-727549b00c19": {
+      "title": "Neko Majin",
+      "url": "https://mangadex.org/title/0612d28f-ab26-4515-98a2-727549b00c19",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "195991a7-68c9-4130-8a27-1f64114de8d2": {
+      "title": "Ilya",
+      "url": "https://mangadex.org/title/195991a7-68c9-4130-8a27-1f64114de8d2",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "32f48067-68bf-451a-99aa-0acc3c73fa1b": {
+      "title": "Mikami-san wo Furimukasetai",
+      "url": "https://mangadex.org/title/32f48067-68bf-451a-99aa-0acc3c73fa1b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "7880fb0e-f22a-40f6-b97c-013997df357f": {
+      "title": "I've Found out the Quiet Boy's Shocking Secret",
+      "url": "https://mangadex.org/title/7880fb0e-f22a-40f6-b97c-013997df357f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "929b7bab-229b-4d1d-91cd-96888fafa021": {
+      "title": "The Striking Mage and the Maverick Hero",
+      "url": "https://mangadex.org/title/929b7bab-229b-4d1d-91cd-96888fafa021",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "a5747cd3-eb10-4e6e-b612-a81462df0623": {
+      "title": "Rin Wants To Protect Me",
+      "url": "https://mangadex.org/title/a5747cd3-eb10-4e6e-b612-a81462df0623",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "bebb20cd-89a1-4226-80f8-92d8ea12193d": {
+      "title": "I Really Just Want to Do More",
+      "url": "https://mangadex.org/title/bebb20cd-89a1-4226-80f8-92d8ea12193d",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "c4fbf93f-d35f-4d5c-b1ed-3b4d85d3e0ff": {
+      "title": "Dragon Ball: That Time I Got Reincarnated as Yamcha!",
+      "url": "https://mangadex.org/title/c4fbf93f-d35f-4d5c-b1ed-3b4d85d3e0ff",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "e91d919e-d888-40fd-bd3b-be4813a6c60f": {
+      "title": "Pastell",
+      "url": "https://mangadex.org/title/e91d919e-d888-40fd-bd3b-be4813a6c60f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "f5ac1129-901d-4fe7-9fbc-cfc3cab5d86d": {
+      "title": "Bride of Ignat",
+      "url": "https://mangadex.org/title/f5ac1129-901d-4fe7-9fbc-cfc3cab5d86d",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T19:59:42Z",
       "removed_at": null
     }
   }
