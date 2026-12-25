@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-25T19:59:42Z",
+  "updated_at": "2026-12-25T23:46:04Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17626,17 +17626,19 @@
       "title": "Scissors",
       "url": "https://mangadex.org/title/1f0b8175-eccc-4e24-93c1-f2f87628f07c",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T23:46:04Z",
+      "removed_by_source": true
     },
     "2b12e46d-deec-4641-afcb-6fa3c4bb63a1": {
       "title": "Pollon of Olympus",
       "url": "https://mangadex.org/title/2b12e46d-deec-4641-afcb-6fa3c4bb63a1",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T23:46:04Z",
+      "removed_by_source": true
     },
     "2bbbfe73-4d38-4860-9ac0-1138ab3bf389": {
       "title": "Cocktail Ponytail",
@@ -17651,9 +17653,10 @@
       "title": "Miyuki",
       "url": "https://mangadex.org/title/3f6995b7-78f8-4c03-b6dd-cd75a6de53d2",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T23:46:04Z",
+      "removed_by_source": true
     },
     "47141b64-5924-4ff1-a76f-72ce3178d24b": {
       "title": "Bloody Angels",
@@ -17677,9 +17680,10 @@
       "title": "Splash!!",
       "url": "https://mangadex.org/title/87d9e3d1-cad1-47c4-800f-632396927aa2",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T23:46:04Z",
+      "removed_by_source": true
     },
     "9936f047-9b24-4f20-9c93-739fcb34f669": {
       "title": "The Returner Lady Opened a Dessert Shop",
@@ -17693,9 +17697,10 @@
       "title": "No Side",
       "url": "https://mangadex.org/title/c321d4ab-ef4b-4b9b-93b8-ec9a718dd0e7",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T23:46:04Z",
+      "removed_by_source": true
     },
     "cbff44f3-4d48-4dbc-9e76-9c670e70b38a": {
       "title": "Racket Ecchan",
@@ -17710,17 +17715,19 @@
       "title": "PIL",
       "url": "https://mangadex.org/title/d11bc009-689a-449a-834d-ef7a0d2af41a",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T23:46:04Z",
+      "removed_by_source": true
     },
     "ed3bc054-c57b-4145-bd1a-378b3d984e14": {
       "title": "Hello Doc",
       "url": "https://mangadex.org/title/ed3bc054-c57b-4145-bd1a-378b3d984e14",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T23:46:04Z",
+      "removed_by_source": true
     },
     "f4a63f5d-6715-497f-8f35-ba6658cd292c": {
       "title": "Stand Up!",
@@ -17744,9 +17751,10 @@
       "title": "Girls in My Glasses",
       "url": "https://mangadex.org/title/fed3c9e4-1267-4fd4-a507-5a5cc39e3eee",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T19:26:29Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T23:46:04Z",
+      "removed_by_source": true
     },
     "0bb1d5f7-ddf6-40b3-8052-9a9b6cdaaf67": {
       "title": "Infatuation Unwanted",
@@ -18354,6 +18362,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-25T19:59:42Z",
+      "removed_at": null
+    },
+    "3015aa93-7bac-4eed-b505-a10462a129e9": {
+      "title": "BEAR REVENGER",
+      "url": "https://mangadex.org/title/3015aa93-7bac-4eed-b505-a10462a129e9",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T23:46:04Z",
+      "removed_at": null
+    },
+    "6c6c68a8-7371-454e-931b-d40b0997a561": {
+      "title": "Kimi ga Kirai na Koi no Hanashi",
+      "url": "https://mangadex.org/title/6c6c68a8-7371-454e-931b-d40b0997a561",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T23:46:04Z",
+      "removed_at": null
+    },
+    "7b59de97-ebee-4a76-874a-44d57637d8ff": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/7b59de97-ebee-4a76-874a-44d57637d8ff",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T23:46:04Z",
+      "removed_at": null
+    },
+    "8245c9ac-b9d4-41d4-a8f1-0f68f0fdaefe": {
+      "title": "Put It All in the Ring 2",
+      "url": "https://mangadex.org/title/8245c9ac-b9d4-41d4-a8f1-0f68f0fdaefe",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T23:46:04Z",
       "removed_at": null
     }
   }
