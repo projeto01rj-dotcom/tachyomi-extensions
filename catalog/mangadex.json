@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-25T00:28:36Z",
+  "updated_at": "2026-12-25T06:44:56Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17572,9 +17572,10 @@
       "title": "My Status as an Assassin Obviously Exceeds the Hero's",
       "url": "https://mangadex.org/title/0fa5dab2-250a-4f69-bd15-9ceea54176fa",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-19T23:39:49Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T06:44:56Z",
+      "removed_by_source": true
     },
     "26937cf3-0fba-4651-995d-5ebcc8a15eb2": {
       "title": "Reborn!",
@@ -17588,9 +17589,10 @@
       "title": "Black Santa",
       "url": "https://mangadex.org/title/5038f970-6b0f-44f4-b264-299d4e34ab97",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T09:02:52Z",
-      "removed_at": null
+      "removed_at": "2026-12-25T06:44:56Z",
+      "removed_by_source": true
     },
     "6344897b-fa6f-464b-8de4-ec6a2d816879": {
       "title": "Dollhouse",
@@ -18102,6 +18104,126 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-25T00:28:36Z",
+      "removed_at": null
+    },
+    "098bd781-2434-4004-8a34-735a2fd2bdd0": {
+      "title": "Together",
+      "url": "https://mangadex.org/title/098bd781-2434-4004-8a34-735a2fd2bdd0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "0d97401c-ccba-4a2f-a45a-44a2a500125c": {
+      "title": "Plushies",
+      "url": "https://mangadex.org/title/0d97401c-ccba-4a2f-a45a-44a2a500125c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "2a3a4c05-ea3c-4c8b-94c5-b0a7addb7a10": {
+      "title": "Water Monkey",
+      "url": "https://mangadex.org/title/2a3a4c05-ea3c-4c8b-94c5-b0a7addb7a10",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "3a1bafef-8615-4352-9d18-10b4ea9a9eb6": {
+      "title": "What's Under the Bed",
+      "url": "https://mangadex.org/title/3a1bafef-8615-4352-9d18-10b4ea9a9eb6",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "4db6ceb0-2b35-43bf-ab69-73d5ff89eb43": {
+      "title": "Cicadas in Summer",
+      "url": "https://mangadex.org/title/4db6ceb0-2b35-43bf-ab69-73d5ff89eb43",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "4fb8e8e0-971d-44a1-846a-038cd3129e41": {
+      "title": "Dakkou Suru Made Ochimasen",
+      "url": "https://mangadex.org/title/4fb8e8e0-971d-44a1-846a-038cd3129e41",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "5d0d1d07-54da-4e98-a262-0bb869926479": {
+      "title": "I Was Reincarnated as a Lazy Villain Prince, and I’m Going to Build an Evil Kingdom of Boobs",
+      "url": "https://mangadex.org/title/5d0d1d07-54da-4e98-a262-0bb869926479",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "8599405b-b87b-432f-a08e-0649f53b364a": {
+      "title": "Here and There",
+      "url": "https://mangadex.org/title/8599405b-b87b-432f-a08e-0649f53b364a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "86f59ce6-2f2a-4a07-866e-aaba06d5f780": {
+      "title": "I was a Commoner When I Reincarnated: I can’t Stand the Living Standards, So I’ll Aim for Nobility",
+      "url": "https://mangadex.org/title/86f59ce6-2f2a-4a07-866e-aaba06d5f780",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "9b58b11d-0d79-4533-b1a9-362368886a0c": {
+      "title": "Suki koso Momo no Jouzu nare!",
+      "url": "https://mangadex.org/title/9b58b11d-0d79-4533-b1a9-362368886a0c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "a0302c0d-f53c-402d-a6e7-ebe881c27613": {
+      "title": "A Christmas Yuri Manga About a Painful, Unrequited Love Between Childhood Friends",
+      "url": "https://mangadex.org/title/a0302c0d-f53c-402d-a6e7-ebe881c27613",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "a092b1c0-a4ed-4946-ad45-d80f01559971": {
+      "title": "A Dream",
+      "url": "https://mangadex.org/title/a092b1c0-a4ed-4946-ad45-d80f01559971",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "a8f78ad3-6be0-40b6-8661-628be3076ea1": {
+      "title": "Disney Twisted Wonderland: Anthology Comic",
+      "url": "https://mangadex.org/title/a8f78ad3-6be0-40b6-8661-628be3076ea1",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "b53aaddd-0dcb-4c24-9191-4d9ba0593008": {
+      "title": "Otona to Kodomo no Merry Christmas",
+      "url": "https://mangadex.org/title/b53aaddd-0dcb-4c24-9191-4d9ba0593008",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
+      "removed_at": null
+    },
+    "ca4614c8-6bfd-435f-84f7-b513dbd0bd99": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/ca4614c8-6bfd-435f-84f7-b513dbd0bd99",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-25T06:44:56Z",
       "removed_at": null
     }
   }
