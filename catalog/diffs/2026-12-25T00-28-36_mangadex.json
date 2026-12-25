@@ -1,0 +1,51 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-25T00:28:36Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "13284a00-4eff-4f6a-83df-7c34079ca443",
+      "title": "Isshuukan Friends.",
+      "url": "https://mangadex.org/title/13284a00-4eff-4f6a-83df-7c34079ca443"
+    },
+    {
+      "source": "mangadex",
+      "key": "2f3fbc84-df09-4913-ad2e-436aa52a7177",
+      "title": "Mushroom Witch",
+      "url": "https://mangadex.org/title/2f3fbc84-df09-4913-ad2e-436aa52a7177"
+    },
+    {
+      "source": "mangadex",
+      "key": "355f1324-f302-48fe-98e7-26b321102db4",
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "url": "https://mangadex.org/title/355f1324-f302-48fe-98e7-26b321102db4"
+    },
+    {
+      "source": "mangadex",
+      "key": "4017de66-fe69-4e46-baa8-787c399de6d2",
+      "title": "The Max Magic Level Great Sage’s Return",
+      "url": "https://mangadex.org/title/4017de66-fe69-4e46-baa8-787c399de6d2"
+    },
+    {
+      "source": "mangadex",
+      "key": "449a2863-792e-4bff-8d7c-345aa419afeb",
+      "title": "Parasol Alliance",
+      "url": "https://mangadex.org/title/449a2863-792e-4bff-8d7c-345aa419afeb"
+    },
+    {
+      "source": "mangadex",
+      "key": "ee757d31-3407-4724-9a4c-1ba92f30edc9",
+      "title": "Mein Kampf",
+      "url": "https://mangadex.org/title/ee757d31-3407-4724-9a4c-1ba92f30edc9"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "5d5eab11-c930-4d2f-a669-d9108b4ac7a0",
+      "title": "Food Wars!: Shokugeki no Sanji",
+      "url": "https://mangadex.org/title/5d5eab11-c930-4d2f-a669-d9108b4ac7a0",
+      "removed_at": "2026-12-25T00:28:36Z"
+    }
+  ]
+}
