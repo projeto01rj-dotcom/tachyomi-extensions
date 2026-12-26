@@ -1,0 +1,21 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-26T03:57:20Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "cd5260e2-e76d-4f85-932f-fc4656b554ed",
+      "title": "This Chubby Girl Can't Stop Acting Impishly",
+      "url": "https://mangadex.org/title/cd5260e2-e76d-4f85-932f-fc4656b554ed"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "da4b94d4-6ddd-4df0-8e45-7a8dc75bf133",
+      "title": "Saint Seiya THEN",
+      "url": "https://mangadex.org/title/da4b94d4-6ddd-4df0-8e45-7a8dc75bf133",
+      "removed_at": "2026-12-26T03:57:20Z"
+    }
+  ]
+}
