@@ -1,0 +1,28 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-26T10:48:20Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "e0511fc5-c114-4447-824e-96cb3db37078",
+      "title": "Blue Box (Oneshot)",
+      "url": "https://mangadex.org/title/e0511fc5-c114-4447-824e-96cb3db37078"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "15def101-a7ed-469f-b93c-549aa861cf54",
+      "title": "Fushigi Yugi",
+      "url": "https://mangadex.org/title/15def101-a7ed-469f-b93c-549aa861cf54",
+      "removed_at": "2026-12-26T10:48:20Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "940aa8da-e313-4084-afea-efbca397b5cf",
+      "title": "I Summoned a Girlfriend!?",
+      "url": "https://mangadex.org/title/940aa8da-e313-4084-afea-efbca397b5cf",
+      "removed_at": "2026-12-26T10:48:20Z"
+    }
+  ]
+}
