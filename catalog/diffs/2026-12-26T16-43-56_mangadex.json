@@ -1,0 +1,28 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-26T16:43:56Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "958e98b6-c63c-4309-b912-d91a0c9f12e1",
+      "title": "When a Stupid FPS Player Falls to Another World",
+      "url": "https://mangadex.org/title/958e98b6-c63c-4309-b912-d91a0c9f12e1"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "0f351d48-44d3-48d1-8b6f-58d0e4291e3e",
+      "title": "JoJo's Bizarre Adventure, Part 9:  The JOJOLands",
+      "url": "https://mangadex.org/title/0f351d48-44d3-48d1-8b6f-58d0e4291e3e",
+      "removed_at": "2026-12-26T16:43:56Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "c79dceb6-9d5b-4d52-9d58-89afde9c264f",
+      "title": "The Merchant Hero Takes Control of Another World!: The Cultivation Skill Will Increase Anything!",
+      "url": "https://mangadex.org/title/c79dceb6-9d5b-4d52-9d58-89afde9c264f",
+      "removed_at": "2026-12-26T16:43:56Z"
+    }
+  ]
+}

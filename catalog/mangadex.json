@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-26T10:48:20Z",
+  "updated_at": "2026-12-26T16:43:56Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17811,17 +17811,19 @@
       "title": "JoJo's Bizarre Adventure, Part 9:  The JOJOLands",
       "url": "https://mangadex.org/title/0f351d48-44d3-48d1-8b6f-58d0e4291e3e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-21T08:09:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-26T16:43:56Z",
+      "removed_by_source": true
     },
     "c79dceb6-9d5b-4d52-9d58-89afde9c264f": {
       "title": "The Merchant Hero Takes Control of Another World!: The Cultivation Skill Will Increase Anything!",
       "url": "https://mangadex.org/title/c79dceb6-9d5b-4d52-9d58-89afde9c264f",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-21T08:09:55Z",
-      "removed_at": null
+      "removed_at": "2026-12-26T16:43:56Z",
+      "removed_by_source": true
     },
     "26f0cb27-721a-42ea-b9bb-f0116bc1bb8a": {
       "title": "Chou Chou Chou Daimahou Touge",
@@ -18413,6 +18415,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-26T10:48:20Z",
+      "removed_at": null
+    },
+    "958e98b6-c63c-4309-b912-d91a0c9f12e1": {
+      "title": "When a Stupid FPS Player Falls to Another World",
+      "url": "https://mangadex.org/title/958e98b6-c63c-4309-b912-d91a0c9f12e1",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-26T16:43:56Z",
       "removed_at": null
     }
   }
