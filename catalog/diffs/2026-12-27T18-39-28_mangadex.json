@@ -1,0 +1,21 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-27T18:39:28Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "91c44000-bf2a-46f2-97da-68e0072db85c",
+      "title": "The Beloved Gardener of the World Tree",
+      "url": "https://mangadex.org/title/91c44000-bf2a-46f2-97da-68e0072db85c"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "5d6e0cb9-9d7a-4d06-8d01-e5bd165537c6",
+      "title": "Touhou Project - Kiss Day (Doujinshi)",
+      "url": "https://mangadex.org/title/5d6e0cb9-9d7a-4d06-8d01-e5bd165537c6",
+      "removed_at": "2026-12-27T18:39:28Z"
+    }
+  ]
+}

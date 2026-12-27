@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-27T13:46:02Z",
+  "updated_at": "2026-12-27T18:39:28Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17892,9 +17892,10 @@
       "title": "Touhou Project - Kiss Day (Doujinshi)",
       "url": "https://mangadex.org/title/5d6e0cb9-9d7a-4d06-8d01-e5bd165537c6",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-22T07:12:39Z",
-      "removed_at": null
+      "removed_at": "2026-12-27T18:39:28Z",
+      "removed_by_source": true
     },
     "9d1ab8f3-846d-42ff-94a6-9c7b7fe53761": {
       "title": "Dragon ball: Beyond",
@@ -18478,6 +18479,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-27T06:12:37Z",
+      "removed_at": null
+    },
+    "91c44000-bf2a-46f2-97da-68e0072db85c": {
+      "title": "The Beloved Gardener of the World Tree",
+      "url": "https://mangadex.org/title/91c44000-bf2a-46f2-97da-68e0072db85c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-27T18:39:28Z",
       "removed_at": null
     }
   }
