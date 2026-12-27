@@ -1,0 +1,35 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-27T22:43:59Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "bb7f866e-82a2-4244-8e97-214a41556350",
+      "title": "A Talented Ogre Hides Its Horn",
+      "url": "https://mangadex.org/title/bb7f866e-82a2-4244-8e97-214a41556350"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "9d1ab8f3-846d-42ff-94a6-9c7b7fe53761",
+      "title": "Dragon ball: Beyond",
+      "url": "https://mangadex.org/title/9d1ab8f3-846d-42ff-94a6-9c7b7fe53761",
+      "removed_at": "2026-12-27T22:43:59Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "a6c80411-273d-42ac-adf3-84b468304817",
+      "title": "Bakuon Rettou",
+      "url": "https://mangadex.org/title/a6c80411-273d-42ac-adf3-84b468304817",
+      "removed_at": "2026-12-27T22:43:59Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f13cf3f1-3b54-4808-aa20-571207040e55",
+      "title": "The Brilliant Healer's New Life in the Shadows",
+      "url": "https://mangadex.org/title/f13cf3f1-3b54-4808-aa20-571207040e55",
+      "removed_at": "2026-12-27T22:43:59Z"
+    }
+  ]
+}
