@@ -1,0 +1,28 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-27T13:46:02Z",
+  "added": [],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "75d828f0-e88c-40fb-ab71-4accce9069e0",
+      "title": "Guilty Library",
+      "url": "https://mangadex.org/title/75d828f0-e88c-40fb-ab71-4accce9069e0",
+      "removed_at": "2026-12-27T13:46:02Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "6d47e2d1-9ba8-4327-9ac2-e309e3215e16",
+      "title": "The Atmosphere of the Novel Is in Crisis",
+      "url": "https://mangadex.org/title/6d47e2d1-9ba8-4327-9ac2-e309e3215e16",
+      "removed_at": "2026-12-27T13:46:02Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "890eda31-541b-479a-ad8a-ceba4771093e",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/890eda31-541b-479a-ad8a-ceba4771093e",
+      "removed_at": "2026-12-27T13:46:02Z"
+    }
+  ]
+}

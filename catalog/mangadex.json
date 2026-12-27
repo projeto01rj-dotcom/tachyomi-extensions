@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-27T06:12:37Z",
+  "updated_at": "2026-12-27T13:46:02Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17778,9 +17778,10 @@
       "title": "Guilty Library",
       "url": "https://mangadex.org/title/75d828f0-e88c-40fb-ab71-4accce9069e0",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T22:38:16Z",
-      "removed_at": null
+      "removed_at": "2026-12-27T13:46:02Z",
+      "removed_by_source": true
     },
     "940aa8da-e313-4084-afea-efbca397b5cf": {
       "title": "I Summoned a Girlfriend!?",
@@ -17873,17 +17874,19 @@
       "title": "The Atmosphere of the Novel Is in Crisis",
       "url": "https://mangadex.org/title/6d47e2d1-9ba8-4327-9ac2-e309e3215e16",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-22T00:54:06Z",
-      "removed_at": null
+      "removed_at": "2026-12-27T13:46:02Z",
+      "removed_by_source": true
     },
     "890eda31-541b-479a-ad8a-ceba4771093e": {
       "title": "Sem título",
       "url": "https://mangadex.org/title/890eda31-541b-479a-ad8a-ceba4771093e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-22T00:54:06Z",
-      "removed_at": null
+      "removed_at": "2026-12-27T13:46:02Z",
+      "removed_by_source": true
     },
     "5d6e0cb9-9d7a-4d06-8d01-e5bd165537c6": {
       "title": "Touhou Project - Kiss Day (Doujinshi)",
