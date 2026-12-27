@@ -1,0 +1,54 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-27T06:12:37Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "002084b9-6e9c-4d5e-ba27-8547c577d15f",
+      "title": "OKA-LOVE~Hasuna Okano's Lovely Life~",
+      "url": "https://mangadex.org/title/002084b9-6e9c-4d5e-ba27-8547c577d15f"
+    },
+    {
+      "source": "mangadex",
+      "key": "7f8f8b55-0b59-4d4a-afab-e439c5ba468a",
+      "title": "Ctrl+Alt+Resign",
+      "url": "https://mangadex.org/title/7f8f8b55-0b59-4d4a-afab-e439c5ba468a"
+    },
+    {
+      "source": "mangadex",
+      "key": "f77aca92-0b8d-4583-9294-8644f71b1e01",
+      "title": "Negative Hero and Demon King's General",
+      "url": "https://mangadex.org/title/f77aca92-0b8d-4583-9294-8644f71b1e01"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "26f0cb27-721a-42ea-b9bb-f0116bc1bb8a",
+      "title": "Chou Chou Chou Daimahou Touge",
+      "url": "https://mangadex.org/title/26f0cb27-721a-42ea-b9bb-f0116bc1bb8a",
+      "removed_at": "2026-12-27T06:12:37Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "6f18c4ef-3eb6-40ee-98a4-507343f05855",
+      "title": "The Novel’s Extra",
+      "url": "https://mangadex.org/title/6f18c4ef-3eb6-40ee-98a4-507343f05855",
+      "removed_at": "2026-12-27T06:12:37Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "8a1a79e4-7f90-450d-854c-0c780179f47f",
+      "title": "The Martial God Who Regressed Back to Level 2",
+      "url": "https://mangadex.org/title/8a1a79e4-7f90-450d-854c-0c780179f47f",
+      "removed_at": "2026-12-27T06:12:37Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "e662db0b-a562-4f2e-a9eb-5a1fd638b9e8",
+      "title": "Oh Pantaku Boy",
+      "url": "https://mangadex.org/title/e662db0b-a562-4f2e-a9eb-5a1fd638b9e8",
+      "removed_at": "2026-12-27T06:12:37Z"
+    }
+  ]
+}
