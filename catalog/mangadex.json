@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-26T20:35:16Z",
+  "updated_at": "2026-12-27T00:15:40Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18431,6 +18431,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-26T20:35:16Z",
+      "removed_at": null
+    },
+    "9c8f04ba-8508-4cfd-887f-10b7535fe585": {
+      "title": "Untie and Retie",
+      "url": "https://mangadex.org/title/9c8f04ba-8508-4cfd-887f-10b7535fe585",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-27T00:15:40Z",
+      "removed_at": null
+    },
+    "dfffa880-4154-40d1-abd2-0dff94248908": {
+      "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? On the Side: Sword Oratoria",
+      "url": "https://mangadex.org/title/dfffa880-4154-40d1-abd2-0dff94248908",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-27T00:15:40Z",
       "removed_at": null
     }
   }
