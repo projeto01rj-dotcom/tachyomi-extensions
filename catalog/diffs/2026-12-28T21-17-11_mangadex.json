@@ -1,0 +1,61 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-28T21:17:11Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "c83522e6-854c-4af6-bcd7-18013c4d9d98",
+      "title": "Abu-san",
+      "url": "https://mangadex.org/title/c83522e6-854c-4af6-bcd7-18013c4d9d98"
+    },
+    {
+      "source": "mangadex",
+      "key": "f3d542ad-0f81-4dfc-bff3-b3082e12aa7c",
+      "title": "GOLDEN PHANTOM",
+      "url": "https://mangadex.org/title/f3d542ad-0f81-4dfc-bff3-b3082e12aa7c"
+    },
+    {
+      "source": "mangadex",
+      "key": "fb1d3464-4160-4339-8a80-dafd86eae398",
+      "title": "D-Frag!",
+      "url": "https://mangadex.org/title/fb1d3464-4160-4339-8a80-dafd86eae398"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "9fc391db-1810-4e72-842d-8151155bbe0f",
+      "title": "Uesugi-kun Wants to Quit Being a Girl",
+      "url": "https://mangadex.org/title/9fc391db-1810-4e72-842d-8151155bbe0f",
+      "removed_at": "2026-12-28T21:17:11Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "334b0fcd-46b3-49a3-aeb5-47f6628c9031",
+      "title": "Kanbara-san, the Omnipotent Gal",
+      "url": "https://mangadex.org/title/334b0fcd-46b3-49a3-aeb5-47f6628c9031",
+      "removed_at": "2026-12-28T21:17:11Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "c834317b-70bb-4477-82c6-ec251b59ecd8",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/c834317b-70bb-4477-82c6-ec251b59ecd8",
+      "removed_at": "2026-12-28T21:17:11Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "0033cf32-ed14-41fc-9aba-a2bb5946f310",
+      "title": "Bleach Unmasked",
+      "url": "https://mangadex.org/title/0033cf32-ed14-41fc-9aba-a2bb5946f310",
+      "removed_at": "2026-12-28T21:17:11Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "ee1eb629-79c9-410f-927c-dd7a4cd1d87b",
+      "title": "The Three Genius Beautiful Sisters are Way too Easily Flustered and Cute!?",
+      "url": "https://mangadex.org/title/ee1eb629-79c9-410f-927c-dd7a4cd1d87b",
+      "removed_at": "2026-12-28T21:17:11Z"
+    }
+  ]
+}
