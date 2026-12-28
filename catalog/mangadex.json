@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-27T22:43:59Z",
+  "updated_at": "2026-12-28T02:33:13Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18498,6 +18498,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-27T22:43:59Z",
+      "removed_at": null
+    },
+    "3288fb04-f66f-4fb0-b23a-0461321bfff9": {
+      "title": "Curse Breaker",
+      "url": "https://mangadex.org/title/3288fb04-f66f-4fb0-b23a-0461321bfff9",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-28T02:33:13Z",
       "removed_at": null
     }
   }
