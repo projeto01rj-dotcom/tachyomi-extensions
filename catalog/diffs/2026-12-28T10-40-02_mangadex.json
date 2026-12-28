@@ -1,0 +1,28 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-28T10:40:02Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "81383c5e-8fb1-4f5d-885b-b49df65fb13d",
+      "title": "Kiss de Egaku Ittousei",
+      "url": "https://mangadex.org/title/81383c5e-8fb1-4f5d-885b-b49df65fb13d"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "ae37d163-0848-4b6c-8652-cd999a60da68",
+      "title": "The Story of How I Helped the Cutest Senior at University and Became Drinking Buddies",
+      "url": "https://mangadex.org/title/ae37d163-0848-4b6c-8652-cd999a60da68",
+      "removed_at": "2026-12-28T10:40:02Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "88949f72-43b8-48af-94a0-dc639e44be07",
+      "title": "On and Off: Work-Life Imbalance",
+      "url": "https://mangadex.org/title/88949f72-43b8-48af-94a0-dc639e44be07",
+      "removed_at": "2026-12-28T10:40:02Z"
+    }
+  ]
+}
