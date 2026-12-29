@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-28T21:17:11Z",
+  "updated_at": "2026-12-29T03:50:00Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18015,9 +18015,10 @@
       "title": "Isekai Tenseisha Koroshi – Cheat Slayer",
       "url": "https://mangadex.org/title/dd0855dd-938e-4fab-bfdb-59de872d57d8",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-24T00:34:58Z",
-      "removed_at": null
+      "removed_at": "2026-12-29T03:50:00Z",
+      "removed_by_source": true
     },
     "0d74989b-e68a-4b60-8f8d-1a21e66a4fcf": {
       "title": "Narutaru",
@@ -18545,6 +18546,110 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-28T21:17:11Z",
+      "removed_at": null
+    },
+    "04b35203-e080-4142-884b-e1c8bf5b3bc9": {
+      "title": "Butai ni Sake!",
+      "url": "https://mangadex.org/title/04b35203-e080-4142-884b-e1c8bf5b3bc9",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "0548d416-527a-48d4-bddc-c573d22fac1b": {
+      "title": "Put Your Hands Together, and Fall in Love",
+      "url": "https://mangadex.org/title/0548d416-527a-48d4-bddc-c573d22fac1b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "3843d4d1-ddde-430e-91d7-7f9a322b1116": {
+      "title": "Tokyo Aliens",
+      "url": "https://mangadex.org/title/3843d4d1-ddde-430e-91d7-7f9a322b1116",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "4b7c2b44-6987-4192-8118-edf260c702ca": {
+      "title": "National Job Change: I'm Stuck As the Weakest Dragon Tamer?!",
+      "url": "https://mangadex.org/title/4b7c2b44-6987-4192-8118-edf260c702ca",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "61b9978b-151a-4f82-82da-a3bf6fec722f": {
+      "title": "Unlucky Young Men",
+      "url": "https://mangadex.org/title/61b9978b-151a-4f82-82da-a3bf6fec722f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "71b16e06-8c0d-42a3-b457-73cf55343bc0": {
+      "title": "Magmell Shinkai Suizokukan",
+      "url": "https://mangadex.org/title/71b16e06-8c0d-42a3-b457-73cf55343bc0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "74088ca4-48ea-4c09-8df0-2943708b1c0c": {
+      "title": "Gabriel DropOut",
+      "url": "https://mangadex.org/title/74088ca4-48ea-4c09-8df0-2943708b1c0c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "7487cb16-a549-4926-b0b1-e6b06310f3c8": {
+      "title": "Kotoura-san",
+      "url": "https://mangadex.org/title/7487cb16-a549-4926-b0b1-e6b06310f3c8",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "77f804b2-5212-47a6-bf02-e6dd3a71d28b": {
+      "title": "Dahlia the Vampire",
+      "url": "https://mangadex.org/title/77f804b2-5212-47a6-bf02-e6dd3a71d28b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "85da25f5-b6dc-4efb-9fba-b35327c7e697": {
+      "title": "The Thief and the Grand Priestess",
+      "url": "https://mangadex.org/title/85da25f5-b6dc-4efb-9fba-b35327c7e697",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "c5ef8fc7-1e5c-4895-8226-341c7d700167": {
+      "title": "Offal Island",
+      "url": "https://mangadex.org/title/c5ef8fc7-1e5c-4895-8226-341c7d700167",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "ea4fa22d-4d70-4b04-9566-f860d7659a7e": {
+      "title": "Busou Shoujo Machiavellism",
+      "url": "https://mangadex.org/title/ea4fa22d-4d70-4b04-9566-f860d7659a7e",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "f4c2a9cd-ba11-49b4-b522-3ed6c92d546b": {
+      "title": "A Magical Girl Who Can't Transform Unless a Certain Amount of People Die",
+      "url": "https://mangadex.org/title/f4c2a9cd-ba11-49b4-b522-3ed6c92d546b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T03:50:00Z",
       "removed_at": null
     }
   }

@@ -1,0 +1,93 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-29T03:50:00Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "04b35203-e080-4142-884b-e1c8bf5b3bc9",
+      "title": "Butai ni Sake!",
+      "url": "https://mangadex.org/title/04b35203-e080-4142-884b-e1c8bf5b3bc9"
+    },
+    {
+      "source": "mangadex",
+      "key": "0548d416-527a-48d4-bddc-c573d22fac1b",
+      "title": "Put Your Hands Together, and Fall in Love",
+      "url": "https://mangadex.org/title/0548d416-527a-48d4-bddc-c573d22fac1b"
+    },
+    {
+      "source": "mangadex",
+      "key": "3843d4d1-ddde-430e-91d7-7f9a322b1116",
+      "title": "Tokyo Aliens",
+      "url": "https://mangadex.org/title/3843d4d1-ddde-430e-91d7-7f9a322b1116"
+    },
+    {
+      "source": "mangadex",
+      "key": "4b7c2b44-6987-4192-8118-edf260c702ca",
+      "title": "National Job Change: I'm Stuck As the Weakest Dragon Tamer?!",
+      "url": "https://mangadex.org/title/4b7c2b44-6987-4192-8118-edf260c702ca"
+    },
+    {
+      "source": "mangadex",
+      "key": "61b9978b-151a-4f82-82da-a3bf6fec722f",
+      "title": "Unlucky Young Men",
+      "url": "https://mangadex.org/title/61b9978b-151a-4f82-82da-a3bf6fec722f"
+    },
+    {
+      "source": "mangadex",
+      "key": "71b16e06-8c0d-42a3-b457-73cf55343bc0",
+      "title": "Magmell Shinkai Suizokukan",
+      "url": "https://mangadex.org/title/71b16e06-8c0d-42a3-b457-73cf55343bc0"
+    },
+    {
+      "source": "mangadex",
+      "key": "74088ca4-48ea-4c09-8df0-2943708b1c0c",
+      "title": "Gabriel DropOut",
+      "url": "https://mangadex.org/title/74088ca4-48ea-4c09-8df0-2943708b1c0c"
+    },
+    {
+      "source": "mangadex",
+      "key": "7487cb16-a549-4926-b0b1-e6b06310f3c8",
+      "title": "Kotoura-san",
+      "url": "https://mangadex.org/title/7487cb16-a549-4926-b0b1-e6b06310f3c8"
+    },
+    {
+      "source": "mangadex",
+      "key": "77f804b2-5212-47a6-bf02-e6dd3a71d28b",
+      "title": "Dahlia the Vampire",
+      "url": "https://mangadex.org/title/77f804b2-5212-47a6-bf02-e6dd3a71d28b"
+    },
+    {
+      "source": "mangadex",
+      "key": "85da25f5-b6dc-4efb-9fba-b35327c7e697",
+      "title": "The Thief and the Grand Priestess",
+      "url": "https://mangadex.org/title/85da25f5-b6dc-4efb-9fba-b35327c7e697"
+    },
+    {
+      "source": "mangadex",
+      "key": "c5ef8fc7-1e5c-4895-8226-341c7d700167",
+      "title": "Offal Island",
+      "url": "https://mangadex.org/title/c5ef8fc7-1e5c-4895-8226-341c7d700167"
+    },
+    {
+      "source": "mangadex",
+      "key": "ea4fa22d-4d70-4b04-9566-f860d7659a7e",
+      "title": "Busou Shoujo Machiavellism",
+      "url": "https://mangadex.org/title/ea4fa22d-4d70-4b04-9566-f860d7659a7e"
+    },
+    {
+      "source": "mangadex",
+      "key": "f4c2a9cd-ba11-49b4-b522-3ed6c92d546b",
+      "title": "A Magical Girl Who Can't Transform Unless a Certain Amount of People Die",
+      "url": "https://mangadex.org/title/f4c2a9cd-ba11-49b4-b522-3ed6c92d546b"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "dd0855dd-938e-4fab-bfdb-59de872d57d8",
+      "title": "Isekai Tenseisha Koroshi – Cheat Slayer",
+      "url": "https://mangadex.org/title/dd0855dd-938e-4fab-bfdb-59de872d57d8",
+      "removed_at": "2026-12-29T03:50:00Z"
+    }
+  ]
+}
