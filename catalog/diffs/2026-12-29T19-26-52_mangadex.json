@@ -1,0 +1,78 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-29T19:26:52Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "02fd3073-8d24-4c3f-b23e-d9ecd6268a35",
+      "title": "Momiji & Kouyou",
+      "url": "https://mangadex.org/title/02fd3073-8d24-4c3f-b23e-d9ecd6268a35"
+    },
+    {
+      "source": "mangadex",
+      "key": "17187f06-1f25-4562-b6ca-5c17a011fce0",
+      "title": "The Legendary Femboy Bulge Streamer",
+      "url": "https://mangadex.org/title/17187f06-1f25-4562-b6ca-5c17a011fce0"
+    },
+    {
+      "source": "mangadex",
+      "key": "1918983a-1b03-493a-a734-590f4075f5f0",
+      "title": "Onee-chan's Personality Changes When She Plays Games",
+      "url": "https://mangadex.org/title/1918983a-1b03-493a-a734-590f4075f5f0"
+    },
+    {
+      "source": "mangadex",
+      "key": "572efa7b-2a03-449f-aafd-f1842d69f020",
+      "title": "Killer in Love",
+      "url": "https://mangadex.org/title/572efa7b-2a03-449f-aafd-f1842d69f020"
+    },
+    {
+      "source": "mangadex",
+      "key": "9bbd5477-fe67-42a3-97a0-09327ea88366",
+      "title": "In/Spectre",
+      "url": "https://mangadex.org/title/9bbd5477-fe67-42a3-97a0-09327ea88366"
+    },
+    {
+      "source": "mangadex",
+      "key": "d41afbd7-3fbf-45b1-813c-b2d8244d69b2",
+      "title": "Death March to the Parallel World Rhapsody",
+      "url": "https://mangadex.org/title/d41afbd7-3fbf-45b1-813c-b2d8244d69b2"
+    },
+    {
+      "source": "mangadex",
+      "key": "dcc3f064-9eee-44c1-b409-f6df242a3496",
+      "title": "Heart Gear",
+      "url": "https://mangadex.org/title/dcc3f064-9eee-44c1-b409-f6df242a3496"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "6d6d9fda-5cd3-40ac-948b-776b1a1a0eb1",
+      "title": "The Girl I Like Forgot Her Glasses",
+      "url": "https://mangadex.org/title/6d6d9fda-5cd3-40ac-948b-776b1a1a0eb1",
+      "removed_at": "2026-12-29T19:26:52Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "6b077bee-9e67-403c-bf32-31fd566d6d83",
+      "title": "Midsummer Fantasy",
+      "url": "https://mangadex.org/title/6b077bee-9e67-403c-bf32-31fd566d6d83",
+      "removed_at": "2026-12-29T19:26:52Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "cee2ab81-2ab5-4c91-8715-92848ef5b2d4",
+      "title": "Fights Breaking Through The Heavens",
+      "url": "https://mangadex.org/title/cee2ab81-2ab5-4c91-8715-92848ef5b2d4",
+      "removed_at": "2026-12-29T19:26:52Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "2b7f9fda-9ef0-4cb3-b15b-f3d148df17da",
+      "title": "The Gyaru Next Door is Trying to Make Me Fall in Love with Her",
+      "url": "https://mangadex.org/title/2b7f9fda-9ef0-4cb3-b15b-f3d148df17da",
+      "removed_at": "2026-12-29T19:26:52Z"
+    }
+  ]
+}
