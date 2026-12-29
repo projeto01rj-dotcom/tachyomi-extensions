@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-29T03:50:00Z",
+  "updated_at": "2026-12-29T11:52:32Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18048,9 +18048,10 @@
       "title": "Lupin III",
       "url": "https://mangadex.org/title/50fe4f79-8c94-4052-bf66-2cf87f8efd34",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-24T14:33:56Z",
-      "removed_at": null
+      "removed_at": "2026-12-29T11:52:32Z",
+      "removed_by_source": true
     },
     "6b077bee-9e67-403c-bf32-31fd566d6d83": {
       "title": "Midsummer Fantasy",
@@ -18064,9 +18065,10 @@
       "title": "Kuri Bocchi na Senpai to Santa na Kouhai",
       "url": "https://mangadex.org/title/ad4a61f4-c3d1-4d4a-a925-e95658a8922d",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-24T14:33:56Z",
-      "removed_at": null
+      "removed_at": "2026-12-29T11:52:32Z",
+      "removed_by_source": true
     },
     "cee2ab81-2ab5-4c91-8715-92848ef5b2d4": {
       "title": "Fights Breaking Through The Heavens",
@@ -18650,6 +18652,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-29T03:50:00Z",
+      "removed_at": null
+    },
+    "47e5c76d-1420-4bfa-a973-90524c9d6f13": {
+      "title": "Pokémon SPECIAL",
+      "url": "https://mangadex.org/title/47e5c76d-1420-4bfa-a973-90524c9d6f13",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T11:52:32Z",
+      "removed_at": null
+    },
+    "fd9b5f2e-c406-4308-a051-7bd2d6dc0b53": {
+      "title": "Second Summer, Never See You Again",
+      "url": "https://mangadex.org/title/fd9b5f2e-c406-4308-a051-7bd2d6dc0b53",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-29T11:52:32Z",
       "removed_at": null
     }
   }
