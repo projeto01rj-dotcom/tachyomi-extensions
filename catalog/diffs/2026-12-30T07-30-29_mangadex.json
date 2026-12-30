@@ -1,0 +1,63 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-30T07:30:29Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "8e53b25b-c5b7-43f2-81eb-671eb28c4765",
+      "title": "First Love, Again and Again",
+      "url": "https://mangadex.org/title/8e53b25b-c5b7-43f2-81eb-671eb28c4765"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "48ba72c5-5d2c-4f9a-9fec-6c1351eba689",
+      "title": "Aria of the Withered Branch",
+      "url": "https://mangadex.org/title/48ba72c5-5d2c-4f9a-9fec-6c1351eba689",
+      "removed_at": "2026-12-30T07:30:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "59793dd0-a2d8-41a2-9758-8197287a8539",
+      "title": "Baby, Please Kill Me",
+      "url": "https://mangadex.org/title/59793dd0-a2d8-41a2-9758-8197287a8539",
+      "removed_at": "2026-12-30T07:30:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "0d74989b-e68a-4b60-8f8d-1a21e66a4fcf",
+      "title": "Narutaru",
+      "url": "https://mangadex.org/title/0d74989b-e68a-4b60-8f8d-1a21e66a4fcf",
+      "removed_at": "2026-12-30T07:30:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "13284a00-4eff-4f6a-83df-7c34079ca443",
+      "title": "Isshuukan Friends.",
+      "url": "https://mangadex.org/title/13284a00-4eff-4f6a-83df-7c34079ca443",
+      "removed_at": "2026-12-30T07:30:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "2f3fbc84-df09-4913-ad2e-436aa52a7177",
+      "title": "Mushroom Witch",
+      "url": "https://mangadex.org/title/2f3fbc84-df09-4913-ad2e-436aa52a7177",
+      "removed_at": "2026-12-30T07:30:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "355f1324-f302-48fe-98e7-26b321102db4",
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "url": "https://mangadex.org/title/355f1324-f302-48fe-98e7-26b321102db4",
+      "removed_at": "2026-12-30T07:30:29Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "1918983a-1b03-493a-a734-590f4075f5f0",
+      "title": "Onee-chan's Personality Changes When She Plays Games",
+      "url": "https://mangadex.org/title/1918983a-1b03-493a-a734-590f4075f5f0",
+      "removed_at": "2026-12-30T07:30:29Z"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-30T00:53:53Z",
+  "updated_at": "2026-12-30T07:30:29Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -17806,9 +17806,10 @@
       "title": "Aria of the Withered Branch",
       "url": "https://mangadex.org/title/48ba72c5-5d2c-4f9a-9fec-6c1351eba689",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-21T01:44:03Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T07:30:29Z",
+      "removed_by_source": true
     },
     "0f351d48-44d3-48d1-8b6f-58d0e4291e3e": {
       "title": "JoJo's Bizarre Adventure, Part 9:  The JOJOLands",
@@ -17868,9 +17869,10 @@
       "title": "Baby, Please Kill Me",
       "url": "https://mangadex.org/title/59793dd0-a2d8-41a2-9758-8197287a8539",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-22T00:54:06Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T07:30:29Z",
+      "removed_by_source": true
     },
     "6d47e2d1-9ba8-4327-9ac2-e309e3215e16": {
       "title": "The Atmosphere of the Novel Is in Crisis",
@@ -18024,9 +18026,10 @@
       "title": "Narutaru",
       "url": "https://mangadex.org/title/0d74989b-e68a-4b60-8f8d-1a21e66a4fcf",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-24T06:55:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T07:30:29Z",
+      "removed_by_source": true
     },
     "6d6d9fda-5cd3-40ac-948b-776b1a1a0eb1": {
       "title": "The Girl I Like Forgot Her Glasses",
@@ -18111,25 +18114,28 @@
       "title": "Isshuukan Friends.",
       "url": "https://mangadex.org/title/13284a00-4eff-4f6a-83df-7c34079ca443",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T00:28:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T07:30:29Z",
+      "removed_by_source": true
     },
     "2f3fbc84-df09-4913-ad2e-436aa52a7177": {
       "title": "Mushroom Witch",
       "url": "https://mangadex.org/title/2f3fbc84-df09-4913-ad2e-436aa52a7177",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T00:28:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T07:30:29Z",
+      "removed_by_source": true
     },
     "355f1324-f302-48fe-98e7-26b321102db4": {
       "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "url": "https://mangadex.org/title/355f1324-f302-48fe-98e7-26b321102db4",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T00:28:36Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T07:30:29Z",
+      "removed_by_source": true
     },
     "4017de66-fe69-4e46-baa8-787c399de6d2": {
       "title": "The Max Magic Level Great Sage’s Return",
@@ -18695,9 +18701,10 @@
       "title": "Onee-chan's Personality Changes When She Plays Games",
       "url": "https://mangadex.org/title/1918983a-1b03-493a-a734-590f4075f5f0",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-29T19:26:52Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T07:30:29Z",
+      "removed_by_source": true
     },
     "572efa7b-2a03-449f-aafd-f1842d69f020": {
       "title": "Killer in Love",
@@ -18753,6 +18760,14 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-30T00:53:53Z",
+      "removed_at": null
+    },
+    "8e53b25b-c5b7-43f2-81eb-671eb28c4765": {
+      "title": "First Love, Again and Again",
+      "url": "https://mangadex.org/title/8e53b25b-c5b7-43f2-81eb-671eb28c4765",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T07:30:29Z",
       "removed_at": null
     }
   }
