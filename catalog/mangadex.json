@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-30T15:41:10Z",
+  "updated_at": "2026-12-30T21:44:39Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16498,9 +16498,10 @@
       "title": "I Bought a Medusa Slave",
       "url": "https://mangadex.org/title/e93849b2-939f-40f3-91b4-79b96133052e",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-02T03:15:43Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "4ee5e960-6329-4e1d-b038-93e8e0d53589": {
       "title": "Sem título",
@@ -17762,9 +17763,10 @@
       "title": "Infatuation Unwanted",
       "url": "https://mangadex.org/title/0bb1d5f7-ddf6-40b3-8052-9a9b6cdaaf67",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-20T22:38:16Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "15def101-a7ed-469f-b93c-549aa861cf54": {
       "title": "Fushigi Yugi",
@@ -18167,9 +18169,10 @@
       "title": "Together",
       "url": "https://mangadex.org/title/098bd781-2434-4004-8a34-735a2fd2bdd0",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T06:44:56Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "0d97401c-ccba-4a2f-a45a-44a2a500125c": {
       "title": "Plushies",
@@ -18184,25 +18187,28 @@
       "title": "Water Monkey",
       "url": "https://mangadex.org/title/2a3a4c05-ea3c-4c8b-94c5-b0a7addb7a10",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T06:44:56Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "3a1bafef-8615-4352-9d18-10b4ea9a9eb6": {
       "title": "What's Under the Bed",
       "url": "https://mangadex.org/title/3a1bafef-8615-4352-9d18-10b4ea9a9eb6",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T06:44:56Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "4db6ceb0-2b35-43bf-ab69-73d5ff89eb43": {
       "title": "Cicadas in Summer",
       "url": "https://mangadex.org/title/4db6ceb0-2b35-43bf-ab69-73d5ff89eb43",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T06:44:56Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "4fb8e8e0-971d-44a1-846a-038cd3129e41": {
       "title": "Dakkou Suru Made Ochimasen",
@@ -18292,33 +18298,37 @@
       "title": "Keep Your Hands Off Eizouken!",
       "url": "https://mangadex.org/title/0486e6b2-6551-4938-894a-4e7a72749b47",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T14:26:32Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "25e145f0-a74f-48b6-9d89-b715e28f6417": {
       "title": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
       "url": "https://mangadex.org/title/25e145f0-a74f-48b6-9d89-b715e28f6417",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T14:26:32Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "2be6f59f-454c-4894-b08f-f490152c9312": {
       "title": "Central Asian Cooking",
       "url": "https://mangadex.org/title/2be6f59f-454c-4894-b08f-f490152c9312",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T14:26:32Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "620a3ff8-8440-4c1e-99ee-7b5f5c1c8c36": {
       "title": "To Dusk and Twilight",
       "url": "https://mangadex.org/title/620a3ff8-8440-4c1e-99ee-7b5f5c1c8c36",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T14:26:32Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T21:44:39Z",
+      "removed_by_source": true
     },
     "c4b36f15-4ee5-425f-a77d-c2e7cbb970d8": {
       "title": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
@@ -18791,6 +18801,54 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-30T15:41:10Z",
+      "removed_at": null
+    },
+    "020a413c-1b42-4f63-9fa8-cc3acbff2098": {
+      "title": "A Classmate Who’s Always Hanging Around Has Started Wearing Cat Ears...",
+      "url": "https://mangadex.org/title/020a413c-1b42-4f63-9fa8-cc3acbff2098",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T21:44:39Z",
+      "removed_at": null
+    },
+    "34c9b28f-6b82-4d13-ba2e-668af6e46d69": {
+      "title": "I Tried Asking a Hot-Tempered Gal Out on a Date",
+      "url": "https://mangadex.org/title/34c9b28f-6b82-4d13-ba2e-668af6e46d69",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T21:44:39Z",
+      "removed_at": null
+    },
+    "9a820bfd-7f10-4655-a857-0eed371549ef": {
+      "title": "Sonic and the Blade of Courage",
+      "url": "https://mangadex.org/title/9a820bfd-7f10-4655-a857-0eed371549ef",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T21:44:39Z",
+      "removed_at": null
+    },
+    "b1f30ad1-bf00-4ccb-8e71-9c039fdac1ca": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/b1f30ad1-bf00-4ccb-8e71-9c039fdac1ca",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T21:44:39Z",
+      "removed_at": null
+    },
+    "bc3868cc-2708-4ad0-b366-bc456aa13905": {
+      "title": "Omorai-kun",
+      "url": "https://mangadex.org/title/bc3868cc-2708-4ad0-b366-bc456aa13905",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T21:44:39Z",
+      "removed_at": null
+    },
+    "e897f5c9-9746-45c3-931e-4e72d8319e7e": {
+      "title": "True Story! Incredible Meeting Ring",
+      "url": "https://mangadex.org/title/e897f5c9-9746-45c3-931e-4e72d8319e7e",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T21:44:39Z",
       "removed_at": null
     }
   }
