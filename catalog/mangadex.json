@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-29T19:26:52Z",
+  "updated_at": "2026-12-30T00:53:53Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18094,9 +18094,10 @@
       "title": "Night Parade of 100 Demons Organizing Committee",
       "url": "https://mangadex.org/title/4194fd93-a029-4cce-a963-58e6335b9681",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-24T20:24:05Z",
-      "removed_at": null
+      "removed_at": "2026-12-30T00:53:53Z",
+      "removed_by_source": true
     },
     "465a2298-ec58-40cb-8b14-887c7604a884": {
       "title": "Sugar² Rune",
@@ -18728,6 +18729,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-29T19:26:52Z",
+      "removed_at": null
+    },
+    "0aea9f43-d4a9-4bf7-bebc-550a512f9b95": {
+      "title": "Shikimori's Not Just a Cutie",
+      "url": "https://mangadex.org/title/0aea9f43-d4a9-4bf7-bebc-550a512f9b95",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T00:53:53Z",
+      "removed_at": null
+    },
+    "9d8ec487-faef-4a92-8765-2ce1841de60c": {
+      "title": "Beyblade Burst",
+      "url": "https://mangadex.org/title/9d8ec487-faef-4a92-8765-2ce1841de60c",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T00:53:53Z",
+      "removed_at": null
+    },
+    "dc22c201-a2a8-40aa-a23f-69852b0c8d0f": {
+      "title": "Kowloon Generic Romance",
+      "url": "https://mangadex.org/title/dc22c201-a2a8-40aa-a23f-69852b0c8d0f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-30T00:53:53Z",
       "removed_at": null
     }
   }

@@ -1,0 +1,33 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-30T00:53:53Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "0aea9f43-d4a9-4bf7-bebc-550a512f9b95",
+      "title": "Shikimori's Not Just a Cutie",
+      "url": "https://mangadex.org/title/0aea9f43-d4a9-4bf7-bebc-550a512f9b95"
+    },
+    {
+      "source": "mangadex",
+      "key": "9d8ec487-faef-4a92-8765-2ce1841de60c",
+      "title": "Beyblade Burst",
+      "url": "https://mangadex.org/title/9d8ec487-faef-4a92-8765-2ce1841de60c"
+    },
+    {
+      "source": "mangadex",
+      "key": "dc22c201-a2a8-40aa-a23f-69852b0c8d0f",
+      "title": "Kowloon Generic Romance",
+      "url": "https://mangadex.org/title/dc22c201-a2a8-40aa-a23f-69852b0c8d0f"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "4194fd93-a029-4cce-a963-58e6335b9681",
+      "title": "Night Parade of 100 Demons Organizing Committee",
+      "url": "https://mangadex.org/title/4194fd93-a029-4cce-a963-58e6335b9681",
+      "removed_at": "2026-12-30T00:53:53Z"
+    }
+  ]
+}
