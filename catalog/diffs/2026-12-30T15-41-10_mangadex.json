@@ -1,0 +1,69 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-30T15:41:10Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "08ae88c7-7507-40a6-ad7c-491dcb428c0c",
+      "title": "The Idol and Her Egg Problem",
+      "url": "https://mangadex.org/title/08ae88c7-7507-40a6-ad7c-491dcb428c0c"
+    },
+    {
+      "source": "mangadex",
+      "key": "4d1c18c4-3f69-4266-a31b-e4baf5d0612c",
+      "title": "Barbara",
+      "url": "https://mangadex.org/title/4d1c18c4-3f69-4266-a31b-e4baf5d0612c"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "449a2863-792e-4bff-8d7c-345aa419afeb",
+      "title": "Parasol Alliance",
+      "url": "https://mangadex.org/title/449a2863-792e-4bff-8d7c-345aa419afeb",
+      "removed_at": "2026-12-30T15:41:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "ee757d31-3407-4724-9a4c-1ba92f30edc9",
+      "title": "Mein Kampf",
+      "url": "https://mangadex.org/title/ee757d31-3407-4724-9a4c-1ba92f30edc9",
+      "removed_at": "2026-12-30T15:41:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "0d97401c-ccba-4a2f-a45a-44a2a500125c",
+      "title": "Plushies",
+      "url": "https://mangadex.org/title/0d97401c-ccba-4a2f-a45a-44a2a500125c",
+      "removed_at": "2026-12-30T15:41:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "5d0d1d07-54da-4e98-a262-0bb869926479",
+      "title": "I Was Reincarnated as a Lazy Villain Prince, and I’m Going to Build an Evil Kingdom of Boobs",
+      "url": "https://mangadex.org/title/5d0d1d07-54da-4e98-a262-0bb869926479",
+      "removed_at": "2026-12-30T15:41:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "a0302c0d-f53c-402d-a6e7-ebe881c27613",
+      "title": "A Christmas Yuri Manga About a Painful, Unrequited Love Between Childhood Friends",
+      "url": "https://mangadex.org/title/a0302c0d-f53c-402d-a6e7-ebe881c27613",
+      "removed_at": "2026-12-30T15:41:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "a092b1c0-a4ed-4946-ad45-d80f01559971",
+      "title": "A Dream",
+      "url": "https://mangadex.org/title/a092b1c0-a4ed-4946-ad45-d80f01559971",
+      "removed_at": "2026-12-30T15:41:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "b53aaddd-0dcb-4c24-9191-4d9ba0593008",
+      "title": "Otona to Kodomo no Merry Christmas",
+      "url": "https://mangadex.org/title/b53aaddd-0dcb-4c24-9191-4d9ba0593008",
+      "removed_at": "2026-12-30T15:41:10Z"
+    }
+  ]
+}
