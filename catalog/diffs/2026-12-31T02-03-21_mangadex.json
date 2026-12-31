@@ -1,0 +1,46 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-31T02:03:21Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "61079efc-d1c4-4565-bbe6-de58e1d75fdf",
+      "title": "JoJo's Bizarre Adventure Part 2 - Joseph Joestar: His Proud Lineage",
+      "url": "https://mangadex.org/title/61079efc-d1c4-4565-bbe6-de58e1d75fdf"
+    },
+    {
+      "source": "mangadex",
+      "key": "66e5da17-3052-4ea1-889d-e678d14f1c74",
+      "title": "Setoutsumi",
+      "url": "https://mangadex.org/title/66e5da17-3052-4ea1-889d-e678d14f1c74"
+    },
+    {
+      "source": "mangadex",
+      "key": "ea3db194-8a25-4806-b6dc-2ef56c88e56f",
+      "title": "Magical DoReMi",
+      "url": "https://mangadex.org/title/ea3db194-8a25-4806-b6dc-2ef56c88e56f"
+    },
+    {
+      "source": "mangadex",
+      "key": "f72974b9-26ad-498a-8ae4-a21276e46b42",
+      "title": "Ogamida-San Wants to See Your Blushing Face",
+      "url": "https://mangadex.org/title/f72974b9-26ad-498a-8ae4-a21276e46b42"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "929b7bab-229b-4d1d-91cd-96888fafa021",
+      "title": "The Striking Mage and the Maverick Hero",
+      "url": "https://mangadex.org/title/929b7bab-229b-4d1d-91cd-96888fafa021",
+      "removed_at": "2026-12-31T02:03:21Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "e91d919e-d888-40fd-bd3b-be4813a6c60f",
+      "title": "Pastell",
+      "url": "https://mangadex.org/title/e91d919e-d888-40fd-bd3b-be4813a6c60f",
+      "removed_at": "2026-12-31T02:03:21Z"
+    }
+  ]
+}

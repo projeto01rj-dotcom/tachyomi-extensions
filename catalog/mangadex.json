@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-30T21:44:39Z",
+  "updated_at": "2026-12-31T02:03:21Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18374,9 +18374,10 @@
       "title": "The Striking Mage and the Maverick Hero",
       "url": "https://mangadex.org/title/929b7bab-229b-4d1d-91cd-96888fafa021",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T19:59:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-31T02:03:21Z",
+      "removed_by_source": true
     },
     "a5747cd3-eb10-4e6e-b612-a81462df0623": {
       "title": "Rin Wants To Protect Me",
@@ -18406,9 +18407,10 @@
       "title": "Pastell",
       "url": "https://mangadex.org/title/e91d919e-d888-40fd-bd3b-be4813a6c60f",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T19:59:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-31T02:03:21Z",
+      "removed_by_source": true
     },
     "f5ac1129-901d-4fe7-9fbc-cfc3cab5d86d": {
       "title": "Bride of Ignat",
@@ -18849,6 +18851,38 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-30T21:44:39Z",
+      "removed_at": null
+    },
+    "61079efc-d1c4-4565-bbe6-de58e1d75fdf": {
+      "title": "JoJo's Bizarre Adventure Part 2 - Joseph Joestar: His Proud Lineage",
+      "url": "https://mangadex.org/title/61079efc-d1c4-4565-bbe6-de58e1d75fdf",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-31T02:03:21Z",
+      "removed_at": null
+    },
+    "66e5da17-3052-4ea1-889d-e678d14f1c74": {
+      "title": "Setoutsumi",
+      "url": "https://mangadex.org/title/66e5da17-3052-4ea1-889d-e678d14f1c74",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-31T02:03:21Z",
+      "removed_at": null
+    },
+    "ea3db194-8a25-4806-b6dc-2ef56c88e56f": {
+      "title": "Magical DoReMi",
+      "url": "https://mangadex.org/title/ea3db194-8a25-4806-b6dc-2ef56c88e56f",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-31T02:03:21Z",
+      "removed_at": null
+    },
+    "f72974b9-26ad-498a-8ae4-a21276e46b42": {
+      "title": "Ogamida-San Wants to See Your Blushing Face",
+      "url": "https://mangadex.org/title/f72974b9-26ad-498a-8ae4-a21276e46b42",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-31T02:03:21Z",
       "removed_at": null
     }
   }
