@@ -1,0 +1,100 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-31T17:38:10Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "0976963e-c0b4-4bdc-abde-831e9cb29cc2",
+      "title": "Damedol and the Only Fan in the World",
+      "url": "https://mangadex.org/title/0976963e-c0b4-4bdc-abde-831e9cb29cc2"
+    },
+    {
+      "source": "mangadex",
+      "key": "134005d1-1dba-4b64-afce-ea508eaef7aa",
+      "title": "GE: Good Ending",
+      "url": "https://mangadex.org/title/134005d1-1dba-4b64-afce-ea508eaef7aa"
+    },
+    {
+      "source": "mangadex",
+      "key": "2f410254-75ea-42f4-826e-60921d498c3a",
+      "title": "Bullet Angel Fan Club",
+      "url": "https://mangadex.org/title/2f410254-75ea-42f4-826e-60921d498c3a"
+    },
+    {
+      "source": "mangadex",
+      "key": "4052eaa7-966e-43c8-9b28-d7a79052ca1b",
+      "title": "The Elder Sister-like One",
+      "url": "https://mangadex.org/title/4052eaa7-966e-43c8-9b28-d7a79052ca1b"
+    },
+    {
+      "source": "mangadex",
+      "key": "ab7aef75-57a7-4304-bd5b-c5599f98054a",
+      "title": "My Wife is Too Perfect, So Can I Mess Her Up a Little?",
+      "url": "https://mangadex.org/title/ab7aef75-57a7-4304-bd5b-c5599f98054a"
+    },
+    {
+      "source": "mangadex",
+      "key": "b397efc4-e5e0-40e3-99b9-65b2838650ed",
+      "title": "Bungo Stray Dogs Gaiden - Ayatsuji Yukito VS. Kyougoku Natsuhiko",
+      "url": "https://mangadex.org/title/b397efc4-e5e0-40e3-99b9-65b2838650ed"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "9936f047-9b24-4f20-9c93-739fcb34f669",
+      "title": "The Returner Lady Opened a Dessert Shop",
+      "url": "https://mangadex.org/title/9936f047-9b24-4f20-9c93-739fcb34f669",
+      "removed_at": "2026-12-31T17:38:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "4fb8e8e0-971d-44a1-846a-038cd3129e41",
+      "title": "Dakkou Suru Made Ochimasen",
+      "url": "https://mangadex.org/title/4fb8e8e0-971d-44a1-846a-038cd3129e41",
+      "removed_at": "2026-12-31T17:38:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "0612d28f-ab26-4515-98a2-727549b00c19",
+      "title": "Neko Majin",
+      "url": "https://mangadex.org/title/0612d28f-ab26-4515-98a2-727549b00c19",
+      "removed_at": "2026-12-31T17:38:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "195991a7-68c9-4130-8a27-1f64114de8d2",
+      "title": "Ilya",
+      "url": "https://mangadex.org/title/195991a7-68c9-4130-8a27-1f64114de8d2",
+      "removed_at": "2026-12-31T17:38:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "32f48067-68bf-451a-99aa-0acc3c73fa1b",
+      "title": "Mikami-san wo Furimukasetai",
+      "url": "https://mangadex.org/title/32f48067-68bf-451a-99aa-0acc3c73fa1b",
+      "removed_at": "2026-12-31T17:38:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "c4fbf93f-d35f-4d5c-b1ed-3b4d85d3e0ff",
+      "title": "Dragon Ball: That Time I Got Reincarnated as Yamcha!",
+      "url": "https://mangadex.org/title/c4fbf93f-d35f-4d5c-b1ed-3b4d85d3e0ff",
+      "removed_at": "2026-12-31T17:38:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "6c6c68a8-7371-454e-931b-d40b0997a561",
+      "title": "Kimi ga Kirai na Koi no Hanashi",
+      "url": "https://mangadex.org/title/6c6c68a8-7371-454e-931b-d40b0997a561",
+      "removed_at": "2026-12-31T17:38:10Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "8245c9ac-b9d4-41d4-a8f1-0f68f0fdaefe",
+      "title": "Put It All in the Ring 2",
+      "url": "https://mangadex.org/title/8245c9ac-b9d4-41d4-a8f1-0f68f0fdaefe",
+      "removed_at": "2026-12-31T17:38:10Z"
+    }
+  ]
+}
