@@ -1,0 +1,28 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-31T22:58:58Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "7c454200-ab05-4484-a8a7-2f3cf46a25a4",
+      "title": "Godzilla 1990",
+      "url": "https://mangadex.org/title/7c454200-ab05-4484-a8a7-2f3cf46a25a4"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "cd5260e2-e76d-4f85-932f-fc4656b554ed",
+      "title": "This Chubby Girl Can't Stop Acting Impishly",
+      "url": "https://mangadex.org/title/cd5260e2-e76d-4f85-932f-fc4656b554ed",
+      "removed_at": "2026-12-31T22:58:58Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "e0511fc5-c114-4447-824e-96cb3db37078",
+      "title": "Blue Box (Oneshot)",
+      "url": "https://mangadex.org/title/e0511fc5-c114-4447-824e-96cb3db37078",
+      "removed_at": "2026-12-31T22:58:58Z"
+    }
+  ]
+}
