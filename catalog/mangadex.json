@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-31T02:03:21Z",
+  "updated_at": "2026-12-31T09:40:38Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18366,9 +18366,10 @@
       "title": "I've Found out the Quiet Boy's Shocking Secret",
       "url": "https://mangadex.org/title/7880fb0e-f22a-40f6-b97c-013997df357f",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T19:59:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-31T09:40:38Z",
+      "removed_by_source": true
     },
     "929b7bab-229b-4d1d-91cd-96888fafa021": {
       "title": "The Striking Mage and the Maverick Hero",
@@ -18391,9 +18392,10 @@
       "title": "I Really Just Want to Do More",
       "url": "https://mangadex.org/title/bebb20cd-89a1-4226-80f8-92d8ea12193d",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T19:59:42Z",
-      "removed_at": null
+      "removed_at": "2026-12-31T09:40:38Z",
+      "removed_by_source": true
     },
     "c4fbf93f-d35f-4d5c-b1ed-3b4d85d3e0ff": {
       "title": "Dragon Ball: That Time I Got Reincarnated as Yamcha!",
@@ -18883,6 +18885,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-31T02:03:21Z",
+      "removed_at": null
+    },
+    "046aaad0-4d57-4128-b22c-3902e2888b67": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/046aaad0-4d57-4128-b22c-3902e2888b67",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-31T09:40:38Z",
+      "removed_at": null
+    },
+    "e4311f19-8cc4-4161-8793-492cfc1e9a47": {
+      "title": "The Art of Raising a Tank",
+      "url": "https://mangadex.org/title/e4311f19-8cc4-4161-8793-492cfc1e9a47",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2026-12-31T09:40:38Z",
       "removed_at": null
     }
   }

@@ -1,12 +1,12 @@
 {
-  "ran_at": "2026-12-31T02:03:21Z",
+  "ran_at": "2026-12-31T09:40:38Z",
   "changed": true,
   "sources": {
     "mangadex": {
       "ok": true,
       "present": 500,
-      "registered": 2108,
-      "added": 4,
+      "registered": 2110,
+      "added": 2,
       "removed": 2
     },
     "saikai": {

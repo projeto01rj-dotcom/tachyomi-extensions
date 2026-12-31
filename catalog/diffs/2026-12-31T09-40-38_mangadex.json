@@ -1,0 +1,34 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2026-12-31T09:40:38Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "046aaad0-4d57-4128-b22c-3902e2888b67",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/046aaad0-4d57-4128-b22c-3902e2888b67"
+    },
+    {
+      "source": "mangadex",
+      "key": "e4311f19-8cc4-4161-8793-492cfc1e9a47",
+      "title": "The Art of Raising a Tank",
+      "url": "https://mangadex.org/title/e4311f19-8cc4-4161-8793-492cfc1e9a47"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "7880fb0e-f22a-40f6-b97c-013997df357f",
+      "title": "I've Found out the Quiet Boy's Shocking Secret",
+      "url": "https://mangadex.org/title/7880fb0e-f22a-40f6-b97c-013997df357f",
+      "removed_at": "2026-12-31T09:40:38Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "bebb20cd-89a1-4226-80f8-92d8ea12193d",
+      "title": "I Really Just Want to Do More",
+      "url": "https://mangadex.org/title/bebb20cd-89a1-4226-80f8-92d8ea12193d",
+      "removed_at": "2026-12-31T09:40:38Z"
+    }
+  ]
+}
