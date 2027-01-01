@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2027-01-01T03:35:01Z",
+  "updated_at": "2027-01-01T12:00:01Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18484,9 +18484,10 @@
       "title": "When a Stupid FPS Player Falls to Another World",
       "url": "https://mangadex.org/title/958e98b6-c63c-4309-b912-d91a0c9f12e1",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-26T16:43:56Z",
-      "removed_at": null
+      "removed_at": "2027-01-01T12:00:01Z",
+      "removed_by_source": true
     },
     "52edc4f9-e2c3-41fc-914e-2dd7353b2245": {
       "title": "Miss Kobayashi's Dragon Maid: Kanna's Daily Life",

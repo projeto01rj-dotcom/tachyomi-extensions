@@ -1,0 +1,14 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2027-01-01T12:00:01Z",
+  "added": [],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "958e98b6-c63c-4309-b912-d91a0c9f12e1",
+      "title": "When a Stupid FPS Player Falls to Another World",
+      "url": "https://mangadex.org/title/958e98b6-c63c-4309-b912-d91a0c9f12e1",
+      "removed_at": "2027-01-01T12:00:01Z"
+    }
+  ]
+}
