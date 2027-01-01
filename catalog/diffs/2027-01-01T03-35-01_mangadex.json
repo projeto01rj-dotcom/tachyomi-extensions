@@ -1,0 +1,19 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2027-01-01T03:35:01Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "49c047a5-b5bc-4133-a61b-7598f1fd19b6",
+      "title": "Higawari Wig no Katsura-san",
+      "url": "https://mangadex.org/title/49c047a5-b5bc-4133-a61b-7598f1fd19b6"
+    },
+    {
+      "source": "mangadex",
+      "key": "685bacb6-9f33-4146-afd6-78fe271a3d4d",
+      "title": "Surrendering To My Enemy's Cold Embrace",
+      "url": "https://mangadex.org/title/685bacb6-9f33-4146-afd6-78fe271a3d4d"
+    }
+  ],
+  "removed": []
+}

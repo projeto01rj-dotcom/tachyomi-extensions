@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2026-12-31T22:58:58Z",
+  "updated_at": "2027-01-01T03:35:01Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18967,6 +18967,22 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2026-12-31T22:58:58Z",
+      "removed_at": null
+    },
+    "49c047a5-b5bc-4133-a61b-7598f1fd19b6": {
+      "title": "Higawari Wig no Katsura-san",
+      "url": "https://mangadex.org/title/49c047a5-b5bc-4133-a61b-7598f1fd19b6",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-01T03:35:01Z",
+      "removed_at": null
+    },
+    "685bacb6-9f33-4146-afd6-78fe271a3d4d": {
+      "title": "Surrendering To My Enemy's Cold Embrace",
+      "url": "https://mangadex.org/title/685bacb6-9f33-4146-afd6-78fe271a3d4d",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-01T03:35:01Z",
       "removed_at": null
     }
   }
