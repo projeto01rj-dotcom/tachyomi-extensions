@@ -1,0 +1,62 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2027-01-01T19:38:32Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "2422d090-671d-48a7-b38f-58883c073374",
+      "title": "Toyed With By The Popular Girl In My Class",
+      "url": "https://mangadex.org/title/2422d090-671d-48a7-b38f-58883c073374"
+    },
+    {
+      "source": "mangadex",
+      "key": "553e781b-9b27-4520-aa6a-a98c7d749c9f",
+      "title": "The 5 Minutes We Share At The Convenience Store.",
+      "url": "https://mangadex.org/title/553e781b-9b27-4520-aa6a-a98c7d749c9f"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "b91f496a-2b8a-4f95-8efa-569d5622b369",
+      "title": "Flawed Almighty",
+      "url": "https://mangadex.org/title/b91f496a-2b8a-4f95-8efa-569d5622b369",
+      "removed_at": "2027-01-01T19:38:32Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "465a2298-ec58-40cb-8b14-887c7604a884",
+      "title": "Sugar² Rune",
+      "url": "https://mangadex.org/title/465a2298-ec58-40cb-8b14-887c7604a884",
+      "removed_at": "2027-01-01T19:38:32Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "ca4614c8-6bfd-435f-84f7-b513dbd0bd99",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/ca4614c8-6bfd-435f-84f7-b513dbd0bd99",
+      "removed_at": "2027-01-01T19:38:32Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "52edc4f9-e2c3-41fc-914e-2dd7353b2245",
+      "title": "Miss Kobayashi's Dragon Maid: Kanna's Daily Life",
+      "url": "https://mangadex.org/title/52edc4f9-e2c3-41fc-914e-2dd7353b2245",
+      "removed_at": "2027-01-01T19:38:32Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "9c8f04ba-8508-4cfd-887f-10b7535fe585",
+      "title": "Untie and Retie",
+      "url": "https://mangadex.org/title/9c8f04ba-8508-4cfd-887f-10b7535fe585",
+      "removed_at": "2027-01-01T19:38:32Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "dfffa880-4154-40d1-abd2-0dff94248908",
+      "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? On the Side: Sword Oratoria",
+      "url": "https://mangadex.org/title/dfffa880-4154-40d1-abd2-0dff94248908",
+      "removed_at": "2027-01-01T19:38:32Z"
+    }
+  ]
+}
