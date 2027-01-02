@@ -1,0 +1,57 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2027-01-02T07:59:08Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "32bbfefa-8a58-462c-bc9e-e9dd3bd4c152",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/32bbfefa-8a58-462c-bc9e-e9dd3bd4c152"
+    },
+    {
+      "source": "mangadex",
+      "key": "399530cc-eb42-4de6-90dc-7fbf469271a0",
+      "title": "Developing Fetishes with Senpai",
+      "url": "https://mangadex.org/title/399530cc-eb42-4de6-90dc-7fbf469271a0"
+    },
+    {
+      "source": "mangadex",
+      "key": "4a251ad9-abfe-456e-9b3b-5f68725d32ad",
+      "title": "Hyouka",
+      "url": "https://mangadex.org/title/4a251ad9-abfe-456e-9b3b-5f68725d32ad"
+    },
+    {
+      "source": "mangadex",
+      "key": "7db0001d-8513-42df-8c27-6c0a5f628577",
+      "title": "Mistaken Heartbeat X",
+      "url": "https://mangadex.org/title/7db0001d-8513-42df-8c27-6c0a5f628577"
+    },
+    {
+      "source": "mangadex",
+      "key": "84d3a496-7c16-4416-98d5-159dee0ab94a",
+      "title": "Vampire Princess Miyui",
+      "url": "https://mangadex.org/title/84d3a496-7c16-4416-98d5-159dee0ab94a"
+    },
+    {
+      "source": "mangadex",
+      "key": "8d1f73a2-3c70-4df6-b65d-5f13e00cabd6",
+      "title": "Toumei Ningen no Tsukurikata",
+      "url": "https://mangadex.org/title/8d1f73a2-3c70-4df6-b65d-5f13e00cabd6"
+    },
+    {
+      "source": "mangadex",
+      "key": "e348a18e-6cc7-4418-8838-de4ea90c99ac",
+      "title": "Harukanaru Ring",
+      "url": "https://mangadex.org/title/e348a18e-6cc7-4418-8838-de4ea90c99ac"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "ea3db194-8a25-4806-b6dc-2ef56c88e56f",
+      "title": "Magical DoReMi",
+      "url": "https://mangadex.org/title/ea3db194-8a25-4806-b6dc-2ef56c88e56f",
+      "removed_at": "2027-01-02T07:59:08Z"
+    }
+  ]
+}

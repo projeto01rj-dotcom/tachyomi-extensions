@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2027-01-02T01:00:24Z",
+  "updated_at": "2027-01-02T07:59:08Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18895,9 +18895,10 @@
       "title": "Magical DoReMi",
       "url": "https://mangadex.org/title/ea3db194-8a25-4806-b6dc-2ef56c88e56f",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-31T02:03:21Z",
-      "removed_at": null
+      "removed_at": "2027-01-02T07:59:08Z",
+      "removed_by_source": true
     },
     "f72974b9-26ad-498a-8ae4-a21276e46b42": {
       "title": "Ogamida-San Wants to See Your Blushing Face",
@@ -19049,6 +19050,62 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2027-01-02T01:00:24Z",
+      "removed_at": null
+    },
+    "32bbfefa-8a58-462c-bc9e-e9dd3bd4c152": {
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/32bbfefa-8a58-462c-bc9e-e9dd3bd4c152",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T07:59:08Z",
+      "removed_at": null
+    },
+    "399530cc-eb42-4de6-90dc-7fbf469271a0": {
+      "title": "Developing Fetishes with Senpai",
+      "url": "https://mangadex.org/title/399530cc-eb42-4de6-90dc-7fbf469271a0",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T07:59:08Z",
+      "removed_at": null
+    },
+    "4a251ad9-abfe-456e-9b3b-5f68725d32ad": {
+      "title": "Hyouka",
+      "url": "https://mangadex.org/title/4a251ad9-abfe-456e-9b3b-5f68725d32ad",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T07:59:08Z",
+      "removed_at": null
+    },
+    "7db0001d-8513-42df-8c27-6c0a5f628577": {
+      "title": "Mistaken Heartbeat X",
+      "url": "https://mangadex.org/title/7db0001d-8513-42df-8c27-6c0a5f628577",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T07:59:08Z",
+      "removed_at": null
+    },
+    "84d3a496-7c16-4416-98d5-159dee0ab94a": {
+      "title": "Vampire Princess Miyui",
+      "url": "https://mangadex.org/title/84d3a496-7c16-4416-98d5-159dee0ab94a",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T07:59:08Z",
+      "removed_at": null
+    },
+    "8d1f73a2-3c70-4df6-b65d-5f13e00cabd6": {
+      "title": "Toumei Ningen no Tsukurikata",
+      "url": "https://mangadex.org/title/8d1f73a2-3c70-4df6-b65d-5f13e00cabd6",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T07:59:08Z",
+      "removed_at": null
+    },
+    "e348a18e-6cc7-4418-8838-de4ea90c99ac": {
+      "title": "Harukanaru Ring",
+      "url": "https://mangadex.org/title/e348a18e-6cc7-4418-8838-de4ea90c99ac",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T07:59:08Z",
       "removed_at": null
     }
   }
