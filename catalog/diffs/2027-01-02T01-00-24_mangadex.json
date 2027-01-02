@@ -1,0 +1,59 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2027-01-02T01:00:24Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "2b188c8a-8ebb-4683-b871-5589068c5ec6",
+      "title": "Kukurihime",
+      "url": "https://mangadex.org/title/2b188c8a-8ebb-4683-b871-5589068c5ec6"
+    },
+    {
+      "source": "mangadex",
+      "key": "52f96f04-46f6-4b1e-83ee-718ab2d807ea",
+      "title": "This is out of nowhere, but do you like the I-Splits?",
+      "url": "https://mangadex.org/title/52f96f04-46f6-4b1e-83ee-718ab2d807ea"
+    },
+    {
+      "source": "mangadex",
+      "key": "6cc0f7c2-0db6-432b-8189-fcedbcdda888",
+      "title": "Hitomi-chan is Shy with Strangers",
+      "url": "https://mangadex.org/title/6cc0f7c2-0db6-432b-8189-fcedbcdda888"
+    },
+    {
+      "source": "mangadex",
+      "key": "e160a8e3-304f-4dca-838b-ee1821c490d8",
+      "title": "There’s No Freaking Way I’ll be Your Lover! Unless…",
+      "url": "https://mangadex.org/title/e160a8e3-304f-4dca-838b-ee1821c490d8"
+    },
+    {
+      "source": "mangadex",
+      "key": "e5bae1d6-860f-4a17-914a-d791dfae5116",
+      "title": "First Love Algorithm",
+      "url": "https://mangadex.org/title/e5bae1d6-860f-4a17-914a-d791dfae5116"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "951034a6-f967-49d0-bbbe-72e2344214f0",
+      "title": "Ryu's Road",
+      "url": "https://mangadex.org/title/951034a6-f967-49d0-bbbe-72e2344214f0",
+      "removed_at": "2027-01-02T01:00:24Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "1d6abf8e-550c-4a73-b193-f3b02d628ae3",
+      "title": "A Little Sister with Squishy Cheeks",
+      "url": "https://mangadex.org/title/1d6abf8e-550c-4a73-b193-f3b02d628ae3",
+      "removed_at": "2027-01-02T01:00:24Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "f77aca92-0b8d-4583-9294-8644f71b1e01",
+      "title": "Negative Hero and Demon King's General",
+      "url": "https://mangadex.org/title/f77aca92-0b8d-4583-9294-8644f71b1e01",
+      "removed_at": "2027-01-02T01:00:24Z"
+    }
+  ]
+}

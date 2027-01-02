@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2027-01-01T19:38:32Z",
+  "updated_at": "2027-01-02T01:00:24Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -16588,9 +16588,10 @@
       "title": "Ryu's Road",
       "url": "https://mangadex.org/title/951034a6-f967-49d0-bbbe-72e2344214f0",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-04T03:45:36Z",
-      "removed_at": null
+      "removed_at": "2027-01-02T01:00:24Z",
+      "removed_by_source": true
     },
     "b513ebdf-7c18-49d1-b537-bec9a3b7498a": {
       "title": "JoJo's Bizarre Adventure - 'Till we Eternally Rest (Doujinshi)",
@@ -17988,9 +17989,10 @@
       "title": "A Little Sister with Squishy Cheeks",
       "url": "https://mangadex.org/title/1d6abf8e-550c-4a73-b193-f3b02d628ae3",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-24T00:34:58Z",
-      "removed_at": null
+      "removed_at": "2027-01-02T01:00:24Z",
+      "removed_by_source": true
     },
     "40da1219-1860-4d7f-b823-d3511ac67cac": {
       "title": "Positively Yours",
@@ -18539,9 +18541,10 @@
       "title": "Negative Hero and Demon King's General",
       "url": "https://mangadex.org/title/f77aca92-0b8d-4583-9294-8644f71b1e01",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-27T06:12:37Z",
-      "removed_at": null
+      "removed_at": "2027-01-02T01:00:24Z",
+      "removed_by_source": true
     },
     "91c44000-bf2a-46f2-97da-68e0072db85c": {
       "title": "The Beloved Gardener of the World Tree",
@@ -19006,6 +19009,46 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2027-01-01T19:38:32Z",
+      "removed_at": null
+    },
+    "2b188c8a-8ebb-4683-b871-5589068c5ec6": {
+      "title": "Kukurihime",
+      "url": "https://mangadex.org/title/2b188c8a-8ebb-4683-b871-5589068c5ec6",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T01:00:24Z",
+      "removed_at": null
+    },
+    "52f96f04-46f6-4b1e-83ee-718ab2d807ea": {
+      "title": "This is out of nowhere, but do you like the I-Splits?",
+      "url": "https://mangadex.org/title/52f96f04-46f6-4b1e-83ee-718ab2d807ea",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T01:00:24Z",
+      "removed_at": null
+    },
+    "6cc0f7c2-0db6-432b-8189-fcedbcdda888": {
+      "title": "Hitomi-chan is Shy with Strangers",
+      "url": "https://mangadex.org/title/6cc0f7c2-0db6-432b-8189-fcedbcdda888",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T01:00:24Z",
+      "removed_at": null
+    },
+    "e160a8e3-304f-4dca-838b-ee1821c490d8": {
+      "title": "There’s No Freaking Way I’ll be Your Lover! Unless…",
+      "url": "https://mangadex.org/title/e160a8e3-304f-4dca-838b-ee1821c490d8",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T01:00:24Z",
+      "removed_at": null
+    },
+    "e5bae1d6-860f-4a17-914a-d791dfae5116": {
+      "title": "First Love Algorithm",
+      "url": "https://mangadex.org/title/e5bae1d6-860f-4a17-914a-d791dfae5116",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T01:00:24Z",
       "removed_at": null
     }
   }
