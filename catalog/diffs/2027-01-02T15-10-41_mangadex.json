@@ -1,0 +1,40 @@
+{
+  "source": "mangadex",
+  "fetched_at": "2027-01-02T15:10:41Z",
+  "added": [
+    {
+      "source": "mangadex",
+      "key": "1c73b4fb-54ca-4002-b46f-a24b15e1e0d7",
+      "title": "Thus, the Seasons Learn of Blue",
+      "url": "https://mangadex.org/title/1c73b4fb-54ca-4002-b46f-a24b15e1e0d7"
+    },
+    {
+      "source": "mangadex",
+      "key": "72847dbc-4e6b-40ac-ad54-74b9c67dee59",
+      "title": "A Sheep Girl who's jealous on cow milk",
+      "url": "https://mangadex.org/title/72847dbc-4e6b-40ac-ad54-74b9c67dee59"
+    },
+    {
+      "source": "mangadex",
+      "key": "dfdd79ad-eae8-489f-8843-bfae7e08e74b",
+      "title": "I Got Caught Up In a Hero Summons, but the Other World was at Peace!",
+      "url": "https://mangadex.org/title/dfdd79ad-eae8-489f-8843-bfae7e08e74b"
+    }
+  ],
+  "removed": [
+    {
+      "source": "mangadex",
+      "key": "7b59de97-ebee-4a76-874a-44d57637d8ff",
+      "title": "Sem título",
+      "url": "https://mangadex.org/title/7b59de97-ebee-4a76-874a-44d57637d8ff",
+      "removed_at": "2027-01-02T15:10:41Z"
+    },
+    {
+      "source": "mangadex",
+      "key": "91c44000-bf2a-46f2-97da-68e0072db85c",
+      "title": "The Beloved Gardener of the World Tree",
+      "url": "https://mangadex.org/title/91c44000-bf2a-46f2-97da-68e0072db85c",
+      "removed_at": "2027-01-02T15:10:41Z"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "source": "mangadex",
   "base_url": "https://mangadex.org",
-  "updated_at": "2027-01-02T07:59:08Z",
+  "updated_at": "2027-01-02T15:10:41Z",
   "mangas": {
     "003e7fbf-f047-4783-a7df-1533a2a653d4": {
       "title": "Yowamushi Pedal",
@@ -18454,9 +18454,10 @@
       "title": "Sem título",
       "url": "https://mangadex.org/title/7b59de97-ebee-4a76-874a-44d57637d8ff",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-25T23:46:04Z",
-      "removed_at": null
+      "removed_at": "2027-01-02T15:10:41Z",
+      "removed_by_source": true
     },
     "8245c9ac-b9d4-41d4-a8f1-0f68f0fdaefe": {
       "title": "Put It All in the Ring 2",
@@ -18550,9 +18551,10 @@
       "title": "The Beloved Gardener of the World Tree",
       "url": "https://mangadex.org/title/91c44000-bf2a-46f2-97da-68e0072db85c",
       "thumb": null,
-      "status": "active",
+      "status": "removed",
       "first_seen": "2026-12-27T18:39:28Z",
-      "removed_at": null
+      "removed_at": "2027-01-02T15:10:41Z",
+      "removed_by_source": true
     },
     "bb7f866e-82a2-4244-8e97-214a41556350": {
       "title": "A Talented Ogre Hides Its Horn",
@@ -19106,6 +19108,30 @@
       "thumb": null,
       "status": "active",
       "first_seen": "2027-01-02T07:59:08Z",
+      "removed_at": null
+    },
+    "1c73b4fb-54ca-4002-b46f-a24b15e1e0d7": {
+      "title": "Thus, the Seasons Learn of Blue",
+      "url": "https://mangadex.org/title/1c73b4fb-54ca-4002-b46f-a24b15e1e0d7",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T15:10:41Z",
+      "removed_at": null
+    },
+    "72847dbc-4e6b-40ac-ad54-74b9c67dee59": {
+      "title": "A Sheep Girl who's jealous on cow milk",
+      "url": "https://mangadex.org/title/72847dbc-4e6b-40ac-ad54-74b9c67dee59",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T15:10:41Z",
+      "removed_at": null
+    },
+    "dfdd79ad-eae8-489f-8843-bfae7e08e74b": {
+      "title": "I Got Caught Up In a Hero Summons, but the Other World was at Peace!",
+      "url": "https://mangadex.org/title/dfdd79ad-eae8-489f-8843-bfae7e08e74b",
+      "thumb": null,
+      "status": "active",
+      "first_seen": "2027-01-02T15:10:41Z",
       "removed_at": null
     }
   }
